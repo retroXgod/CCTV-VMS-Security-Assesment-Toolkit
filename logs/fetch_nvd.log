@@ -1,0 +1,760 @@
+[*] Window: 2023-12-15T04:00:05.060825+00:00  ->  2026-11-29T04:00:05.060825+00:00  (36 months, chunked to 120-day windows)
+
+=== hikvision ===
+  -> keyword: hikvision
+     [2023-12-15..2024-04-13] got 6 (totalResults=6)
+     [2024-04-13..2024-08-11] got 1 (totalResults=1)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 4 (totalResults=4)
+     [2025-08-06..2025-12-04] got 4 (totalResults=4)
+     [2025-12-04..2026-04-03] got 5 (totalResults=5)
+     [2026-04-03..2026-08-01] got 7 (totalResults=7)
+     [2026-08-01..2026-11-29] got 1 (totalResults=1)
+  [+] wrote 28 CVEs -> cves/raw/hikvision.json
+
+=== dahua ===
+  -> keyword: dahua
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 7 (totalResults=7)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 1 (totalResults=1)
+     [2025-04-08..2025-08-06] got 3 (totalResults=3)
+     [2025-08-06..2025-12-04] got 3 (totalResults=3)
+     [2025-12-04..2026-04-03] got 1 (totalResults=1)
+     [2026-04-03..2026-08-01] got 3 (totalResults=3)
+     [2026-08-01..2026-11-29] got 1 (totalResults=1)
+  [+] wrote 19 CVEs -> cves/raw/dahua.json
+
+=== axis ===
+  -> keyword: axis communications
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 1 (totalResults=1)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  -> keyword: axis camera
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 3 (totalResults=3)
+     [2024-12-09..2025-04-08] got 1 (totalResults=1)
+     [2025-04-08..2025-08-06] got 3 (totalResults=3)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 2 (totalResults=2)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 2 (totalResults=2)
+  [+] wrote 12 CVEs -> cves/raw/axis.json
+
+=== uniview ===
+  -> keyword: uniview
+     [2023-12-15..2024-04-13] got 1 (totalResults=1)
+     [2024-04-13..2024-08-11] got 1 (totalResults=1)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 1 (totalResults=1)
+  -> keyword: uniview technologies
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  [+] wrote 3 CVEs -> cves/raw/uniview.json
+
+=== tvt ===
+  -> keyword: tvt digital
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 2 (totalResults=2)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  -> keyword: tvt cameras
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  [+] wrote 2 CVEs -> cves/raw/tvt.json
+
+=== reolink ===
+  -> keyword: reolink
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 1 (totalResults=1)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 21 (totalResults=21)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 1 (totalResults=1)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  [+] wrote 23 CVEs -> cves/raw/reolink.json
+
+=== bosch ===
+  -> keyword: bosch security
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  -> keyword: bosch surveillance
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+
+=== hanwha ===
+  -> keyword: hanwha vision
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  -> keyword: hanwha techwin
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 1 (totalResults=1)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  -> keyword: wisenet
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 1 (totalResults=1)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  [+] wrote 1 CVEs -> cves/raw/hanwha.json
+
+=== vivotek ===
+  -> keyword: vivotek
+     [2023-12-15..2024-04-13] got 1 (totalResults=1)
+     [2024-04-13..2024-08-11] got 5 (totalResults=5)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 1 (totalResults=1)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 1 (totalResults=1)
+     [2025-12-04..2026-04-03] got 5 (totalResults=5)
+     [2026-04-03..2026-08-01] got 6 (totalResults=6)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  [+] wrote 19 CVEs -> cves/raw/vivotek.json
+
+=== cp_plus ===
+  -> keyword: cp plus
+     [2023-12-15..2024-04-13] got 2 (totalResults=2)
+     [2024-04-13..2024-08-11] got 3 (totalResults=3)
+     [2024-08-11..2024-12-09] got 3 (totalResults=3)
+     [2024-12-09..2025-04-08] got 7 (totalResults=7)
+     [2025-04-08..2025-08-06] got 1 (totalResults=1)
+     [2025-08-06..2025-12-04] got 2 (totalResults=2)
+     [2025-12-04..2026-04-03] got 2 (totalResults=2)
+     [2026-04-03..2026-08-01] got 8 (totalResults=8)
+     [2026-08-01..2026-11-29] got 12 (totalResults=12)
+  -> keyword: cp-plus
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  [+] wrote 40 CVEs -> cves/raw/cp_plus.json
+
+=== avigilon ===
+  -> keyword: avigilon
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 1 (totalResults=1)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 2 (totalResults=2)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  -> keyword: motorola solutions
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  [+] wrote 3 CVEs -> cves/raw/avigilon.json
+
+=== milestone ===
+  -> keyword: milestone systems
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 1 (totalResults=1)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 1 (totalResults=1)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  -> keyword: xprotect
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 1 (totalResults=1)
+     [2024-12-09..2025-04-08] got 1 (totalResults=1)
+     [2025-04-08..2025-08-06] got 1 (totalResults=1)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 2 (totalResults=2)
+     [2026-04-03..2026-08-01] got 1 (totalResults=1)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  [+] wrote 6 CVEs -> cves/raw/milestone.json
+
+=== genetec ===
+  -> keyword: genetec
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 2 (totalResults=2)
+     [2024-12-09..2025-04-08] got 2 (totalResults=2)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 1 (totalResults=1)
+     [2025-12-04..2026-04-03] got 5 (totalResults=5)
+     [2026-04-03..2026-08-01] got 3 (totalResults=3)
+     [2026-08-01..2026-11-29] got 3 (totalResults=3)
+  -> keyword: security center
+     [2023-12-15..2024-04-13] got 6 (totalResults=6)
+     [2024-04-13..2024-08-11] got 3 (totalResults=3)
+     [2024-08-11..2024-12-09] got 8 (totalResults=8)
+     [2024-12-09..2025-04-08] got 4 (totalResults=4)
+     [2025-04-08..2025-08-06] got 5 (totalResults=5)
+     [2025-08-06..2025-12-04] got 14 (totalResults=14)
+     [2025-12-04..2026-04-03] got 10 (totalResults=10)
+     [2026-04-03..2026-08-01] got 8 (totalResults=8)
+     [2026-08-01..2026-11-29] got 42 (totalResults=42)
+  [+] wrote 109 CVEs -> cves/raw/genetec.json
+
+=== blue_iris ===
+  -> keyword: blue iris
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 1 (totalResults=1)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  [+] wrote 1 CVEs -> cves/raw/blue_iris.json
+
+=== ispy ===
+  -> keyword: ispy
+     [2023-12-15..2024-04-13] got 2 (totalResults=2)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  -> keyword: ispyconnect
+     [2023-12-15..2024-04-13] got 2 (totalResults=2)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  [+] wrote 2 CVEs -> cves/raw/ispy.json
+
+=== agent_dvr ===
+  -> keyword: agent dvr
+     [2023-12-15..2024-04-13] got 2 (totalResults=2)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 1 (totalResults=1)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  -> keyword: ispy agent
+     [2023-12-15..2024-04-13] got 2 (totalResults=2)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  [+] wrote 3 CVEs -> cves/raw/agent_dvr.json
+
+=== zoneminder ===
+  -> keyword: zoneminder
+     [2023-12-15..2024-04-13] got 1 (totalResults=1)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 6 (totalResults=6)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 2 (totalResults=2)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 12 (totalResults=12)
+  [+] wrote 21 CVEs -> cves/raw/zoneminder.json
+
+=== frigate ===
+  -> keyword: frigate nvr
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+
+=== shinobi ===
+  -> keyword: shinobi
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 1 (totalResults=1)
+  -> keyword: moeiscool shinobi
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  [+] wrote 1 CVEs -> cves/raw/shinobi.json
+
+=== nx_witness ===
+  -> keyword: nx witness
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 1 (totalResults=1)
+     [2026-08-01..2026-11-29] got 1 (totalResults=1)
+  -> keyword: network optix
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 1 (totalResults=1)
+     [2026-08-01..2026-11-29] got 1 (totalResults=1)
+  [+] wrote 2 CVEs -> cves/raw/nx_witness.json
+
+=== pelco ===
+  -> keyword: pelco
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 1 (totalResults=1)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  [+] wrote 1 CVEs -> cves/raw/pelco.json
+
+=== arecont ===
+  -> keyword: arecont vision
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+
+=== geovision ===
+  -> keyword: geovision
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 1 (totalResults=1)
+     [2024-08-11..2024-12-09] got 1 (totalResults=1)
+     [2024-12-09..2025-04-08] got 7 (totalResults=7)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 1 (totalResults=1)
+     [2025-12-04..2026-04-03] got 1 (totalResults=1)
+     [2026-04-03..2026-08-01] got 45 (totalResults=45)
+     [2026-08-01..2026-11-29] got 26 (totalResults=26)
+  [+] wrote 82 CVEs -> cves/raw/geovision.json
+
+=== huawei ===
+  -> keyword: huawei ip camera
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  -> keyword: huawei ivs
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+
+=== tiandy ===
+  -> keyword: tiandy
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 10 (totalResults=10)
+     [2026-04-03..2026-08-01] got 3 (totalResults=3)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  [+] wrote 13 CVEs -> cves/raw/tiandy.json
+
+=== zkvision ===
+  -> keyword: zkvision
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  -> keyword: zkteco camera
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 1 (totalResults=1)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  [+] wrote 1 CVEs -> cves/raw/zkvision.json
+
+=== lorex ===
+  -> keyword: lorex
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 1 (totalResults=1)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 2 (totalResults=2)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  -> keyword: lorex technology
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 1 (totalResults=1)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  [+] wrote 3 CVEs -> cves/raw/lorex.json
+
+=== swann ===
+  -> keyword: swann communications
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+  [!] Error for keyword='swann communications': The read operation timed out
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+
+=== amcrest ===
+  -> keyword: amcrest
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 1 (totalResults=1)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  [+] wrote 1 CVEs -> cves/raw/amcrest.json
+
+=== foscam ===
+  -> keyword: foscam
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 2 (totalResults=2)
+     [2026-04-03..2026-08-01] got 1 (totalResults=1)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  [+] wrote 3 CVEs -> cves/raw/foscam.json
+
+=== dlink ===
+  -> keyword: d-link camera
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 6 (totalResults=6)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 3 (totalResults=3)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  -> keyword: dlink camera
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  [+] wrote 9 CVEs -> cves/raw/dlink.json
+
+=== tp_link ===
+  -> keyword: tp-link camera
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 2 (totalResults=2)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 2 (totalResults=2)
+     [2026-04-03..2026-08-01] got 2 (totalResults=2)
+     [2026-08-01..2026-11-29] got 4 (totalResults=4)
+  -> keyword: tapo camera
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 2 (totalResults=2)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 1 (totalResults=1)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 1 (totalResults=1)
+     [2025-12-04..2026-04-03] got 4 (totalResults=4)
+     [2026-04-03..2026-08-01] got 3 (totalResults=3)
+     [2026-08-01..2026-11-29] got 9 (totalResults=9)
+  [+] wrote 20 CVEs -> cves/raw/tp_link.json
+
+=== ezviz ===
+  -> keyword: ezviz
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 1 (totalResults=1)
+     [2024-08-11..2024-12-09] got 1 (totalResults=1)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 1 (totalResults=1)
+     [2026-08-01..2026-11-29] got 2 (totalResults=2)
+  [+] wrote 5 CVEs -> cves/raw/ezviz.json
+
+=== imou ===
+  -> keyword: imou
+     [2023-12-15..2024-04-13] got 2 (totalResults=2)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 1 (totalResults=1)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  [+] wrote 3 CVEs -> cves/raw/imou.json
+
+=== nest ===
+  -> keyword: nest cam
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 4 (totalResults=4)
+  -> keyword: nest camera
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+  [!] Error for keyword='nest camera': <urlopen error [Errno -3] Temporary failure in name resolution>
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 1 (totalResults=1)
+  [+] wrote 4 CVEs -> cves/raw/nest.json
+
+=== ring ===
+  -> keyword: ring doorbell
+     [2023-12-15..2024-04-13] got 1 (totalResults=1)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 1 (totalResults=1)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 1 (totalResults=1)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 6 (totalResults=6)
+  -> keyword: ring camera
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  [+] wrote 9 CVEs -> cves/raw/ring.json
+
+=== arlo ===
+  -> keyword: arlo
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 1 (totalResults=1)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 1 (totalResults=1)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  [+] wrote 2 CVEs -> cves/raw/arlo.json
+
+=== ubiquiti ===
+  -> keyword: ubiquiti unifi protect
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  -> keyword: unifi camera
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 5 (totalResults=5)
+     [2025-04-08..2025-08-06] got 1 (totalResults=1)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 1 (totalResults=1)
+     [2026-04-03..2026-08-01] got 1 (totalResults=1)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  [+] wrote 8 CVEs -> cves/raw/ubiquiti.json
+
+=== synology ===
+  -> keyword: synology surveillance
+     [2023-12-15..2024-04-13] got 15 (totalResults=15)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 2 (totalResults=2)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 6 (totalResults=6)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  -> keyword: synology camera
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 7 (totalResults=7)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 1 (totalResults=1)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+  [+] wrote 31 CVEs -> cves/raw/synology.json
+
+=== qnap ===
+  -> keyword: qnap surveillance
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+
+=== openipc ===
+  -> keyword: openipc
+     [2023-12-15..2024-04-13] got 0 (totalResults=0)
+     [2024-04-13..2024-08-11] got 0 (totalResults=0)
+     [2024-08-11..2024-12-09] got 0 (totalResults=0)
+     [2024-12-09..2025-04-08] got 0 (totalResults=0)
+     [2025-04-08..2025-08-06] got 0 (totalResults=0)
+     [2025-08-06..2025-12-04] got 0 (totalResults=0)
+     [2025-12-04..2026-04-03] got 0 (totalResults=0)
+     [2026-04-03..2026-08-01] got 0 (totalResults=0)
+     [2026-08-01..2026-11-29] got 0 (totalResults=0)
+
+[+] wrote index CSV -> cves/INDEX.csv (490 rows)
+[+] wrote index MD  -> cves/INDEX.md

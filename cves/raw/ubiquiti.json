@@ -1,0 +1,880 @@
+[
+  {
+    "id": "CVE-2025-23115",
+    "sourceIdentifier": "support@hackerone.com",
+    "published": "2025-03-01T03:15:23.263",
+    "lastModified": "2026-06-17T08:52:07.750",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "A Use After Free vulnerability on UniFi Protect Cameras could allow a Remote Code Execution (RCE) by a malicious actor with access to UniFi Protect Cameras management network."
+      },
+      {
+        "lang": "es",
+        "value": "Una vulnerabilidad de Use After Free en las c\u00e1maras UniFi Protect podr\u00eda permitir una ejecuci\u00f3n remota de c\u00f3digo (RCE) por parte de un actor malicioso con acceso a la red de administraci\u00f3n de las c\u00e1maras UniFi Protect."
+      }
+    ],
+    "affected": [
+      {
+        "source": "support@hackerone.com",
+        "affectedData": [
+          {
+            "vendor": "Ubiquiti Inc",
+            "product": "UniFi Protect Cameras",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "4.74.106",
+                "lessThan": "4.74.106",
+                "versionType": "semver",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV30": [
+        {
+          "source": "support@hackerone.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.0",
+            "vectorString": "CVSS:3.0/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+            "baseScore": 9.0,
+            "baseSeverity": "CRITICAL",
+            "attackVector": "NETWORK",
+            "attackComplexity": "HIGH",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "CHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 2.2,
+          "impactScore": 6.0
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-03-04T18:54:54.791630Z",
+            "id": "CVE-2025-23115",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-416"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://community.ui.com/releases/Security-Advisory-Bulletin-046-046/9649ea8f-93db-4713-a875-c3fd7614943f",
+        "source": "support@hackerone.com"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-23116",
+    "sourceIdentifier": "support@hackerone.com",
+    "published": "2025-03-01T03:15:23.370",
+    "lastModified": "2026-06-17T08:52:08.223",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "An Authentication Bypass vulnerability on UniFi Protect Application with Auto-Adopt Bridge Devices enabled could allow a malicious actor with access to UniFi Protect Cameras adjacent network to take control of UniFi Protect Cameras."
+      },
+      {
+        "lang": "es",
+        "value": "Una vulnerabilidad de omisi\u00f3n de autenticaci\u00f3n en la aplicaci\u00f3n UniFi Protect con dispositivos de puente de adopci\u00f3n autom\u00e1tica habilitados podr\u00eda permitir que un actor malicioso con acceso a la red adyacente de c\u00e1maras UniFi Protect tome el control de dichas c\u00e1maras."
+      }
+    ],
+    "affected": [
+      {
+        "source": "support@hackerone.com",
+        "affectedData": [
+          {
+            "vendor": "Ubiquiti Inc",
+            "product": "UniFi Protect Application",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "5.2.49",
+                "lessThan": "5.2.49",
+                "versionType": "semver",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV30": [
+        {
+          "source": "support@hackerone.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.0",
+            "vectorString": "CVSS:3.0/AV:A/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+            "baseScore": 9.6,
+            "baseSeverity": "CRITICAL",
+            "attackVector": "ADJACENT_NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "CHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 6.0
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-03-04T19:12:32.779660Z",
+            "id": "CVE-2025-23116",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-287"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://community.ui.com/releases/Security-Advisory-Bulletin-046-046/9649ea8f-93db-4713-a875-c3fd7614943f",
+        "source": "support@hackerone.com"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-23117",
+    "sourceIdentifier": "support@hackerone.com",
+    "published": "2025-03-01T03:15:23.473",
+    "lastModified": "2026-06-17T08:52:08.713",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "An Insufficient Firmware Update Validation vulnerability could allow an authenticated malicious actor with access to UniFi Protect Cameras adjacent network to make unsupported changes to the camera system."
+      },
+      {
+        "lang": "es",
+        "value": "Una vulnerabilidad de validaci\u00f3n de actualizaci\u00f3n de firmware insuficiente podr\u00eda permitir que un actor malicioso autenticado con acceso a la red adyacente de UniFi Protect Cameras realice cambios no admitidos en el sistema de la c\u00e1mara."
+      }
+    ],
+    "affected": [
+      {
+        "source": "support@hackerone.com",
+        "affectedData": [
+          {
+            "vendor": "Ubiquiti Inc",
+            "product": "UniFi Protect Cameras",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "4.74.106",
+                "lessThan": "4.74.106",
+                "versionType": "semver",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:A/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 6.8,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "ADJACENT_NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "HIGH",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 0.9,
+          "impactScore": 5.9
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-03-05T15:08:02.603284Z",
+            "id": "CVE-2025-23117",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-346"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://community.ui.com/releases/Security-Advisory-Bulletin-046-046/9649ea8f-93db-4713-a875-c3fd7614943f",
+        "source": "support@hackerone.com"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-23118",
+    "sourceIdentifier": "support@hackerone.com",
+    "published": "2025-03-01T03:15:23.557",
+    "lastModified": "2026-06-17T08:52:09.233",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "An Improper Certificate Validation vulnerability could allow an authenticated malicious actor with access to UniFi Protect Cameras adjacent network to make unsupported changes to the camera system."
+      },
+      {
+        "lang": "es",
+        "value": "Una vulnerabilidad de validaci\u00f3n de certificado incorrecta podr\u00eda permitir que un actor malicioso autenticado con acceso a la red adyacente de UniFi Protect Cameras realice cambios no admitidos en el sistema de la c\u00e1mara."
+      }
+    ],
+    "affected": [
+      {
+        "source": "support@hackerone.com",
+        "affectedData": [
+          {
+            "vendor": "Ubiquiti Inc",
+            "product": "UniFi Protect Cameras",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "4.74.106",
+                "lessThan": "4.74.106",
+                "versionType": "semver",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV30": [
+        {
+          "source": "support@hackerone.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.0",
+            "vectorString": "CVSS:3.0/AV:A/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 6.4,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "ADJACENT_NETWORK",
+            "attackComplexity": "HIGH",
+            "privilegesRequired": "HIGH",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 0.5,
+          "impactScore": 5.9
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-03-04T19:14:00.440644Z",
+            "id": "CVE-2025-23118",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-295"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://community.ui.com/releases/Security-Advisory-Bulletin-046-046/9649ea8f-93db-4713-a875-c3fd7614943f",
+        "source": "support@hackerone.com"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-23119",
+    "sourceIdentifier": "support@hackerone.com",
+    "published": "2025-03-01T03:15:23.660",
+    "lastModified": "2026-06-17T08:52:09.707",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "An Improper Neutralization of Escape Sequences vulnerability could allow an Authentication Bypass with a Remote Code Execution (RCE) by a malicious actor with access to UniFi Protect Cameras adjacent network."
+      },
+      {
+        "lang": "es",
+        "value": "Una vulnerabilidad de neutralizaci\u00f3n inadecuada de secuencias de escape podr\u00eda permitir una omisi\u00f3n de autenticaci\u00f3n con una ejecuci\u00f3n remota de c\u00f3digo (RCE) por parte de un actor malicioso con acceso a la red adyacente de UniFi Protect Cameras."
+      }
+    ],
+    "affected": [
+      {
+        "source": "support@hackerone.com",
+        "affectedData": [
+          {
+            "vendor": "Ubiquiti Inc",
+            "product": "UniFi Protect Cameras",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "4.74.106",
+                "lessThan": "4.74.106",
+                "versionType": "semver",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV30": [
+        {
+          "source": "support@hackerone.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.0",
+            "vectorString": "CVSS:3.0/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 7.5,
+            "baseSeverity": "HIGH",
+            "attackVector": "ADJACENT_NETWORK",
+            "attackComplexity": "HIGH",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 1.6,
+          "impactScore": 5.9
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-03-04T19:01:54.001224Z",
+            "id": "CVE-2025-23119",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-77"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://community.ui.com/releases/Security-Advisory-Bulletin-046-046/9649ea8f-93db-4713-a875-c3fd7614943f",
+        "source": "support@hackerone.com"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-23123",
+    "sourceIdentifier": "support@hackerone.com",
+    "published": "2025-05-19T02:15:17.147",
+    "lastModified": "2026-06-17T08:52:11.177",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "A malicious actor with access to the management network could execute a remote code execution (RCE) by exploiting a heap buffer overflow vulnerability in the UniFi Protect Cameras (Version 4.75.43 and earlier) firmware."
+      },
+      {
+        "lang": "es",
+        "value": "Un actor malicioso con acceso a la red de administraci\u00f3n podr\u00eda ejecutar una ejecuci\u00f3n remota de c\u00f3digo (RCE) explotando una vulnerabilidad de desbordamiento de b\u00fafer de mont\u00f3n en el firmware de las c\u00e1maras UniFi Protect (versi\u00f3n 4.75.43 y anteriores)."
+      }
+    ],
+    "affected": [
+      {
+        "source": "support@hackerone.com",
+        "affectedData": [
+          {
+            "vendor": "Ubiquiti Inc",
+            "product": "UniFi Protect Cameras",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "4.75.62",
+                "lessThan": "4.75.62",
+                "versionType": "semver",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV30": [
+        {
+          "source": "support@hackerone.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.0",
+            "vectorString": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+            "baseScore": 10.0,
+            "baseSeverity": "CRITICAL",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "CHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 6.0
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-05-19T13:59:29.424014Z",
+            "id": "CVE-2025-23123",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "yes"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-122"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://community.ui.com/releases/Security-Advisory-Bulletin-047-047/cef86c37-7421-44fd-b251-84e76475a5bc",
+        "source": "support@hackerone.com"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-21633",
+    "sourceIdentifier": "support@hackerone.com",
+    "published": "2026-01-05T17:15:47.133",
+    "lastModified": "2026-06-17T10:18:50.760",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "A malicious actor with access to the adjacent network could obtain unauthorized access to a UniFi Protect Camera by exploiting a discovery protocol vulnerability in the Unifi Protect Application (Version 6.1.79 and earlier).\r\n\r\n \r\n\r\nAffected Products:\r\n\r\nUniFi Protect Application (Version 6.1.79 and earlier).\r\n\r\n \r\n\r\nMitigation:\r\n\r\nUpdate your UniFi Protect Application to Version 6.2.72 or later."
+      },
+      {
+        "lang": "es",
+        "value": "Un actor malicioso con acceso a la red adyacente podr\u00eda obtener acceso no autorizado a una c\u00e1mara UniFi Protect explotando una vulnerabilidad del protocolo de descubrimiento en la aplicaci\u00f3n UniFi Protect (versi\u00f3n 6.1.79 y anteriores).\n\nProductos afectados:\nAplicaci\u00f3n UniFi Protect (versi\u00f3n 6.1.79 y anteriores).\n\nMitigaci\u00f3n:\nActualice su aplicaci\u00f3n UniFi Protect a la versi\u00f3n 6.2.72 o posterior."
+      }
+    ],
+    "affected": [
+      {
+        "source": "support@hackerone.com",
+        "affectedData": [
+          {
+            "vendor": "Ubiquiti Inc",
+            "product": "UniFi Protect Application",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "6.1.79",
+                "lessThan": "6.2.72",
+                "versionType": "semver",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "support@hackerone.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 8.8,
+            "baseSeverity": "HIGH",
+            "attackVector": "ADJACENT_NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 5.9
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-01-05T21:03:35.276072Z",
+            "id": "CVE-2026-21633",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-287"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:a:ui:unifi_protect:*:*:*:*:*:*:*:*",
+                "versionEndExcluding": "6.2.72",
+                "matchCriteriaId": "F58979E4-F426-4E50-BF77-7A94200D0357"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://community.ui.com/releases/Security-Advisory-Bulletin-058-058/6922ff20-8cd7-4724-8d8c-676458a2d0f9",
+        "source": "support@hackerone.com",
+        "tags": [
+          "Vendor Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-54409",
+    "sourceIdentifier": "support@hackerone.com",
+    "published": "2026-07-02T15:17:04.627",
+    "lastModified": "2026-10-25T21:10:00.770",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "A malicious actor with access to the network and under certain conditions could exploit an Improper Initialization vulnerability found in UniFi Protect Application to bypass authentication in UniFi Protect Cameras."
+      },
+      {
+        "lang": "es",
+        "value": "Un actor malicioso con acceso a la red y bajo ciertas condiciones podr\u00eda explotar una vulnerabilidad de inicializaci\u00f3n incorrecta encontrada en la aplicaci\u00f3n UniFi Protect para eludir la autenticaci\u00f3n en las c\u00e1maras UniFi Protect."
+      }
+    ],
+    "affected": [
+      {
+        "source": "support@hackerone.com",
+        "affectedData": [
+          {
+            "vendor": "Ubiquiti Inc",
+            "product": "UniFi Protect Application",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "7.1.83",
+                "versionType": "semver",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "support@hackerone.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+            "baseScore": 7.5,
+            "baseSeverity": "HIGH",
+            "attackVector": "NETWORK",
+            "attackComplexity": "HIGH",
+            "privilegesRequired": "NONE",
+            "userInteraction": "REQUIRED",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 1.6,
+          "impactScore": 5.9
+        },
+        {
+          "source": "nvd@nist.gov",
+          "type": "Primary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 8.1,
+            "baseSeverity": "HIGH",
+            "attackVector": "NETWORK",
+            "attackComplexity": "HIGH",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 2.2,
+          "impactScore": 5.9
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-07-02T16:09:56.430776Z",
+            "id": "CVE-2026-54409",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "support@hackerone.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-665"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:a:ui:unifi_protect:*:*:*:*:*:*:*:*",
+                "versionEndExcluding": "7.1.83",
+                "matchCriteriaId": "CCB52AC4-8FD0-49B7-A3C2-42BB928906BB"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://community.ui.com/releases/Security-Advisory-Bulletin-066-066/984eceb3-49c8-4227-942d-671c289b3afc",
+        "source": "support@hackerone.com",
+        "tags": [
+          "Vendor Advisory"
+        ]
+      }
+    ]
+  }
+]

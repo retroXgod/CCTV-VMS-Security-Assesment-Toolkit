@@ -1,0 +1,519 @@
+[
+  {
+    "id": "CVE-2024-0778",
+    "sourceIdentifier": "cna@vuldb.com",
+    "published": "2024-01-22T16:15:08.320",
+    "lastModified": "2026-06-17T06:54:16.087",
+    "vulnStatus": "Modified",
+    "cveTags": [
+      {
+        "sourceIdentifier": "cna@vuldb.com",
+        "tags": [
+          "unsupported-when-assigned"
+        ]
+      }
+    ],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "** UNSUPPORTED WHEN ASSIGNED ** A vulnerability, which was classified as critical, has been found in Uniview ISC 2500-S up to 20210930. Affected by this issue is the function setNatConfig of the file /Interface/DevManage/VM.php. The manipulation of the argument natAddress/natPort/natServerPort leads to os command injection. The exploit has been disclosed to the public and may be used. The identifier of this vulnerability is VDB-251696. NOTE: This vulnerability only affects products that are no longer supported by the maintainer. NOTE: Vendor was contacted early and confirmed immediately that the product is end-of-life. It should be retired and replaced."
+      },
+      {
+        "lang": "es",
+        "value": "** NO SOPORTADO CUANDO SE ASIGN\u00d3 ** Una vulnerabilidad clasificada como cr\u00edtica ha sido encontrada en Uniview ISC 2500-S hasta 20210930. La funci\u00f3n setNatConfig del archivo /Interface/DevManage/VM.php es afectada por esta vulnerabilidad. La manipulaci\u00f3n del argumento natAddress/natPort/natServerPort conduce a la inyecci\u00f3n de comandos del sistema operativo. El exploit ha sido divulgado al p\u00fablico y puede utilizarse. El identificador de esta vulnerabilidad es VDB-251696. NOTA: Esta vulnerabilidad solo afecta a productos que ya no son compatibles con el fabricante. NOTA: Se contact\u00f3 con el proveedor primeramente y se confirm\u00f3 de inmediato que el producto ha llegado al final de su vida \u00fatil. Deber\u00eda retirarse y reemplazarse."
+      }
+    ],
+    "affected": [
+      {
+        "source": "cna@vuldb.com",
+        "affectedData": [
+          {
+            "vendor": "Uniview",
+            "product": "ISC 2500-S",
+            "versions": [
+              {
+                "version": "20210930",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "cna@vuldb.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 8.0,
+            "baseSeverity": "HIGH",
+            "attackVector": "ADJACENT_NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 2.1,
+          "impactScore": 5.9
+        },
+        {
+          "source": "nvd@nist.gov",
+          "type": "Primary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 9.8,
+            "baseSeverity": "CRITICAL",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 5.9
+        }
+      ],
+      "cvssMetricV2": [
+        {
+          "source": "cna@vuldb.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "2.0",
+            "vectorString": "AV:A/AC:L/Au:S/C:C/I:C/A:C",
+            "baseScore": 7.7,
+            "accessVector": "ADJACENT_NETWORK",
+            "accessComplexity": "LOW",
+            "authentication": "SINGLE",
+            "confidentialityImpact": "COMPLETE",
+            "integrityImpact": "COMPLETE",
+            "availabilityImpact": "COMPLETE"
+          },
+          "baseSeverity": "HIGH",
+          "exploitabilityScore": 5.1,
+          "impactScore": 10.0,
+          "acInsufInfo": false,
+          "obtainAllPrivilege": false,
+          "obtainUserPrivilege": false,
+          "obtainOtherPrivilege": false,
+          "userInteractionRequired": false
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-05-08T15:35:57.768266Z",
+            "id": "CVE-2024-0778",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "cna@vuldb.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-78"
+          }
+        ]
+      },
+      {
+        "source": "nvd@nist.gov",
+        "type": "Primary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-78"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "operator": "AND",
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:uniview:isc_2500-s_firmware:*:*:*:*:*:*:*:*",
+                "versionEndIncluding": "20210930",
+                "matchCriteriaId": "665E0EC0-706A-41CA-87E0-F74C4062F14F"
+              }
+            ]
+          },
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": false,
+                "criteria": "cpe:2.3:h:uniview:isc_2500-s:-:*:*:*:*:*:*:*",
+                "matchCriteriaId": "6671393C-0715-4B88-B64A-5B0E6CA0657D"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://github.com/dezhoutorizhao/cve/blob/main/rce.md",
+        "source": "cna@vuldb.com",
+        "tags": [
+          "Exploit"
+        ]
+      },
+      {
+        "url": "https://vuldb.com/?ctiid.251696",
+        "source": "cna@vuldb.com",
+        "tags": [
+          "Permissions Required",
+          "Third Party Advisory"
+        ]
+      },
+      {
+        "url": "https://vuldb.com/?id.251696",
+        "source": "cna@vuldb.com",
+        "tags": [
+          "Third Party Advisory"
+        ]
+      },
+      {
+        "url": "https://github.com/dezhoutorizhao/cve/blob/main/rce.md",
+        "source": "af854a3a-2127-422b-91ae-364da2661108",
+        "tags": [
+          "Exploit"
+        ]
+      },
+      {
+        "url": "https://vuldb.com/?ctiid.251696",
+        "source": "af854a3a-2127-422b-91ae-364da2661108",
+        "tags": [
+          "Permissions Required",
+          "Third Party Advisory"
+        ]
+      },
+      {
+        "url": "https://vuldb.com/?id.251696",
+        "source": "af854a3a-2127-422b-91ae-364da2661108",
+        "tags": [
+          "Third Party Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2024-3850",
+    "sourceIdentifier": "ics-cert@hq.dhs.gov",
+    "published": "2024-06-10T17:16:33.080",
+    "lastModified": "2026-06-17T07:45:17.090",
+    "vulnStatus": "Modified",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Uniview NVR301-04S2-P4 is vulnerable to reflected cross-site scripting attack (XSS). An attacker could send a user a URL that if clicked on could execute malicious JavaScript in their browser. This vulnerability also requires authentication before it can be exploited, so the scope and severity is limited. Also, even if JavaScript is executed, no additional benefits are obtained."
+      },
+      {
+        "lang": "es",
+        "value": "Uniview NVR301-04S2-P4 es vulnerable al ataque de Cross-Site Scripting (XSS) reflejado. Un atacante podr\u00eda enviar a un usuario una URL que, si se hace clic en ella, podr\u00eda ejecutar JavaScript malicioso en su navegador. Esta vulnerabilidad tambi\u00e9n requiere autenticaci\u00f3n antes de poder explotarse, por lo que el alcance y la gravedad son limitados. Adem\u00e1s, aunque se ejecute JavaScript no se obtienen beneficios adicionales."
+      }
+    ],
+    "affected": [
+      {
+        "source": "ics-cert@hq.dhs.gov",
+        "affectedData": [
+          {
+            "vendor": "Uniview",
+            "product": "NVR301-04S2-P4",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "NVR-B3801.20.17.240507",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV40": [
+        {
+          "source": "ics-cert@hq.dhs.gov",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "4.0",
+            "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:A/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+            "baseScore": 4.8,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "attackRequirements": "NONE",
+            "privilegesRequired": "LOW",
+            "userInteraction": "ACTIVE",
+            "vulnConfidentialityImpact": "LOW",
+            "vulnIntegrityImpact": "LOW",
+            "vulnAvailabilityImpact": "NONE",
+            "subConfidentialityImpact": "LOW",
+            "subIntegrityImpact": "LOW",
+            "subAvailabilityImpact": "NONE",
+            "exploitMaturity": "NOT_DEFINED",
+            "confidentialityRequirement": "NOT_DEFINED",
+            "integrityRequirement": "NOT_DEFINED",
+            "availabilityRequirement": "NOT_DEFINED",
+            "modifiedAttackVector": "NOT_DEFINED",
+            "modifiedAttackComplexity": "NOT_DEFINED",
+            "modifiedAttackRequirements": "NOT_DEFINED",
+            "modifiedPrivilegesRequired": "NOT_DEFINED",
+            "modifiedUserInteraction": "NOT_DEFINED",
+            "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+            "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+            "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+            "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+            "modifiedSubIntegrityImpact": "NOT_DEFINED",
+            "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+            "Safety": "NOT_DEFINED",
+            "Automatable": "NOT_DEFINED",
+            "Recovery": "NOT_DEFINED",
+            "valueDensity": "NOT_DEFINED",
+            "vulnerabilityResponseEffort": "NOT_DEFINED",
+            "providerUrgency": "NOT_DEFINED"
+          }
+        }
+      ],
+      "cvssMetricV31": [
+        {
+          "source": "ics-cert@hq.dhs.gov",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
+            "baseScore": 5.4,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "LOW",
+            "userInteraction": "REQUIRED",
+            "scope": "CHANGED",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "LOW",
+            "availabilityImpact": "NONE"
+          },
+          "exploitabilityScore": 2.3,
+          "impactScore": 2.7
+        },
+        {
+          "source": "nvd@nist.gov",
+          "type": "Primary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
+            "baseScore": 5.4,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "LOW",
+            "userInteraction": "REQUIRED",
+            "scope": "CHANGED",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "LOW",
+            "availabilityImpact": "NONE"
+          },
+          "exploitabilityScore": 2.3,
+          "impactScore": 2.7
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2024-07-12T19:30:41.171743Z",
+            "id": "CVE-2024-3850",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "ics-cert@hq.dhs.gov",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-79"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "operator": "AND",
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:uniview:nvr301-04s2-p4_firmware:*:*:*:*:*:*:*:*",
+                "versionEndExcluding": "nvr-b3801.20.17.240507",
+                "matchCriteriaId": "087BD43C-9237-4C7D-923E-0CFAA2A5E976"
+              }
+            ]
+          },
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": false,
+                "criteria": "cpe:2.3:h:uniview:nvr301-04s2-p4:-:*:*:*:*:*:*:*",
+                "matchCriteriaId": "5CD63D99-65D2-4E52-BFD4-10D317D941D9"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-24-156-01",
+        "source": "ics-cert@hq.dhs.gov",
+        "tags": [
+          "Third Party Advisory",
+          "US Government Resource"
+        ]
+      },
+      {
+        "url": "https://github.com/r3naissance/nuclei-templates/blob/main/http/cves/2024/CVE-2024-3850.yaml",
+        "source": "af854a3a-2127-422b-91ae-364da2661108"
+      },
+      {
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-24-156-01",
+        "source": "af854a3a-2127-422b-91ae-364da2661108",
+        "tags": [
+          "Third Party Advisory",
+          "US Government Resource"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-134931",
+    "sourceIdentifier": "94840d3b-273f-4394-8a3a-23e618158e9a",
+    "published": "2026-11-25T07:17:18.463",
+    "lastModified": "2026-11-25T07:17:18.463",
+    "vulnStatus": "Received",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Buffer overflow vulnerabilities exist in some Uniview NVR products. An authenticated attacker could exploit these vulnerabilities by sending specially crafted packets to affected devices. Successful exploitation may result in a temporary web service denial of service (DoS)."
+      }
+    ],
+    "affected": [
+      {
+        "source": "94840d3b-273f-4394-8a3a-23e618158e9a",
+        "affectedData": [
+          {
+            "vendor": "Uniview",
+            "product": "NVR",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "https://global.uniview.com/About_Us/Security/Notice/202611/1240103_140493_0.htm",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "94840d3b-273f-4394-8a3a-23e618158e9a",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H",
+            "baseScore": 4.9,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "HIGH",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "NONE",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 1.2,
+          "impactScore": 3.6
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "94840d3b-273f-4394-8a3a-23e618158e9a",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-121"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://global.uniview.com/About_Us/Security/Notice/202611/1240103_140493_0.htm",
+        "source": "94840d3b-273f-4394-8a3a-23e618158e9a"
+      }
+    ]
+  }
+]

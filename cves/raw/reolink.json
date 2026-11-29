@@ -1,0 +1,2875 @@
+[
+  {
+    "id": "CVE-2024-48644",
+    "sourceIdentifier": "cve@mitre.org",
+    "published": "2024-10-22T22:15:05.970",
+    "lastModified": "2026-06-17T07:58:39.393",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Accounts enumeration vulnerability in the Login Component of Reolink Duo 2 WiFi Camera (Firmware Version v3.0.0.1889_23031701) allows remote attackers to determine valid user accounts via login attempts. This can lead to the enumeration of user accounts and potentially facilitate other attacks, such as brute-forcing of passwords. The vulnerability arises from the application responding differently to login attempts with valid and invalid usernames."
+      },
+      {
+        "lang": "es",
+        "value": "La vulnerabilidad de enumeraci\u00f3n de cuentas en el componente de inicio de sesi\u00f3n de Reolink Duo 2 WiFi Camera (versi\u00f3n de firmware v3.0.0.1889_23031701) permite a atacantes remotos determinar cuentas de usuario v\u00e1lidas mediante intentos de inicio de sesi\u00f3n. Esto puede dar lugar a la enumeraci\u00f3n de cuentas de usuario y, potencialmente, facilitar otros ataques, como la fuerza bruta de contrase\u00f1as. La vulnerabilidad surge de que la aplicaci\u00f3n responde de forma diferente a los intentos de inicio de sesi\u00f3n con nombres de usuario v\u00e1lidos e inv\u00e1lidos."
+      }
+    ],
+    "affected": [
+      {
+        "source": "cve@mitre.org",
+        "affectedData": [
+          {
+            "vendor": "n/a",
+            "product": "n/a",
+            "versions": [
+              {
+                "version": "n/a",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "affectedData": [
+          {
+            "vendor": "reolink",
+            "product": "duo_2_wifi_camera_firmware",
+            "defaultStatus": "unknown",
+            "cpes": [
+              "cpe:2.3:o:reolink:duo_2_wifi_camera_firmware:*:*:*:*:*:*:*:*"
+            ],
+            "versions": [
+              {
+                "version": "3.0.0.1889_23031701",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+            "baseScore": 5.3,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "NONE",
+            "availabilityImpact": "NONE"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 1.4
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2024-10-23T18:01:09.704155Z",
+            "id": "CVE-2024-48644",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "yes"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-203"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://github.com/rosembergpro/CVE-2024-48644",
+        "source": "cve@mitre.org"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-55619",
+    "sourceIdentifier": "cve@mitre.org",
+    "published": "2025-08-22T17:15:32.727",
+    "lastModified": "2026-06-17T09:41:53.700",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Reolink v4.54.0.4.20250526 was discovered to contain a hardcoded encryption key and initialization vector. An attacker can leverage this vulnerability to decrypt access tokens and web session tokens stored inside the app via reverse engineering."
+      },
+      {
+        "lang": "es",
+        "value": "Se descubri\u00f3 que Reolink v4.54.0.4.20250526 conten\u00eda una clave de cifrado y un vector de inicializaci\u00f3n codificados. Un atacante podr\u00eda aprovechar esta vulnerabilidad para descifrar los tokens de acceso y de sesi\u00f3n web almacenados en la aplicaci\u00f3n mediante ingenier\u00eda inversa."
+      }
+    ],
+    "affected": [
+      {
+        "source": "cve@mitre.org",
+        "affectedData": [
+          {
+            "vendor": "n/a",
+            "product": "n/a",
+            "versions": [
+              {
+                "version": "n/a",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 9.8,
+            "baseSeverity": "CRITICAL",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 5.9
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-08-26T13:32:07.242770Z",
+            "id": "CVE-2025-55619",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "yes"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-321"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:a:reolink:reolink:4.54.0.4.20250526:*:*:*:*:android:*:*",
+                "matchCriteriaId": "70143B66-5C3A-4F6C-9CCE-C6048C950695"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://cwe.mitre.org/data/definitions/321.html",
+        "source": "cve@mitre.org",
+        "tags": [
+          "Product"
+        ]
+      },
+      {
+        "url": "https://cwe.mitre.org/data/definitions/329.html",
+        "source": "cve@mitre.org",
+        "tags": [
+          "Product"
+        ]
+      },
+      {
+        "url": "https://developer.android.com/reference/kotlin/androidx/security/crypto/EncryptedSharedPreferences",
+        "source": "cve@mitre.org",
+        "tags": [
+          "Third Party Advisory"
+        ]
+      },
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-25173",
+        "source": "cve@mitre.org",
+        "tags": [
+          "Not Applicable"
+        ]
+      },
+      {
+        "url": "https://www.notion.so/Reolink-Android-App-Uses-Hardcoded-AES-Key-and-IV-for-Sensitive-Data-Decryption-21a43700364280dc95bedcf6ac1a5db0",
+        "source": "cve@mitre.org",
+        "tags": [
+          "Exploit",
+          "Third Party Advisory"
+        ]
+      },
+      {
+        "url": "https://relieved-knuckle-264.notion.site/Reolink-Android-App-Uses-Hardcoded-AES-Key-and-IV-for-Sensitive-Data-Decryption-21a43700364280dc95bedcf6ac1a5db0",
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "tags": [
+          "Exploit",
+          "Third Party Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-55620",
+    "sourceIdentifier": "cve@mitre.org",
+    "published": "2025-08-22T17:15:32.877",
+    "lastModified": "2026-06-17T09:41:53.850",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "A cross-site scripting (XSS) vulnerability in the valuateJavascript() function of Reolink v4.54.0.4.20250526 allows attackers to execute arbitrary web scripts or HTML via a crafted payload."
+      },
+      {
+        "lang": "es",
+        "value": "Una vulnerabilidad de cross-site scripting (XSS) en la funci\u00f3n valuateJavascript() de Reolink v4.54.0.4.20250526 permite a los atacantes ejecutar scripts web o HTML arbitrarios a trav\u00e9s de un payload manipuladao."
+      }
+    ],
+    "affected": [
+      {
+        "source": "cve@mitre.org",
+        "affectedData": [
+          {
+            "vendor": "n/a",
+            "product": "n/a",
+            "versions": [
+              {
+                "version": "n/a",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+            "baseScore": 6.1,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "REQUIRED",
+            "scope": "CHANGED",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "LOW",
+            "availabilityImpact": "NONE"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 2.7
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-08-22T17:46:22.847625Z",
+            "id": "CVE-2025-55620",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-79"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:a:reolink:reolink:4.54.0.4.20250526:*:*:*:*:android:*:*",
+                "matchCriteriaId": "70143B66-5C3A-4F6C-9CCE-C6048C950695"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://relieved-knuckle-264.notion.site/Reolink-javascript-injection-qr-code-21a43700364280eaa76fd56a01b25410",
+        "source": "cve@mitre.org",
+        "tags": [
+          "Exploit",
+          "Third Party Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-55621",
+    "sourceIdentifier": "cve@mitre.org",
+    "published": "2025-08-22T17:15:33.023",
+    "lastModified": "2026-06-17T09:41:54.010",
+    "vulnStatus": "Analyzed",
+    "cveTags": [
+      {
+        "sourceIdentifier": "cve@mitre.org",
+        "tags": [
+          "disputed"
+        ]
+      }
+    ],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "An Insecure Direct Object Reference (IDOR) vulnerability in Reolink v4.54.0.4.20250526 allows unauthorized attackers to access and download other users' profile photos via a crafted URL. NOTE: this is disputed by the Supplier because it is intentional behavior; the photos are part of a social platform on which users expect to find one another."
+      },
+      {
+        "lang": "es",
+        "value": "Una vulnerabilidad de referencia directa a objetos inseguros (IDOR) en Reolink v4.54.0.4.20250526 permite a atacantes no autorizados acceder y descargar las fotos de perfil de otros usuarios a trav\u00e9s de una URL manipulada por ellos."
+      }
+    ],
+    "affected": [
+      {
+        "source": "cve@mitre.org",
+        "affectedData": [
+          {
+            "vendor": "n/a",
+            "product": "n/a",
+            "versions": [
+              {
+                "version": "n/a",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+            "baseScore": 6.5,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "LOW",
+            "availabilityImpact": "NONE"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 2.5
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-09-04T14:36:35.553924Z",
+            "id": "CVE-2025-55621",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "yes"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-639"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:a:reolink:reolink:4.54.0.4.20250526:*:*:*:*:android:*:*",
+                "matchCriteriaId": "70143B66-5C3A-4F6C-9CCE-C6048C950695"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://relieved-knuckle-264.notion.site/Reolink-Download-a-profile-due-to-IDOR-21a43700364280ef9fc1ffb9c484a03e?source=copy_link",
+        "source": "cve@mitre.org",
+        "tags": [
+          "Exploit",
+          "Third Party Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-55622",
+    "sourceIdentifier": "cve@mitre.org",
+    "published": "2025-08-22T17:15:33.187",
+    "lastModified": "2026-06-17T09:41:54.163",
+    "vulnStatus": "Analyzed",
+    "cveTags": [
+      {
+        "sourceIdentifier": "cve@mitre.org",
+        "tags": [
+          "disputed"
+        ]
+      }
+    ],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Reolink v4.54.0.4.20250526 was discovered to contain a task hijacking vulnerability due to inappropriate taskAffinity settings. NOTE: this is disputed by the Supplier because it is intentional behavior to ensure a predictable user experience."
+      },
+      {
+        "lang": "es",
+        "value": "Se descubri\u00f3 que Reolink v4.54.0.4.20250526 conten\u00eda una vulnerabilidad de secuestro de tareas debido a configuraciones de taskAffinity inadecuadas."
+      }
+    ],
+    "affected": [
+      {
+        "source": "cve@mitre.org",
+        "affectedData": [
+          {
+            "vendor": "n/a",
+            "product": "n/a",
+            "versions": [
+              {
+                "version": "n/a",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:L",
+            "baseScore": 6.5,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "NONE",
+            "availabilityImpact": "LOW"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 2.5
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-08-22T17:52:23.077290Z",
+            "id": "CVE-2025-55622",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-491"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:a:reolink:reolink:4.54.0.4.20250526:*:*:*:*:android:*:*",
+                "matchCriteriaId": "70143B66-5C3A-4F6C-9CCE-C6048C950695"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://relieved-knuckle-264.notion.site/Reolink-Task-Hijacking-21a437003642808ba21fd79530a21e96",
+        "source": "cve@mitre.org",
+        "tags": [
+          "Exploit",
+          "Third Party Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-55623",
+    "sourceIdentifier": "cve@mitre.org",
+    "published": "2025-08-22T17:15:33.327",
+    "lastModified": "2026-06-17T09:41:54.320",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "An issue in the lock screen component of Reolink v4.54.0.4.20250526 allows attackers to bypass authentication via using an ADB (Android Debug Bridge)."
+      },
+      {
+        "lang": "es",
+        "value": "Un problema en el componente de pantalla de bloqueo de Reolink v4.54.0.4.20250526 permite a los atacantes eludir la autenticaci\u00f3n mediante el uso de un ADB (Android Debug Bridge)."
+      }
+    ],
+    "affected": [
+      {
+        "source": "cve@mitre.org",
+        "affectedData": [
+          {
+            "vendor": "n/a",
+            "product": "n/a",
+            "versions": [
+              {
+                "version": "n/a",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L",
+            "baseScore": 5.4,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "REQUIRED",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "NONE",
+            "availabilityImpact": "LOW"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 2.5
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-08-22T17:54:40.644713Z",
+            "id": "CVE-2025-55623",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-288"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:a:reolink:reolink:4.54.0.4.20250526:*:*:*:*:android:*:*",
+                "matchCriteriaId": "70143B66-5C3A-4F6C-9CCE-C6048C950695"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://relieved-knuckle-264.notion.site/Reolink-App-lock-screen-Bypass-21a437003642804f869fde8535d18a3f?source=copy_link",
+        "source": "cve@mitre.org",
+        "tags": [
+          "Exploit",
+          "Third Party Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-55624",
+    "sourceIdentifier": "cve@mitre.org",
+    "published": "2025-08-22T17:15:34.107",
+    "lastModified": "2026-06-17T09:41:54.477",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "An intent redirection vulnerability in Reolink v4.54.0.4.20250526 allows unauthorized attackers to access internal functions or access non-public components."
+      },
+      {
+        "lang": "es",
+        "value": "Una vulnerabilidad de redirecci\u00f3n de intenciones en Reolink v4.54.0.4.20250526 permite a atacantes no autorizados acceder a funciones internas o acceder a componentes no p\u00fablicos."
+      }
+    ],
+    "affected": [
+      {
+        "source": "cve@mitre.org",
+        "affectedData": [
+          {
+            "vendor": "n/a",
+            "product": "n/a",
+            "versions": [
+              {
+                "version": "n/a",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+            "baseScore": 5.3,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "NONE",
+            "availabilityImpact": "NONE"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 1.4
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-08-22T19:58:03.687813Z",
+            "id": "CVE-2025-55624",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-601"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:a:reolink:reolink:4.54.0.4.20250526:*:*:*:*:android:*:*",
+                "matchCriteriaId": "70143B66-5C3A-4F6C-9CCE-C6048C950695"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://relieved-knuckle-264.notion.site/Reolink-Intent-Redirection-21a43700364280cabb8bcce817ab1879?pvs=143",
+        "source": "cve@mitre.org",
+        "tags": [
+          "Exploit",
+          "Third Party Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-55625",
+    "sourceIdentifier": "cve@mitre.org",
+    "published": "2025-08-22T17:15:34.250",
+    "lastModified": "2026-06-17T09:41:54.623",
+    "vulnStatus": "Analyzed",
+    "cveTags": [
+      {
+        "sourceIdentifier": "cve@mitre.org",
+        "tags": [
+          "disputed"
+        ]
+      }
+    ],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "An open redirect vulnerability in Reolink v4.54.0.4.20250526 allows attackers to redirect users to a malicious site via a crafted URL. NOTE: this is disputed by the Supplier because it is intentional behavior that supports redirection to Alexa URLs, which are not guaranteed to remain at the same domain indefinitely."
+      },
+      {
+        "lang": "es",
+        "value": "Una vulnerabilidad de redirecci\u00f3n abierta en Reolink v4.54.0.4.20250526 permite a los atacantes redirigir a los usuarios a un sitio malicioso a trav\u00e9s de una URL manipulada."
+      }
+    ],
+    "affected": [
+      {
+        "source": "cve@mitre.org",
+        "affectedData": [
+          {
+            "vendor": "n/a",
+            "product": "n/a",
+            "versions": [
+              {
+                "version": "n/a",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:L",
+            "baseScore": 6.3,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "REQUIRED",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "LOW",
+            "availabilityImpact": "LOW"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 3.4
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-08-22T19:59:39.987905Z",
+            "id": "CVE-2025-55625",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-601"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:a:reolink:reolink:4.54.0.4.20250526:*:*:*:*:android:*:*",
+                "matchCriteriaId": "70143B66-5C3A-4F6C-9CCE-C6048C950695"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://cwe.mitre.org/data/definitions/601.html",
+        "source": "cve@mitre.org",
+        "tags": [
+          "Third Party Advisory"
+        ]
+      },
+      {
+        "url": "https://relieved-knuckle-264.notion.site/Reolink-Deeplink-Redirect-21b437003642804a865af2fb02942f66",
+        "source": "cve@mitre.org",
+        "tags": [
+          "Exploit",
+          "Third Party Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-55626",
+    "sourceIdentifier": "cve@mitre.org",
+    "published": "2025-08-22T17:15:34.400",
+    "lastModified": "2026-06-17T09:41:54.780",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "An Insecure Direct Object Reference (IDOR) vulnerability in Reolink Smart 2K+ Plug-in Wi-Fi Video Doorbell with Chime - firmware v3.0.0.4662_2503122283 allows unauthorized attackers to access the Admin-only settings and edit the session storage."
+      },
+      {
+        "lang": "es",
+        "value": "Una vulnerabilidad de referencia directa a objetos inseguros (IDOR) en Reolink Smart 2K+ Plug-in Wi-Fi Video Doorbell with Chime - firmware v3.0.0.4662_2503122283 permite a atacantes no autorizados acceder a la configuraci\u00f3n de solo administrador y editar el almacenamiento de la sesi\u00f3n."
+      }
+    ],
+    "affected": [
+      {
+        "source": "cve@mitre.org",
+        "affectedData": [
+          {
+            "vendor": "n/a",
+            "product": "n/a",
+            "versions": [
+              {
+                "version": "n/a",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+            "baseScore": 5.3,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "NONE",
+            "availabilityImpact": "NONE"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 1.4
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-08-22T20:00:49.221201Z",
+            "id": "CVE-2025-55626",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-284"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://relieved-knuckle-264.notion.site/Access-the-Administrator-Settings-page-with-IDOR-23c43700364280c3a8fccc2bbdcda78c?source=copy_link",
+        "source": "cve@mitre.org"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-55627",
+    "sourceIdentifier": "cve@mitre.org",
+    "published": "2025-08-22T17:15:34.550",
+    "lastModified": "2026-06-17T09:41:54.927",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Insufficient privilege verification in Reolink Smart 2K+ Plug-in Wi-Fi Video Doorbell with Chime - firmware v3.0.0.4662_2503122283 allows authenticated attackers to create accounts with elevated privileges."
+      },
+      {
+        "lang": "es",
+        "value": "La verificaci\u00f3n de privilegios insuficiente Reolink Smart 2K+ Plug-in Wi-Fi Video Doorbell with Chime - firmware v3.0.0.4662_2503122283 permite que atacantes autenticados creen cuentas con privilegios elevados."
+      }
+    ],
+    "affected": [
+      {
+        "source": "cve@mitre.org",
+        "affectedData": [
+          {
+            "vendor": "n/a",
+            "product": "n/a",
+            "versions": [
+              {
+                "version": "n/a",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+            "baseScore": 5.3,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "NONE",
+            "availabilityImpact": "NONE"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 1.4
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-08-22T18:02:58.607776Z",
+            "id": "CVE-2025-55627",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-269"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://relieved-knuckle-264.notion.site/Account-Takeover-Create-Account-23c43700364280c2b0bddba94a9362ed",
+        "source": "cve@mitre.org"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-55629",
+    "sourceIdentifier": "cve@mitre.org",
+    "published": "2025-08-22T17:15:34.730",
+    "lastModified": "2026-06-17T09:41:55.077",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Insecure permissions in Reolink Smart 2K+ Plug-in Wi-Fi Video Doorbell with Chime - firmware v3.0.0.4662_2503122283 allow attackers to arbitrarily change other users' passwords via manipulation of the userName value."
+      },
+      {
+        "lang": "es",
+        "value": "Los permisos inseguros en Reolink Smart 2K+ Plug-in Wi-Fi Video Doorbell with Chime - firmware v3.0.0.4662_2503122283 permiten a los atacantes cambiar arbitrariamente las contrase\u00f1as de otros usuarios mediante la manipulaci\u00f3n del valor del nombre de usuario."
+      }
+    ],
+    "affected": [
+      {
+        "source": "cve@mitre.org",
+        "affectedData": [
+          {
+            "vendor": "n/a",
+            "product": "n/a",
+            "versions": [
+              {
+                "version": "n/a",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+            "baseScore": 6.5,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "LOW",
+            "availabilityImpact": "NONE"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 2.5
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-08-22T18:01:40.898805Z",
+            "id": "CVE-2025-55629",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-378"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://relieved-knuckle-264.notion.site/Account-Takeover-Change-password-23c437003642806bb821fec983aedb9f?source=copy_link",
+        "source": "cve@mitre.org"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-55630",
+    "sourceIdentifier": "cve@mitre.org",
+    "published": "2025-08-22T17:15:34.873",
+    "lastModified": "2026-06-17T09:41:55.220",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "A discrepancy in the error message returned by the login function of Reolink Smart 2K+ Plug-in Wi-Fi Video Doorbell with Chime - firmware v3.0.0.4662_2503122283 when entering the wrong username and password allows attackers to enumerate existing accounts."
+      },
+      {
+        "lang": "es",
+        "value": "Una discrepancia en el mensaje de error devuelto por la funci\u00f3n de inicio de sesi\u00f3n del Reolink Smart 2K+ Plug-in Wi-Fi Video Doorbell with Chime - firmware v3.0.0.4662_2503122283 al ingresar un nombre de usuario y una contrase\u00f1a incorrectos permite a los atacantes enumerar las cuentas existentes."
+      }
+    ],
+    "affected": [
+      {
+        "source": "cve@mitre.org",
+        "affectedData": [
+          {
+            "vendor": "n/a",
+            "product": "n/a",
+            "versions": [
+              {
+                "version": "n/a",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "nvd@nist.gov",
+          "type": "Primary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+            "baseScore": 7.3,
+            "baseSeverity": "HIGH",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "LOW",
+            "availabilityImpact": "LOW"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 3.4
+        },
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+            "baseScore": 7.3,
+            "baseSeverity": "HIGH",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "LOW",
+            "availabilityImpact": "LOW"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 3.4
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-08-22T18:00:10.349206Z",
+            "id": "CVE-2025-55630",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-284"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "operator": "AND",
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:reolink:smart_2k\\+_plug-in_wi-fi_video_doorbell_with_chime_firmware:3.0.0.4662_2503122283:*:*:*:*:*:*:*",
+                "matchCriteriaId": "1D426B4B-7913-43E6-A29F-B05F2ADC793A"
+              }
+            ]
+          },
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": false,
+                "criteria": "cpe:2.3:h:reolink:smart_2k\\+_plug-in_wi-fi_video_doorbell_with_chime:-:*:*:*:*:*:*:*",
+                "matchCriteriaId": "0D24D10B-3480-4109-97D6-687A6092A659"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://relieved-knuckle-264.notion.site/User-Enumeration-Vulnerability-23c43700364280b6a46ae6302818b77e?source=copy_link",
+        "source": "cve@mitre.org",
+        "tags": [
+          "Exploit",
+          "Third Party Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-55631",
+    "sourceIdentifier": "cve@mitre.org",
+    "published": "2025-08-22T17:15:35.017",
+    "lastModified": "2026-06-17T09:41:55.377",
+    "vulnStatus": "Deferred",
+    "cveTags": [
+      {
+        "sourceIdentifier": "cve@mitre.org",
+        "tags": [
+          "disputed"
+        ]
+      }
+    ],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Reolink Smart 2K+ Plug-in Wi-Fi Video Doorbell with Chime - firmware v3.0.0.4662_2503122283 was discovered to manage users' sessions system wide instead of an account-by-account basis, potentially leading to a Denial of Service (DoS) via resource exhaustion. NOTE: the Supplier reports that the system-wide limit is intentional."
+      },
+      {
+        "lang": "es",
+        "value": "Se descubri\u00f3 que Reolink Smart 2K+ Plug-in Wi-Fi Video Doorbell with Chime - firmware v3.0.0.4662_2503122283 administraba las sesiones de los usuarios en todo el sistema en lugar de cuenta por cuenta, lo que potencialmente pod\u00eda conducir a una denegaci\u00f3n de servicio (DoS) por agotamiento de recursos."
+      }
+    ],
+    "affected": [
+      {
+        "source": "cve@mitre.org",
+        "affectedData": [
+          {
+            "vendor": "n/a",
+            "product": "n/a",
+            "versions": [
+              {
+                "version": "n/a",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+            "baseScore": 4.0,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "LOCAL",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "NONE",
+            "availabilityImpact": "LOW"
+          },
+          "exploitabilityScore": 2.5,
+          "impactScore": 1.4
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-08-22T17:58:36.892023Z",
+            "id": "CVE-2025-55631",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-400"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://relieved-knuckle-264.notion.site/Token-max-Dos-23c437003642804db673cbd5449fcc67?source=copy_link",
+        "source": "cve@mitre.org"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-55634",
+    "sourceIdentifier": "cve@mitre.org",
+    "published": "2025-08-22T17:15:35.163",
+    "lastModified": "2026-06-17T09:41:55.527",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Incorrect access control in the RTMP server settings of Reolink Smart 2K+ Plug-in Wi-Fi Video Doorbell with Chime - firmware v3.0.0.4662_2503122283 allows unauthorized attackers to cause a Denial of Service (DoS) via initiating a large number of simultaneous ffmpeg-based stream pushes."
+      },
+      {
+        "lang": "es",
+        "value": "El control de acceso incorrecto en la configuraci\u00f3n del servidor RTMP de Reolink Smart 2K+ Plug-in Wi-Fi Video Doorbell with Chime - firmware v3.0.0.4662_2503122283 permite que atacantes no autorizados provoquen una denegaci\u00f3n de servicio (DoS) al iniciar una gran cantidad de env\u00edos simult\u00e1neos de transmisiones basadas en ffmpeg."
+      }
+    ],
+    "affected": [
+      {
+        "source": "cve@mitre.org",
+        "affectedData": [
+          {
+            "vendor": "n/a",
+            "product": "n/a",
+            "versions": [
+              {
+                "version": "n/a",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+            "baseScore": 7.5,
+            "baseSeverity": "HIGH",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "NONE",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 3.6
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-08-22T17:57:30.672503Z",
+            "id": "CVE-2025-55634",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-400"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "operator": "AND",
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:reolink:smart_2k\\+_plug-in_wi-fi_video_doorbell_with_chime_firmware:3.0.0.4662_2503122283:*:*:*:*:*:*:*",
+                "matchCriteriaId": "1D426B4B-7913-43E6-A29F-B05F2ADC793A"
+              }
+            ]
+          },
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": false,
+                "criteria": "cpe:2.3:h:reolink:smart_2k\\+_plug-in_wi-fi_video_doorbell_with_chime:-:*:*:*:*:*:*:*",
+                "matchCriteriaId": "0D24D10B-3480-4109-97D6-687A6092A659"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://cwe.mitre.org/data/definitions/306.html",
+        "source": "cve@mitre.org",
+        "tags": [
+          "Technical Description"
+        ]
+      },
+      {
+        "url": "https://cwe.mitre.org/data/definitions/400.html",
+        "source": "cve@mitre.org",
+        "tags": [
+          "Technical Description"
+        ]
+      },
+      {
+        "url": "https://relieved-knuckle-264.notion.site/RTMP-Injection-DoS-through-Unauthenticated-Stream-Publish-23c437003642800297c8c128b6117885?pvs=74",
+        "source": "cve@mitre.org",
+        "tags": [
+          "Exploit",
+          "Third Party Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-55637",
+    "sourceIdentifier": "cve@mitre.org",
+    "published": "2025-08-22T17:15:35.303",
+    "lastModified": "2026-06-17T09:41:55.687",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Reolink Smart 2K+ Plug-in Wi-Fi Video Doorbell with Chime - firmware v3.0.0.4662_2503122283 was discovered to contain a command injection vulnerability via the setddns_pip_system() function."
+      },
+      {
+        "lang": "es",
+        "value": "Se descubri\u00f3 que Reolink Smart 2K+ Plug-in Wi-Fi Video Doorbell with Chime - firmware v3.0.0.4662_2503122283 conten\u00eda una vulnerabilidad de inyecci\u00f3n de comandos a trav\u00e9s de la funci\u00f3n setddns_pip_system()."
+      }
+    ],
+    "affected": [
+      {
+        "source": "cve@mitre.org",
+        "affectedData": [
+          {
+            "vendor": "n/a",
+            "product": "n/a",
+            "versions": [
+              {
+                "version": "n/a",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "nvd@nist.gov",
+          "type": "Primary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 9.8,
+            "baseSeverity": "CRITICAL",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 5.9
+        },
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+            "baseScore": 6.5,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "LOW",
+            "availabilityImpact": "NONE"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 2.5
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-08-22T17:56:20.258052Z",
+            "id": "CVE-2025-55637",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "yes"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-77"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "operator": "AND",
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:reolink:smart_2k\\+_plug-in_wi-fi_video_doorbell_with_chime_firmware:3.0.0.4662_2503122283:*:*:*:*:*:*:*",
+                "matchCriteriaId": "1D426B4B-7913-43E6-A29F-B05F2ADC793A"
+              }
+            ]
+          },
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": false,
+                "criteria": "cpe:2.3:h:reolink:smart_2k\\+_plug-in_wi-fi_video_doorbell_with_chime:-:*:*:*:*:*:*:*",
+                "matchCriteriaId": "0D24D10B-3480-4109-97D6-687A6092A659"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://cwe.mitre.org/data/definitions/78.html",
+        "source": "cve@mitre.org",
+        "tags": [
+          "Technical Description"
+        ]
+      },
+      {
+        "url": "https://relieved-knuckle-264.notion.site/Reolink-camera-command-injection-Ddns-username-23f437003642800f83aef6b07f914212?pvs=74",
+        "source": "cve@mitre.org",
+        "tags": [
+          "Exploit",
+          "Third Party Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-60855",
+    "sourceIdentifier": "cve@mitre.org",
+    "published": "2025-10-16T19:15:33.367",
+    "lastModified": "2026-11-05T22:10:00.203",
+    "vulnStatus": "Deferred",
+    "cveTags": [
+      {
+        "sourceIdentifier": "cve@mitre.org",
+        "tags": [
+          "disputed"
+        ]
+      }
+    ],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Reolink Video Doorbell WiFi DB_566128M5MP_W performs insufficient validation of firmware update signatures. This allows attackers to load malicious firmware images, resulting in arbitrary code execution with root privileges. NOTE: this is disputed by the Supplier because the integrity of updates is instead assured via a \"private encryption algorithm\" and other \"tamper-proof verification.\""
+      },
+      {
+        "lang": "es",
+        "value": "Reolink Video Doorbell WiFi DB_566128M5MP_W realiza una validaci\u00f3n insuficiente de las firmas de actualizaci\u00f3n del firmware. Esto permite a los atacantes cargar im\u00e1genes de firmware maliciosas, lo que resulta en ejecuci\u00f3n de c\u00f3digo arbitrario con privilegios de root. NOTA: esto es disputado por el Proveedor porque la integridad de las actualizaciones se asegura en su lugar a trav\u00e9s de un \u2019algoritmo de cifrado privado\u2019 y otra \u2019verificaci\u00f3n a prueba de manipulaciones\u2019."
+      }
+    ],
+    "affected": [
+      {
+        "source": "cve@mitre.org",
+        "affectedData": [
+          {
+            "vendor": "n/a",
+            "product": "n/a",
+            "versions": [
+              {
+                "version": "n/a",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:L/I:H/A:N",
+            "baseScore": 5.1,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "LOCAL",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "HIGH",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "NONE"
+          },
+          "exploitabilityScore": 0.8,
+          "impactScore": 4.2
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-10-16T19:38:06.192895Z",
+            "id": "CVE-2025-60855",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-77"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://cybermaya.in/posts/Post-45/",
+        "source": "cve@mitre.org"
+      },
+      {
+        "url": "https://reolink.com/download-center/",
+        "source": "cve@mitre.org"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-60856",
+    "sourceIdentifier": "cve@mitre.org",
+    "published": "2025-10-20T16:15:39.380",
+    "lastModified": "2026-11-05T22:10:00.203",
+    "vulnStatus": "Deferred",
+    "cveTags": [
+      {
+        "sourceIdentifier": "cve@mitre.org",
+        "tags": [
+          "disputed"
+        ]
+      }
+    ],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Reolink Video Doorbell WiFi DB_566128M5MP_W allows root shell access through an unsecured UART/serial console. An attacker with physical access can connect to the exposed interface and execute arbitrary commands with root privileges. NOTE: this is disputed by the Supplier because of \"certain restrictions on users privately connecting serial port cables\" and because \"the root user has a password and it meets the requirements of password security complexity.\""
+      },
+      {
+        "lang": "es",
+        "value": "Reolink Video Doorbell WiFi DB_566128M5MP_W permite acceso a shell de root a trav\u00e9s de una consola UART/serie no segura. Un atacante con acceso f\u00edsico puede conectarse a la interfaz expuesta y ejecutar comandos arbitrarios con privilegios de root. NOTA: esto es disputado por el Proveedor debido a \u2019ciertas restricciones para que los usuarios conecten cables de puerto serie de forma privada\u2019 y porque \u2019el usuario root tiene una contrase\u00f1a y cumple con los requisitos de complejidad de seguridad de contrase\u00f1as\u2019."
+      }
+    ],
+    "affected": [
+      {
+        "source": "cve@mitre.org",
+        "affectedData": [
+          {
+            "vendor": "n/a",
+            "product": "n/a",
+            "versions": [
+              {
+                "version": "n/a",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 6.8,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "PHYSICAL",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 0.9,
+          "impactScore": 5.9
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-10-20T16:11:35.269665Z",
+            "id": "CVE-2025-60856",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-306"
+          },
+          {
+            "lang": "en",
+            "value": "CWE-922"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://cybermaya.in/posts/Post-46/",
+        "source": "cve@mitre.org"
+      },
+      {
+        "url": "https://reolink.com/download-center/",
+        "source": "cve@mitre.org"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-56799",
+    "sourceIdentifier": "cve@mitre.org",
+    "published": "2025-10-21T19:21:22.663",
+    "lastModified": "2026-11-05T22:10:00.203",
+    "vulnStatus": "Analyzed",
+    "cveTags": [
+      {
+        "sourceIdentifier": "cve@mitre.org",
+        "tags": [
+          "disputed"
+        ]
+      }
+    ],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Reolink desktop application 8.18.12 contains a command injection vulnerability in its scheduled cache-clearing mechanism via a crafted folder name. NOTE: this is disputed by the Supplier because a crafted folder name would arise only if the local user were attacking himself."
+      },
+      {
+        "lang": "es",
+        "value": "La aplicaci\u00f3n de escritorio Reolink 8.18.12 contiene una vulnerabilidad de inyecci\u00f3n de comandos en su mecanismo programado de limpieza de cach\u00e9 a trav\u00e9s de un nombre de carpeta manipulado. NOTA: esto es disputado por el Proveedor porque un nombre de carpeta manipulado solo surgir\u00eda si el usuario local se estuviera atacando a s\u00ed mismo."
+      }
+    ],
+    "affected": [
+      {
+        "source": "cve@mitre.org",
+        "affectedData": [
+          {
+            "vendor": "n/a",
+            "product": "n/a",
+            "versions": [
+              {
+                "version": "n/a",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+            "baseScore": 6.5,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "LOW",
+            "availabilityImpact": "NONE"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 2.5
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-10-21T20:10:08.422256Z",
+            "id": "CVE-2025-56799",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "yes"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-77"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:a:reolink:reolink:8.18.12:*:*:*:desktop:*:*:*",
+                "matchCriteriaId": "30EFCAEB-546D-449F-A08D-360DFF9CE745"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://github.com/shinyColumn/CVE-2025-56799",
+        "source": "cve@mitre.org",
+        "tags": [
+          "Exploit",
+          "Third Party Advisory"
+        ]
+      },
+      {
+        "url": "https://shinycolumn.notion.site/reolink-command-injection",
+        "source": "cve@mitre.org",
+        "tags": [
+          "Exploit",
+          "Third Party Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-56800",
+    "sourceIdentifier": "cve@mitre.org",
+    "published": "2025-10-21T19:21:22.780",
+    "lastModified": "2026-11-05T22:10:00.203",
+    "vulnStatus": "Analyzed",
+    "cveTags": [
+      {
+        "sourceIdentifier": "cve@mitre.org",
+        "tags": [
+          "disputed"
+        ]
+      }
+    ],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Reolink desktop application 8.18.12 contains a vulnerability in its local authentication mechanism. The application implements lock screen password logic entirely on the client side using JavaScript within an Electron resource file. Because the password is stored and returned via a modifiable JavaScript property(a.settingsManager.lockScreenPassword), an attacker can patch the return value to bypass authentication. NOTE: this is disputed by the Supplier because the lock-screen bypass would only occur if the local user modified his own instance of the application."
+      },
+      {
+        "lang": "es",
+        "value": "La aplicaci\u00f3n de escritorio Reolink 8.18.12 contiene una vulnerabilidad en su mecanismo de autenticaci\u00f3n local. La aplicaci\u00f3n implementa la l\u00f3gica de contrase\u00f1a de la pantalla de bloqueo completamente en el lado del cliente usando JavaScript dentro de un archivo de recursos de Electron. Debido a que la contrase\u00f1a se almacena y se devuelve a trav\u00e9s de una propiedad JavaScript modificable (a.settingsManager.lockScreenPassword), un atacante puede parchear el valor de retorno para omitir la autenticaci\u00f3n. NOTA: esto es disputado por el Proveedor porque la omisi\u00f3n de la pantalla de bloqueo solo ocurrir\u00eda si el usuario local modificara su propia instancia de la aplicaci\u00f3n."
+      }
+    ],
+    "affected": [
+      {
+        "source": "cve@mitre.org",
+        "affectedData": [
+          {
+            "vendor": "n/a",
+            "product": "n/a",
+            "versions": [
+              {
+                "version": "n/a",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+            "baseScore": 5.1,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "LOCAL",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "LOW",
+            "availabilityImpact": "NONE"
+          },
+          "exploitabilityScore": 2.5,
+          "impactScore": 2.5
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-10-21T20:34:16.597455Z",
+            "id": "CVE-2025-56800",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-290"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:a:reolink:reolink:8.18.12:*:*:*:desktop:*:*:*",
+                "matchCriteriaId": "30EFCAEB-546D-449F-A08D-360DFF9CE745"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://github.com/shinyColumn/CVE-2025-56800",
+        "source": "cve@mitre.org",
+        "tags": [
+          "Exploit",
+          "Third Party Advisory"
+        ]
+      },
+      {
+        "url": "https://shinycolumn.notion.site/reolink-auth-bypass",
+        "source": "cve@mitre.org",
+        "tags": [
+          "Exploit",
+          "Third Party Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-56801",
+    "sourceIdentifier": "cve@mitre.org",
+    "published": "2025-10-21T19:21:22.897",
+    "lastModified": "2026-11-05T22:10:00.203",
+    "vulnStatus": "Analyzed",
+    "cveTags": [
+      {
+        "sourceIdentifier": "cve@mitre.org",
+        "tags": [
+          "disputed"
+        ]
+      }
+    ],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "The Reolink Desktop Application 8.18.12 contains hardcoded credentials as the Initialization Vector (IV) in its AES-CFB encryption implementation allowing attackers with access to the application environment to reliably decrypt encrypted configuration data. NOTE: the Supplier's position is that material is not hardcoded and is instead randomly generated on each installation of the application."
+      },
+      {
+        "lang": "es",
+        "value": "La aplicaci\u00f3n de escritorio Reolink 8.18.12 contiene credenciales codificadas de forma r\u00edgida como el Vector de Inicializaci\u00f3n (IV) en su implementaci\u00f3n de cifrado AES-CFB, lo que permite a los atacantes con acceso al entorno de la aplicaci\u00f3n descifrar de forma fiable los datos de configuraci\u00f3n cifrados. NOTA: la postura del Proveedor es que el material no est\u00e1 codificado de forma r\u00edgida y, en su lugar, se genera aleatoriamente en cada instalaci\u00f3n de la aplicaci\u00f3n."
+      }
+    ],
+    "affected": [
+      {
+        "source": "cve@mitre.org",
+        "affectedData": [
+          {
+            "vendor": "n/a",
+            "product": "n/a",
+            "versions": [
+              {
+                "version": "n/a",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:L",
+            "baseScore": 5.1,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "LOCAL",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "NONE",
+            "availabilityImpact": "LOW"
+          },
+          "exploitabilityScore": 2.5,
+          "impactScore": 2.5
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-10-21T20:33:08.638689Z",
+            "id": "CVE-2025-56801",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-321"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:a:reolink:reolink:8.18.12:*:*:*:desktop:*:*:*",
+                "matchCriteriaId": "30EFCAEB-546D-449F-A08D-360DFF9CE745"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://github.com/shinyColumn/CVE-2025-56801",
+        "source": "cve@mitre.org",
+        "tags": [
+          "Exploit",
+          "Third Party Advisory"
+        ]
+      },
+      {
+        "url": "https://shinycolumn.notion.site/reolink-aes-iv",
+        "source": "cve@mitre.org",
+        "tags": [
+          "Exploit",
+          "Third Party Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-56802",
+    "sourceIdentifier": "cve@mitre.org",
+    "published": "2025-10-21T19:21:23.007",
+    "lastModified": "2026-11-05T22:10:00.203",
+    "vulnStatus": "Analyzed",
+    "cveTags": [
+      {
+        "sourceIdentifier": "cve@mitre.org",
+        "tags": [
+          "disputed"
+        ]
+      }
+    ],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "The Reolink desktop application uses a hard-coded and predictable AES encryption key to encrypt user configuration files allowing attackers with local access to decrypt sensitive application data stored in %APPDATA%. A different vulnerability than CVE-2025-56801. NOTE: the Supplier's position is that material is not hardcoded and is instead randomly generated on each installation of the application."
+      },
+      {
+        "lang": "es",
+        "value": "La aplicaci\u00f3n de escritorio Reolink utiliza una clave de cifrado AES codificada de forma r\u00edgida y predecible para cifrar archivos de configuraci\u00f3n de usuario, permitiendo a atacantes con acceso local descifrar datos sensibles de la aplicaci\u00f3n almacenados en %APPDATA%. Una vulnerabilidad diferente a CVE-2025-56801. NOTA: la posici\u00f3n del Proveedor es que el material no est\u00e1 codificado de forma r\u00edgida y, en su lugar, se genera aleatoriamente en cada instalaci\u00f3n de la aplicaci\u00f3n."
+      }
+    ],
+    "affected": [
+      {
+        "source": "cve@mitre.org",
+        "affectedData": [
+          {
+            "vendor": "n/a",
+            "product": "n/a",
+            "versions": [
+              {
+                "version": "n/a",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:L",
+            "baseScore": 5.1,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "LOCAL",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "NONE",
+            "availabilityImpact": "LOW"
+          },
+          "exploitabilityScore": 2.5,
+          "impactScore": 2.5
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-10-21T20:31:44.317610Z",
+            "id": "CVE-2025-56802",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-321"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:a:reolink:reolink:8.18.12:*:*:*:desktop:*:*:*",
+                "matchCriteriaId": "30EFCAEB-546D-449F-A08D-360DFF9CE745"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://github.com/shinyColumn/CVE-2025-56802",
+        "source": "cve@mitre.org",
+        "tags": [
+          "Exploit",
+          "Third Party Advisory"
+        ]
+      },
+      {
+        "url": "https://shinycolumn.notion.site/reolink-aes-key",
+        "source": "cve@mitre.org",
+        "tags": [
+          "Exploit",
+          "Third Party Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-60858",
+    "sourceIdentifier": "cve@mitre.org",
+    "published": "2025-10-28T16:15:39.277",
+    "lastModified": "2026-06-17T09:50:09.627",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Reolink Video Doorbell Wi-Fi DB_566128M5MP_W stores and transmits DDNS credentials in plaintext within its configuration and update scripts, allowing attackers to intercept or extract sensitive information."
+      },
+      {
+        "lang": "es",
+        "value": "Reolink Video Doorbell Wi-Fi DB_566128M5MP_W almacena y transmite credenciales DDNS en texto plano dentro de sus scripts de configuraci\u00f3n y actualizaci\u00f3n, permitiendo a los atacantes interceptar o extraer informaci\u00f3n sensible."
+      }
+    ],
+    "affected": [
+      {
+        "source": "cve@mitre.org",
+        "affectedData": [
+          {
+            "vendor": "n/a",
+            "product": "n/a",
+            "versions": [
+              {
+                "version": "n/a",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+            "baseScore": 7.5,
+            "baseSeverity": "HIGH",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "NONE",
+            "availabilityImpact": "NONE"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 3.6
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-10-29T14:23:12.378111Z",
+            "id": "CVE-2025-60858",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "yes"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-200"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://cybermaya.in/posts/Post-47/",
+        "source": "cve@mitre.org"
+      },
+      {
+        "url": "https://reolink.com/download-center/",
+        "source": "cve@mitre.org"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-57473",
+    "sourceIdentifier": "prodsec@nozominetworks.com",
+    "published": "2026-06-26T11:16:31.317",
+    "lastModified": "2026-10-25T22:10:00.150",
+    "vulnStatus": "Awaiting Analysis",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "A vulnerability exists in the netclient and factory services of Reolink Home Hub (versions prior to v3.3.0.456_26031911) due to the possibility of brute-force cracking the credentials. This issue could allow attackers on the same local network to intercept traffic between the Hub and associated cameras and compromise the credentials of connected cameras."
+      },
+      {
+        "lang": "es",
+        "value": "Existe una vulnerabilidad en los servicios netclient y factory de Reolink Home Hub (versiones anteriores a la v3.3.0.456_26031911) debido a la posibilidad de descifrado por fuerza bruta de las credenciales. Este problema podr\u00eda permitir a atacantes en la misma red local interceptar el tr\u00e1fico entre el Hub y las c\u00e1maras asociadas y comprometer las credenciales de las c\u00e1maras conectadas."
+      }
+    ],
+    "affected": [
+      {
+        "source": "prodsec@nozominetworks.com",
+        "affectedData": [
+          {
+            "vendor": "Reolink",
+            "product": "Home Hub",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "3.3.0.456_26031911",
+                "versionType": "semver",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV40": [
+        {
+          "source": "prodsec@nozominetworks.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "4.0",
+            "vectorString": "CVSS:4.0/AV:A/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+            "baseScore": 5.8,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "ADJACENT",
+            "attackComplexity": "LOW",
+            "attackRequirements": "PRESENT",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "vulnConfidentialityImpact": "NONE",
+            "vulnIntegrityImpact": "NONE",
+            "vulnAvailabilityImpact": "NONE",
+            "subConfidentialityImpact": "HIGH",
+            "subIntegrityImpact": "HIGH",
+            "subAvailabilityImpact": "HIGH",
+            "exploitMaturity": "NOT_DEFINED",
+            "confidentialityRequirement": "NOT_DEFINED",
+            "integrityRequirement": "NOT_DEFINED",
+            "availabilityRequirement": "NOT_DEFINED",
+            "modifiedAttackVector": "NOT_DEFINED",
+            "modifiedAttackComplexity": "NOT_DEFINED",
+            "modifiedAttackRequirements": "NOT_DEFINED",
+            "modifiedPrivilegesRequired": "NOT_DEFINED",
+            "modifiedUserInteraction": "NOT_DEFINED",
+            "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+            "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+            "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+            "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+            "modifiedSubIntegrityImpact": "NOT_DEFINED",
+            "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+            "Safety": "NOT_DEFINED",
+            "Automatable": "NOT_DEFINED",
+            "Recovery": "NOT_DEFINED",
+            "valueDensity": "NOT_DEFINED",
+            "vulnerabilityResponseEffort": "NOT_DEFINED",
+            "providerUrgency": "NOT_DEFINED"
+          }
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-06-26T12:01:38.503831Z",
+            "id": "CVE-2026-57473",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "prodsec@nozominetworks.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-1391"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://www.nozominetworks.com/labs/vulnerability-advisories-cve-2026-57473",
+        "source": "prodsec@nozominetworks.com"
+      }
+    ]
+  }
+]

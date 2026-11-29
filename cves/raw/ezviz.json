@@ -1,0 +1,736 @@
+[
+  {
+    "id": "CVE-2024-4063",
+    "sourceIdentifier": "cna@vuldb.com",
+    "published": "2024-04-23T19:15:46.870",
+    "lastModified": "2026-06-17T08:01:01.920",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "A vulnerability was found in EZVIZ CS-C6-21WFR-8 5.2.7 Build 170628. It has been classified as problematic. This affects an unknown part of the component Davinci Application. The manipulation leads to improper certificate validation. It is possible to initiate the attack remotely. The complexity of an attack is rather high. The exploitability is told to be difficult. The identifier VDB-261789 was assigned to this vulnerability. NOTE: The vendor was contacted early about this disclosure but did not respond in any way."
+      },
+      {
+        "lang": "es",
+        "value": "Una vulnerabilidad fue encontrada en EZVIZ CS-C6-21WFR-8 5.2.7 Build 170628 y clasificada como problem\u00e1tica. Una parte desconocida del componente Davinci Application afecta a una parte desconocida. La manipulaci\u00f3n conduce a una validaci\u00f3n incorrecta del certificado. Es posible iniciar el ataque de forma remota. La complejidad de un ataque es bastante alta. Se dice que la explotabilidad es dif\u00edcil. A esta vulnerabilidad se le asign\u00f3 el identificador VDB-261789. NOTA: Se contact\u00f3 primeramente con el proveedor sobre esta divulgaci\u00f3n, pero no respondi\u00f3 de ninguna manera."
+      }
+    ],
+    "affected": [
+      {
+        "source": "cna@vuldb.com",
+        "affectedData": [
+          {
+            "vendor": "EZVIZ",
+            "product": "CS-C6-21WFR-8",
+            "modules": [
+              "Davinci Application"
+            ],
+            "versions": [
+              {
+                "version": "5.2.7 Build 170628",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "affectedData": [
+          {
+            "vendor": "ezviz",
+            "product": "cs-c6-21wfr-8",
+            "defaultStatus": "unknown",
+            "cpes": [
+              "cpe:2.3:a:ezviz:cs-c6-21wfr-8:5.2.7:*:*:*:*:*:*:*"
+            ],
+            "versions": [
+              {
+                "version": "5.2.7",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "cna@vuldb.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
+            "baseScore": 3.7,
+            "baseSeverity": "LOW",
+            "attackVector": "NETWORK",
+            "attackComplexity": "HIGH",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "NONE",
+            "availabilityImpact": "NONE"
+          },
+          "exploitabilityScore": 2.2,
+          "impactScore": 1.4
+        }
+      ],
+      "cvssMetricV2": [
+        {
+          "source": "cna@vuldb.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "2.0",
+            "vectorString": "AV:N/AC:H/Au:N/C:P/I:N/A:N",
+            "baseScore": 2.6,
+            "accessVector": "NETWORK",
+            "accessComplexity": "HIGH",
+            "authentication": "NONE",
+            "confidentialityImpact": "PARTIAL",
+            "integrityImpact": "NONE",
+            "availabilityImpact": "NONE"
+          },
+          "baseSeverity": "LOW",
+          "exploitabilityScore": 4.9,
+          "impactScore": 2.9,
+          "acInsufInfo": false,
+          "obtainAllPrivilege": false,
+          "obtainUserPrivilege": false,
+          "obtainOtherPrivilege": false,
+          "userInteractionRequired": false
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2024-04-30T16:08:22.532135Z",
+            "id": "CVE-2024-4063",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "cna@vuldb.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-295"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://github.com/kzLiu2017/CVE_Document/blob/main/CVE_%20advisory_ezviz.pdf",
+        "source": "cna@vuldb.com"
+      },
+      {
+        "url": "https://vuldb.com/?ctiid.261789",
+        "source": "cna@vuldb.com"
+      },
+      {
+        "url": "https://vuldb.com/?id.261789",
+        "source": "cna@vuldb.com"
+      },
+      {
+        "url": "https://vuldb.com/?submit.316408",
+        "source": "cna@vuldb.com"
+      },
+      {
+        "url": "https://github.com/kzLiu2017/CVE_Document/blob/main/CVE_%20advisory_ezviz.pdf",
+        "source": "af854a3a-2127-422b-91ae-364da2661108"
+      },
+      {
+        "url": "https://vuldb.com/?ctiid.261789",
+        "source": "af854a3a-2127-422b-91ae-364da2661108"
+      },
+      {
+        "url": "https://vuldb.com/?id.261789",
+        "source": "af854a3a-2127-422b-91ae-364da2661108"
+      },
+      {
+        "url": "https://vuldb.com/?submit.316408",
+        "source": "af854a3a-2127-422b-91ae-364da2661108"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2024-42531",
+    "sourceIdentifier": "cve@mitre.org",
+    "published": "2024-08-23T17:15:09.833",
+    "lastModified": "2026-07-05T14:16:53.220",
+    "vulnStatus": "Deferred",
+    "cveTags": [
+      {
+        "sourceIdentifier": "cve@mitre.org",
+        "tags": [
+          "disputed"
+        ]
+      }
+    ],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Ezviz Internet PT Camera CS-CV246 D15655150 allows an unauthenticated host to access its live video stream by crafting a set of RTSP packets with a specific set of URLs that can be used to redirect the camera feed. NOTE: the vendor's perspective is that the Anonymous120386 sample code can establish RTSP protocol communictaion, but cannot obtain video or audio data; thus, there is no risk."
+      },
+      {
+        "lang": "es",
+        "value": "Ezviz Internet PT Camera CS-CV246 D15655150 permite que un host no autenticado acceda a su transmisi\u00f3n de video en vivo mediante la creaci\u00f3n de un conjunto de paquetes RTSP con un conjunto espec\u00edfico de URL que se pueden usar para redirigir la transmisi\u00f3n de la c\u00e1mara."
+      }
+    ],
+    "affected": [
+      {
+        "source": "cve@mitre.org",
+        "affectedData": [
+          {
+            "vendor": "n/a",
+            "product": "n/a",
+            "versions": [
+              {
+                "version": "n/a",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "affectedData": [
+          {
+            "vendor": "ezviz",
+            "product": "cs-cv246_firmware",
+            "defaultStatus": "unknown",
+            "cpes": [
+              "cpe:2.3:o:ezviz:cs-cv246_firmware:*:*:*:*:*:*:*:*"
+            ],
+            "versions": [
+              {
+                "version": "d15655150",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 9.8,
+            "baseSeverity": "CRITICAL",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 5.9
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2024-08-23T19:07:14.504764Z",
+            "id": "CVE-2024-42531",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "yes"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-20"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://github.com/Anonymous120386/Anonymous",
+        "source": "cve@mitre.org"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-32683",
+    "sourceIdentifier": "hsrc@hikvision.com",
+    "published": "2026-05-09T09:16:08.973",
+    "lastModified": "2026-07-25T11:10:00.100",
+    "vulnStatus": "Awaiting Analysis",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Some EZVIZ products utilize older versions of cloud feature modules with legacy API interfaces, which pose a data transmission risk. Attackers can exploit this by eavesdropping on network requests to obtain data.Users are advised to upgrade the app to the latest version and enable the video encryption feature."
+      },
+      {
+        "lang": "es",
+        "value": "Algunos productos EZVIZ utilizan versiones antiguas de m\u00f3dulos de funciones en la nube con interfaces de API heredadas, lo que plantea un riesgo de transmisi\u00f3n de datos. Los atacantes pueden explotar esto al interceptar solicitudes de red para obtener datos. Se aconseja a los usuarios que actualicen la aplicaci\u00f3n a la \u00faltima versi\u00f3n y activen la funci\u00f3n de cifrado de v\u00eddeo."
+      }
+    ],
+    "affected": [
+      {
+        "source": "hsrc@hikvision.com",
+        "affectedData": [
+          {
+            "vendor": "EZVIZ",
+            "product": "EZVIZ APP",
+            "versions": [
+              {
+                "version": "iOS: Versions prior to 7.3.1",
+                "status": "affected"
+              },
+              {
+                "version": "Android: Versions prior to 7.3.0.0210",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "hsrc@hikvision.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
+            "baseScore": 5.3,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "ADJACENT_NETWORK",
+            "attackComplexity": "HIGH",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "NONE",
+            "availabilityImpact": "NONE"
+          },
+          "exploitabilityScore": 1.6,
+          "impactScore": 3.6
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-05-11T17:29:08.128087Z",
+            "id": "CVE-2026-32683",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-319"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://www.ezviz.com/inter/trust-center/security/security-notice/2026.05.08",
+        "source": "hsrc@hikvision.com"
+      },
+      {
+        "url": "https://www.hikvision.com/en/support/cybersecurity/security-advisory/security-vulnerability-in-cloud-function-modules-of-some-hikvisi/",
+        "source": "hsrc@hikvision.com"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-86586",
+    "sourceIdentifier": "hsrc@hikvision.com",
+    "published": "2026-11-20T10:17:11.713",
+    "lastModified": "2026-11-27T15:17:41.950",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Certain EZVIZ devices are affected by a replay attack vulnerability (CWE-294). An attacker may intercept communication traffic and replay specific control commands, causing the device to execute unauthorized operations."
+      }
+    ],
+    "affected": [
+      {
+        "source": "hsrc@hikvision.com",
+        "affectedData": [
+          {
+            "vendor": "EZVIZ",
+            "product": "CS-C6N-R101-1G2WF",
+            "versions": [
+              {
+                "version": "versions below V5.3.8 build 260825",
+                "status": "affected"
+              }
+            ]
+          },
+          {
+            "vendor": "EZVIZ",
+            "product": "CS-TY1-R101-1G2WF",
+            "versions": [
+              {
+                "version": "versions below V5.3.8 build 260825",
+                "status": "affected"
+              }
+            ]
+          },
+          {
+            "vendor": "EZVIZ",
+            "product": "CS-TY2-R101-1G2WF",
+            "versions": [
+              {
+                "version": "versions below V5.3.8 build 260825",
+                "status": "affected"
+              }
+            ]
+          },
+          {
+            "vendor": "EZVIZ",
+            "product": "CS-H6c-R101-1G2WF",
+            "versions": [
+              {
+                "version": "versions below V5.3.8 build 260825",
+                "status": "affected"
+              }
+            ]
+          },
+          {
+            "vendor": "EZVIZ",
+            "product": "CS-C6N-R101-1G2WF-KJDS",
+            "versions": [
+              {
+                "version": "versions below V5.3.8 build 260825",
+                "status": "affected"
+              }
+            ]
+          },
+          {
+            "vendor": "EZVIZ",
+            "product": "CS-C6N-R101-1G2WF-KJ",
+            "versions": [
+              {
+                "version": "versions below V5.3.8 build 260825",
+                "status": "affected"
+              }
+            ]
+          },
+          {
+            "vendor": "EZVIZ",
+            "product": "CS-TY1-B0-1G2WF-TIMBRO",
+            "versions": [
+              {
+                "version": "versions below V5.3.8 build 260825",
+                "status": "affected"
+              }
+            ]
+          },
+          {
+            "vendor": "EZVIZ",
+            "product": "CS-C6N-B0-1G2WF",
+            "versions": [
+              {
+                "version": "versions below V5.3.8 build 260825",
+                "status": "affected"
+              }
+            ]
+          },
+          {
+            "vendor": "EZVIZ",
+            "product": "CS-TY1-B0-1G2WF",
+            "versions": [
+              {
+                "version": "versions below V5.3.8 build 260825",
+                "status": "affected"
+              }
+            ]
+          },
+          {
+            "vendor": "EZVIZ",
+            "product": "CS-TY2-B0-1G2WF",
+            "versions": [
+              {
+                "version": "versions below V5.3.8 build 260825",
+                "status": "affected"
+              }
+            ]
+          },
+          {
+            "vendor": "EZVIZ",
+            "product": "CS-C6N-B0-1G2WF-Blk",
+            "versions": [
+              {
+                "version": "versions below V5.3.8 build 260825",
+                "status": "affected"
+              }
+            ]
+          },
+          {
+            "vendor": "EZVIZ",
+            "product": "CS-C6N-B0-1G2WF-KJDS",
+            "versions": [
+              {
+                "version": "versions below V5.3.8 build 260825",
+                "status": "affected"
+              }
+            ]
+          },
+          {
+            "vendor": "EZVIZ",
+            "product": "CS-H80f-R100-8G444WKFL",
+            "versions": [
+              {
+                "version": "versions below V5.3.8 build 260903",
+                "status": "affected"
+              }
+            ]
+          },
+          {
+            "vendor": "EZVIZ",
+            "product": "CS-H7c-R101-8H44WF",
+            "versions": [
+              {
+                "version": "versions below V5.3.8 build 260903",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "hsrc@hikvision.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N",
+            "baseScore": 4.2,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "ADJACENT_NETWORK",
+            "attackComplexity": "HIGH",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "LOW",
+            "availabilityImpact": "NONE"
+          },
+          "exploitabilityScore": 1.6,
+          "impactScore": 2.5
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-11-20T14:27:29.502824Z",
+            "id": "CVE-2026-86586",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-294"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://www.ezviz.com/inter/trust-center/security/security-notice/Replay%20Attack",
+        "source": "hsrc@hikvision.com"
+      },
+      {
+        "url": "https://www.hikvision.com/en/support/cybersecurity/security-advisory/security-vulnerabilities-in-cloud-function-modules-of-some-hikvision-products/",
+        "source": "hsrc@hikvision.com"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-86587",
+    "sourceIdentifier": "hsrc@hikvision.com",
+    "published": "2026-11-20T10:17:11.867",
+    "lastModified": "2026-11-23T16:17:10.900",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Certain EZVIZ devices are affected by an improper certificate validation issue (CWE-295). An attacker may intercept communication traffic to conduct a man-in-the-middle attack."
+      }
+    ],
+    "affected": [
+      {
+        "source": "hsrc@hikvision.com",
+        "affectedData": [
+          {
+            "vendor": "EZVIZ",
+            "product": "Certain EZVIZ devices",
+            "versions": [
+              {
+                "version": "Not specified in advisory",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "hsrc@hikvision.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
+            "baseScore": 5.3,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "ADJACENT_NETWORK",
+            "attackComplexity": "HIGH",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "NONE",
+            "availabilityImpact": "NONE"
+          },
+          "exploitabilityScore": 1.6,
+          "impactScore": 3.6
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-11-20T18:13:21.275031Z",
+            "id": "CVE-2026-86587",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-295"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://www.ezviz.com/inter/trust-center/security/security-notice/Improper%20Certificate%20Validation",
+        "source": "hsrc@hikvision.com"
+      },
+      {
+        "url": "https://www.hikvision.com/en/support/cybersecurity/security-advisory/security-vulnerabilities-in-cloud-function-modules-of-some-hikvision-products/",
+        "source": "hsrc@hikvision.com"
+      }
+    ]
+  }
+]

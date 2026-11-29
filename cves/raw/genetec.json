@@ -1,0 +1,2417 @@
+[
+  {
+    "id": "CVE-2024-7059",
+    "sourceIdentifier": "security@genetec.com",
+    "published": "2024-11-05T13:15:03.963",
+    "lastModified": "2026-06-17T08:19:17.050",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "A high-severity vulnerability that can lead to arbitrary code execution on the system hosting the Web SDK role was found in the Genetec Security Center product line."
+      },
+      {
+        "lang": "es",
+        "value": "Se encontr\u00f3 una vulnerabilidad de alta gravedad que puede llevar a la ejecuci\u00f3n de c\u00f3digo arbitrario en la l\u00ednea de productos Genetec Security Center."
+      }
+    ],
+    "affected": [
+      {
+        "source": "security@genetec.com",
+        "affectedData": [
+          {
+            "vendor": "Genetec Inc.",
+            "product": "Genetec Security Center",
+            "defaultStatus": "unaffected",
+            "platforms": [
+              "Windows"
+            ],
+            "versions": [
+              {
+                "version": "<5.8.2.1",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">=5.8.2.1",
+                "versionType": "semver",
+                "status": "unaffected"
+              },
+              {
+                "version": ">=5.9.0.0 <5.9.5.8",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">=5.9.5.8",
+                "versionType": "semver",
+                "status": "unaffected"
+              },
+              {
+                "version": ">=5.10.0.0 <5.10.4.23",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">=5.10.4.23",
+                "versionType": "semver",
+                "status": "unaffected"
+              },
+              {
+                "version": ">=5.11.0.0 <5.11.3.13",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">=5.11.3.13",
+                "versionType": "semver",
+                "status": "unaffected"
+              },
+              {
+                "version": ">=5.12.0.0 <5.12.1.3",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">=5.12.1.3 <5.12.2.0",
+                "versionType": "semver",
+                "status": "unaffected"
+              },
+              {
+                "version": ">=5.12.2.0 <5.12.2.1",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">=5.12.2.1",
+                "versionType": "semver",
+                "status": "unaffected"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "affectedData": [
+          {
+            "vendor": "genetec",
+            "product": "security_center",
+            "defaultStatus": "unaffected",
+            "cpes": [
+              "cpe:2.3:a:genetec:security_center:*:*:*:*:*:*:*:*"
+            ],
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "5.8.2.1",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": "5.9.0.0",
+                "lessThan": "5.9.5.8",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": "5.10.0.0",
+                "lessThan": "5.10.4.23",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": "5.11.0.0",
+                "lessThan": "5.11.3.13",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": "5.12.0.0",
+                "lessThan": "5.12.1.3",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": "5.12.2.0",
+                "lessThan": "5.12.2.1",
+                "versionType": "semver",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV40": [
+        {
+          "source": "security@genetec.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "4.0",
+            "vectorString": "CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+            "baseScore": 8.9,
+            "baseSeverity": "HIGH",
+            "attackVector": "NETWORK",
+            "attackComplexity": "HIGH",
+            "attackRequirements": "PRESENT",
+            "privilegesRequired": "HIGH",
+            "userInteraction": "NONE",
+            "vulnConfidentialityImpact": "HIGH",
+            "vulnIntegrityImpact": "HIGH",
+            "vulnAvailabilityImpact": "HIGH",
+            "subConfidentialityImpact": "HIGH",
+            "subIntegrityImpact": "HIGH",
+            "subAvailabilityImpact": "HIGH",
+            "exploitMaturity": "NOT_DEFINED",
+            "confidentialityRequirement": "NOT_DEFINED",
+            "integrityRequirement": "NOT_DEFINED",
+            "availabilityRequirement": "NOT_DEFINED",
+            "modifiedAttackVector": "NOT_DEFINED",
+            "modifiedAttackComplexity": "NOT_DEFINED",
+            "modifiedAttackRequirements": "NOT_DEFINED",
+            "modifiedPrivilegesRequired": "NOT_DEFINED",
+            "modifiedUserInteraction": "NOT_DEFINED",
+            "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+            "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+            "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+            "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+            "modifiedSubIntegrityImpact": "NOT_DEFINED",
+            "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+            "Safety": "NOT_DEFINED",
+            "Automatable": "NOT_DEFINED",
+            "Recovery": "NOT_DEFINED",
+            "valueDensity": "NOT_DEFINED",
+            "vulnerabilityResponseEffort": "NOT_DEFINED",
+            "providerUrgency": "NOT_DEFINED"
+          }
+        }
+      ],
+      "cvssMetricV31": [
+        {
+          "source": "security@genetec.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+            "baseScore": 8.0,
+            "baseSeverity": "HIGH",
+            "attackVector": "NETWORK",
+            "attackComplexity": "HIGH",
+            "privilegesRequired": "HIGH",
+            "userInteraction": "NONE",
+            "scope": "CHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 1.3,
+          "impactScore": 6.0
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2024-11-05T15:06:17.075211Z",
+            "id": "CVE-2024-7059",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "security@genetec.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-470"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://resources.genetec.com/security-advisories/high-severity-vulnerability-affecting-security-center-web-sdk-role",
+        "source": "security@genetec.com"
+      },
+      {
+        "url": "https://ressources.genetec.com/bulletins-de-securite/vulnerabilite-de-haute-severite-affectant-le-role-sdk-web-de-security-center",
+        "source": "security@genetec.com"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2024-53821",
+    "sourceIdentifier": "audit@patchstack.com",
+    "published": "2024-12-06T14:15:24.497",
+    "lastModified": "2026-06-17T08:09:21.637",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Genetech Pie Register Premium allows Reflected XSS.This issue affects Pie Register Premium: from n/a before 3.8.3.3."
+      },
+      {
+        "lang": "es",
+        "value": "La vulnerabilidad de neutralizaci\u00f3n incorrecta de la entrada durante la generaci\u00f3n de p\u00e1ginas web ('Cross-site Scripting') en NotFound Pie Register Premium permite XSS reflejado. Este problema afecta a Pie Register Premium: desde n/a hasta n/a."
+      }
+    ],
+    "affected": [
+      {
+        "source": "audit@patchstack.com",
+        "affectedData": [
+          {
+            "vendor": "Genetech",
+            "product": "Pie Register Premium",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "n/a",
+                "lessThan": "3.8.3.3",
+                "versionType": "custom",
+                "status": "affected",
+                "changes": [
+                  {
+                    "at": "3.8.3.3",
+                    "status": "unaffected"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "audit@patchstack.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+            "baseScore": 7.1,
+            "baseSeverity": "HIGH",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "REQUIRED",
+            "scope": "CHANGED",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "LOW",
+            "availabilityImpact": "LOW"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 3.7
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2024-12-06T16:22:08.249194Z",
+            "id": "CVE-2024-53821",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "audit@patchstack.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-79"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://patchstack.com/database/wordpress/plugin/pie-register-premium/vulnerability/wordpress-pie-register-premium-plugin-3-8-3-3-cross-site-scripting-xss-vulnerability?_s_id=cve",
+        "source": "audit@patchstack.com"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2024-53822",
+    "sourceIdentifier": "audit@patchstack.com",
+    "published": "2024-12-09T13:15:41.507",
+    "lastModified": "2026-06-17T08:09:21.737",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Unrestricted Upload of File with Dangerous Type vulnerability in Genetech Pie Register Premium.This issue affects Pie Register Premium: from n/a before 3.8.3.3."
+      },
+      {
+        "lang": "es",
+        "value": "Vulnerabilidad de carga sin restricciones de archivos con tipo peligroso en Genetech Pie Register Premium. Este problema afecta a Pie Register Premium: desde n/a hasta 3.8.3.3."
+      }
+    ],
+    "affected": [
+      {
+        "source": "audit@patchstack.com",
+        "affectedData": [
+          {
+            "vendor": "Genetech",
+            "product": "Pie Register Premium",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "n/a",
+                "lessThan": "3.8.3.3",
+                "versionType": "custom",
+                "status": "affected",
+                "changes": [
+                  {
+                    "at": "3.8.3.3",
+                    "status": "unaffected"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "affectedData": [
+          {
+            "vendor": "genetechsolutions",
+            "product": "pie_register",
+            "defaultStatus": "unknown",
+            "cpes": [
+              "cpe:2.3:a:genetechsolutions:pie_register:*:*:*:*:*:*:*:*"
+            ],
+            "versions": [
+              {
+                "version": "0",
+                "lessThanOrEqual": "3.8.3.3",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "audit@patchstack.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+            "baseScore": 10.0,
+            "baseSeverity": "CRITICAL",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "CHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 6.0
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2024-12-09T13:34:18.374794Z",
+            "id": "CVE-2024-53822",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "yes"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "audit@patchstack.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-434"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://patchstack.com/database/wordpress/plugin/pie-register-premium/vulnerability/wordpress-pie-register-premium-plugin-3-8-3-3-arbitrary-file-upload-vulnerability?_s_id=cve",
+        "source": "audit@patchstack.com"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2024-52391",
+    "sourceIdentifier": "audit@patchstack.com",
+    "published": "2024-12-09T14:15:11.740",
+    "lastModified": "2026-06-17T08:07:08.310",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Missing Authorization vulnerability in Genetech Pie Register Premium.This issue affects Pie Register Premium: from n/a before 3.8.3.3."
+      },
+      {
+        "lang": "es",
+        "value": "Vulnerabilidad de autorizaci\u00f3n faltante en Genetech Pie Register Premium. Este problema afecta a Pie Register Premium: desde n/a hasta 3.8.3.3."
+      }
+    ],
+    "affected": [
+      {
+        "source": "audit@patchstack.com",
+        "affectedData": [
+          {
+            "vendor": "Genetech",
+            "product": "Pie Register Premium",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "n/a",
+                "lessThan": "3.8.3.3",
+                "versionType": "custom",
+                "status": "affected",
+                "changes": [
+                  {
+                    "at": "3.8.3.3",
+                    "status": "unaffected"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "affectedData": [
+          {
+            "vendor": "genetechsolutions",
+            "product": "pie_register",
+            "defaultStatus": "unknown",
+            "cpes": [
+              "cpe:2.3:a:genetechsolutions:pie_register:*:*:*:*:*:*:*:*"
+            ],
+            "versions": [
+              {
+                "version": "0",
+                "lessThanOrEqual": "3.8.3.3",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "audit@patchstack.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+            "baseScore": 5.3,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "LOW",
+            "availabilityImpact": "NONE"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 1.4
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2024-12-09T15:17:17.546659Z",
+            "id": "CVE-2024-52391",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "yes"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "audit@patchstack.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-862"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://patchstack.com/database/wordpress/plugin/pie-register-premium/vulnerability/wordpress-pie-register-premium-plugin-3-8-3-3-broken-access-control-vulnerability?_s_id=cve",
+        "source": "audit@patchstack.com"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-43027",
+    "sourceIdentifier": "security@genetec.com",
+    "published": "2025-10-30T15:15:37.440",
+    "lastModified": "2026-10-08T10:10:00.227",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "A critical severity vulnerability has been identified in the ALPR Manager role of Security Center that could allow attackers to gain administrative access to the Genetec Security Center system. The Genetec engineering team discovered this issue internally. There is currently no evidence that this vulnerability has been exploited in the wild."
+      },
+      {
+        "lang": "es",
+        "value": "Una vulnerabilidad de gravedad cr\u00edtica ha sido identificada en el rol de Administrador ALPR de Security Center que podr\u00eda permitir a atacantes obtener acceso administrativo al sistema Genetec Security Center. El equipo de ingenier\u00eda de Genetec descubri\u00f3 este problema internamente. Actualmente no hay evidencia de que esta vulnerabilidad haya sido explotada en la naturaleza."
+      }
+    ],
+    "affected": [
+      {
+        "source": "security@genetec.com",
+        "affectedData": [
+          {
+            "vendor": "Genetec Inc.",
+            "product": "Genetec Security Center",
+            "defaultStatus": "unaffected",
+            "platforms": [
+              "Windows"
+            ],
+            "versions": [
+              {
+                "version": ">=5.9.5.10",
+                "versionType": "semver",
+                "status": "unaffected"
+              },
+              {
+                "version": "<5.9.5.10",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">=5.10.4.29",
+                "versionType": "semver",
+                "status": "unaffected"
+              },
+              {
+                "version": ">=5.10.0.0 <5.10.4.29",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">=5.11.3.25",
+                "versionType": "semver",
+                "status": "unaffected"
+              },
+              {
+                "version": ">=5.11.0.0 <5.11.3.25",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">=5.12.2.12",
+                "versionType": "semver",
+                "status": "unaffected"
+              },
+              {
+                "version": ">=5.12.0.0 <5.12.2.12",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">=5.13.2.3",
+                "versionType": "semver",
+                "status": "unaffected"
+              },
+              {
+                "version": ">=5.13.0.0 <5.13.2.3",
+                "versionType": "semver",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "security@genetec.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 9.8,
+            "baseSeverity": "CRITICAL",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 5.9
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-10-31T03:55:30.850202Z",
+            "id": "CVE-2025-43027",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "yes"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "security@genetec.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-284"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://resources.genetec.com/security-advisories/critical-security-vulnerability-affecting-the-alpr-manager-role-of-security-center",
+        "source": "security@genetec.com"
+      },
+      {
+        "url": "https://ressources.genetec.com/avis-de-securite/faille-de-securite-critique-affectant-le-role-gestionnaire-rapi-de-security-center",
+        "source": "security@genetec.com"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-62748",
+    "sourceIdentifier": "audit@patchstack.com",
+    "published": "2025-12-31T12:16:18.097",
+    "lastModified": "2026-06-17T09:52:22.623",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Genetech Products Web and WooCommerce Addons for WPBakery Builder vc-addons-by-bit14 allows DOM-Based XSS.This issue affects Web and WooCommerce Addons for WPBakery Builder: from n/a through <= 1.5."
+      },
+      {
+        "lang": "es",
+        "value": "Neutralizaci\u00f3n Incorrecta de la Entrada Durante la Generaci\u00f3n de P\u00e1ginas Web ('Cross-site Scripting') vulnerabilidad en los Complementos Web y WooCommerce de Genetech Products para WPBakery Builder permite XSS basado en DOM. Este problema afecta a los Complementos Web y WooCommerce para WPBakery Builder: desde n/a hasta 1.5."
+      }
+    ],
+    "affected": [
+      {
+        "source": "audit@patchstack.com",
+        "affectedData": [
+          {
+            "vendor": "Genetech Products",
+            "product": "Web and WooCommerce Addons for WPBakery Builder",
+            "defaultStatus": "unaffected",
+            "collectionURL": "https://wordpress.org/plugins",
+            "packageName": "vc-addons-by-bit14",
+            "versions": [
+              {
+                "version": "0",
+                "lessThanOrEqual": "1.5",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "audit@patchstack.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L",
+            "baseScore": 6.5,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "LOW",
+            "userInteraction": "REQUIRED",
+            "scope": "CHANGED",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "LOW",
+            "availabilityImpact": "LOW"
+          },
+          "exploitabilityScore": 2.3,
+          "impactScore": 3.7
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-12-31T15:10:44.029175Z",
+            "id": "CVE-2025-62748",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "audit@patchstack.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-79"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://patchstack.com/database/Wordpress/Plugin/vc-addons-by-bit14/vulnerability/wordpress-web-and-woocommerce-addons-for-wpbakery-builder-plugin-1-5-cross-site-scripting-xss-vulnerability?_s_id=cve",
+        "source": "audit@patchstack.com"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-24577",
+    "sourceIdentifier": "audit@patchstack.com",
+    "published": "2026-01-23T15:16:15.480",
+    "lastModified": "2026-06-17T10:23:16.170",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Missing Authorization vulnerability in Genetech Products Pie Register pie-register allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Pie Register: from n/a through <= 3.8.4.8."
+      },
+      {
+        "lang": "es",
+        "value": "Vulnerabilidad de autorizaci\u00f3n faltante en Genetech Products Pie Register pie-register permite explotar niveles de seguridad de control de acceso configurados incorrectamente. Este problema afecta a Pie Register: desde n/a hasta &lt;= 3.8.4.7."
+      }
+    ],
+    "affected": [
+      {
+        "source": "audit@patchstack.com",
+        "affectedData": [
+          {
+            "vendor": "Genetech Products",
+            "product": "Pie Register",
+            "defaultStatus": "unaffected",
+            "collectionURL": "https://wordpress.org/plugins",
+            "packageName": "pie-register",
+            "versions": [
+              {
+                "version": "0",
+                "lessThanOrEqual": "3.8.4.8",
+                "versionType": "custom",
+                "status": "affected",
+                "changes": [
+                  {
+                    "at": "3.8.4.9",
+                    "status": "unaffected"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "audit@patchstack.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+            "baseScore": 5.3,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "LOW",
+            "availabilityImpact": "NONE"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 1.4
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-01-23T21:27:42.933029Z",
+            "id": "CVE-2026-24577",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "yes"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "audit@patchstack.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-862"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://patchstack.com/database/Wordpress/Plugin/pie-register/vulnerability/wordpress-pie-register-plugin-3-8-4-7-broken-access-control-vulnerability?_s_id=cve",
+        "source": "audit@patchstack.com"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-1790",
+    "sourceIdentifier": "security@genetec.com",
+    "published": "2026-02-13T17:16:10.917",
+    "lastModified": "2026-06-17T08:39:46.817",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Local privilege escalation in Genetec Sipelia Plugin. An authenticated low-privileged Windows user could exploit this vulnerability to gain elevated privileges on the affected system."
+      },
+      {
+        "lang": "es",
+        "value": "Escalada de privilegios local en el plugin Genetec Sipelia. Un usuario de Windows autenticado con bajos privilegios podr\u00eda explotar esta vulnerabilidad para obtener privilegios elevados en el sistema afectado."
+      }
+    ],
+    "affected": [
+      {
+        "source": "security@genetec.com",
+        "affectedData": [
+          {
+            "vendor": "Genetec Inc.",
+            "product": "Genetec Sipelia",
+            "defaultStatus": "unaffected",
+            "platforms": [
+              "Windows"
+            ],
+            "versions": [
+              {
+                "version": "<2.14.271",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">=2.14.271",
+                "versionType": "semver",
+                "status": "unaffected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV40": [
+        {
+          "source": "security@genetec.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "4.0",
+            "vectorString": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:P/AU:N/R:X/V:C/RE:X/U:X",
+            "baseScore": 5.8,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "LOCAL",
+            "attackComplexity": "LOW",
+            "attackRequirements": "PRESENT",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "vulnConfidentialityImpact": "HIGH",
+            "vulnIntegrityImpact": "HIGH",
+            "vulnAvailabilityImpact": "HIGH",
+            "subConfidentialityImpact": "HIGH",
+            "subIntegrityImpact": "HIGH",
+            "subAvailabilityImpact": "HIGH",
+            "exploitMaturity": "UNREPORTED",
+            "confidentialityRequirement": "NOT_DEFINED",
+            "integrityRequirement": "NOT_DEFINED",
+            "availabilityRequirement": "NOT_DEFINED",
+            "modifiedAttackVector": "NOT_DEFINED",
+            "modifiedAttackComplexity": "NOT_DEFINED",
+            "modifiedAttackRequirements": "NOT_DEFINED",
+            "modifiedPrivilegesRequired": "NOT_DEFINED",
+            "modifiedUserInteraction": "NOT_DEFINED",
+            "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+            "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+            "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+            "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+            "modifiedSubIntegrityImpact": "NOT_DEFINED",
+            "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+            "Safety": "PRESENT",
+            "Automatable": "NO",
+            "Recovery": "NOT_DEFINED",
+            "valueDensity": "CONCENTRATED",
+            "vulnerabilityResponseEffort": "NOT_DEFINED",
+            "providerUrgency": "NOT_DEFINED"
+          }
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-02-13T21:11:34.858558Z",
+            "id": "CVE-2025-1790",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "security@genetec.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-250"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://techdocs.genetec.com/r/en-US/Security-Updates-for-SipeliaTM-2.14/",
+        "source": "security@genetec.com"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-1787",
+    "sourceIdentifier": "security@genetec.com",
+    "published": "2026-02-24T20:27:42.413",
+    "lastModified": "2026-06-17T08:39:46.440",
+    "vulnStatus": "Modified",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Local admin could to leak information from the Genetec Update Service configuration web page. An authenticated, admin privileged, Windows user could exploit this vulnerability to gain elevated privileges in the Genetec Update Service. Could be combined with CVE-2025-1789 to achieve low privilege escalation."
+      },
+      {
+        "lang": "es",
+        "value": "El administrador local podr\u00eda filtrar informaci\u00f3n de la p\u00e1gina web de configuraci\u00f3n del Servicio de Actualizaci\u00f3n de Genetec. Un usuario de Windows autenticado y con privilegios de administrador podr\u00eda explotar esta vulnerabilidad para obtener privilegios elevados en el Servicio de Actualizaci\u00f3n de Genetec. Podr\u00eda combinarse con CVE-2025-1789 para lograr una peque\u00f1a escalada de privilegios."
+      }
+    ],
+    "affected": [
+      {
+        "source": "security@genetec.com",
+        "affectedData": [
+          {
+            "vendor": "Genetec Inc.",
+            "product": "Genetec Update Service",
+            "defaultStatus": "unaffected",
+            "platforms": [
+              "Windows"
+            ],
+            "versions": [
+              {
+                "version": "<2.10.600",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">=2.10.600",
+                "versionType": "semver",
+                "status": "unaffected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV40": [
+        {
+          "source": "security@genetec.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "4.0",
+            "vectorString": "CVSS:4.0/AV:L/AC:H/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:P/AU:N/R:X/V:C/RE:X/U:X",
+            "baseScore": 5.8,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "LOCAL",
+            "attackComplexity": "HIGH",
+            "attackRequirements": "PRESENT",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "vulnConfidentialityImpact": "HIGH",
+            "vulnIntegrityImpact": "HIGH",
+            "vulnAvailabilityImpact": "HIGH",
+            "subConfidentialityImpact": "HIGH",
+            "subIntegrityImpact": "HIGH",
+            "subAvailabilityImpact": "HIGH",
+            "exploitMaturity": "UNREPORTED",
+            "confidentialityRequirement": "NOT_DEFINED",
+            "integrityRequirement": "NOT_DEFINED",
+            "availabilityRequirement": "NOT_DEFINED",
+            "modifiedAttackVector": "NOT_DEFINED",
+            "modifiedAttackComplexity": "NOT_DEFINED",
+            "modifiedAttackRequirements": "NOT_DEFINED",
+            "modifiedPrivilegesRequired": "NOT_DEFINED",
+            "modifiedUserInteraction": "NOT_DEFINED",
+            "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+            "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+            "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+            "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+            "modifiedSubIntegrityImpact": "NOT_DEFINED",
+            "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+            "Safety": "PRESENT",
+            "Automatable": "NO",
+            "Recovery": "NOT_DEFINED",
+            "valueDensity": "CONCENTRATED",
+            "vulnerabilityResponseEffort": "NOT_DEFINED",
+            "providerUrgency": "NOT_DEFINED"
+          }
+        }
+      ],
+      "cvssMetricV31": [
+        {
+          "source": "nvd@nist.gov",
+          "type": "Primary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:L",
+            "baseScore": 4.2,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "LOCAL",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "HIGH",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "LOW",
+            "availabilityImpact": "LOW"
+          },
+          "exploitabilityScore": 0.8,
+          "impactScore": 3.4
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-02-26T04:56:05.875817Z",
+            "id": "CVE-2025-1787",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "security@genetec.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-346"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:a:genetec:genetec_update_service:*:*:*:*:*:*:*:*",
+                "versionEndExcluding": "2.10.6",
+                "matchCriteriaId": "7A7711A6-9F7D-4FFA-9B9B-BA2BF6C162C7"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://techdocs.genetec.com/r/en-US/Security-Updates-for-GenetecTM-Update-Service-2.10/Resolved-vulnerabilities-in-Genetec-Update-Service-2.10",
+        "source": "security@genetec.com",
+        "tags": [
+          "Release Notes",
+          "Vendor Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-1789",
+    "sourceIdentifier": "security@genetec.com",
+    "published": "2026-02-24T20:27:42.597",
+    "lastModified": "2026-06-17T08:39:46.700",
+    "vulnStatus": "Modified",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Local privilege escalation in Genetec Update Service. An authenticated, low-privileged, Windows user could exploit this vulnerability to gain elevated privileges on the affected system."
+      },
+      {
+        "lang": "es",
+        "value": "Escalada de privilegios local en el Servicio de Actualizaci\u00f3n de Genetec. Un usuario de Windows autenticado y con pocos privilegios podr\u00eda explotar esta vulnerabilidad para obtener privilegios elevados en el sistema afectado."
+      }
+    ],
+    "affected": [
+      {
+        "source": "security@genetec.com",
+        "affectedData": [
+          {
+            "vendor": "Genetec Inc.",
+            "product": "Genetec Update Service",
+            "defaultStatus": "unaffected",
+            "platforms": [
+              "Windows"
+            ],
+            "versions": [
+              {
+                "version": "<2.10.600",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">=2.10.600",
+                "versionType": "semver",
+                "status": "unaffected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV40": [
+        {
+          "source": "security@genetec.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "4.0",
+            "vectorString": "CVSS:4.0/AV:L/AC:H/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:P/AU:N/R:X/V:C/RE:X/U:X",
+            "baseScore": 5.8,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "LOCAL",
+            "attackComplexity": "HIGH",
+            "attackRequirements": "PRESENT",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "vulnConfidentialityImpact": "HIGH",
+            "vulnIntegrityImpact": "HIGH",
+            "vulnAvailabilityImpact": "HIGH",
+            "subConfidentialityImpact": "HIGH",
+            "subIntegrityImpact": "HIGH",
+            "subAvailabilityImpact": "HIGH",
+            "exploitMaturity": "UNREPORTED",
+            "confidentialityRequirement": "NOT_DEFINED",
+            "integrityRequirement": "NOT_DEFINED",
+            "availabilityRequirement": "NOT_DEFINED",
+            "modifiedAttackVector": "NOT_DEFINED",
+            "modifiedAttackComplexity": "NOT_DEFINED",
+            "modifiedAttackRequirements": "NOT_DEFINED",
+            "modifiedPrivilegesRequired": "NOT_DEFINED",
+            "modifiedUserInteraction": "NOT_DEFINED",
+            "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+            "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+            "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+            "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+            "modifiedSubIntegrityImpact": "NOT_DEFINED",
+            "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+            "Safety": "PRESENT",
+            "Automatable": "NO",
+            "Recovery": "NOT_DEFINED",
+            "valueDensity": "CONCENTRATED",
+            "vulnerabilityResponseEffort": "NOT_DEFINED",
+            "providerUrgency": "NOT_DEFINED"
+          }
+        }
+      ],
+      "cvssMetricV31": [
+        {
+          "source": "nvd@nist.gov",
+          "type": "Primary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 7.8,
+            "baseSeverity": "HIGH",
+            "attackVector": "LOCAL",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 1.8,
+          "impactScore": 5.9
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-02-26T04:56:04.010019Z",
+            "id": "CVE-2025-1789",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "security@genetec.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-276"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:a:genetec:genetec_update_service:*:*:*:*:*:*:*:*",
+                "versionEndExcluding": "2.10.6",
+                "matchCriteriaId": "7A7711A6-9F7D-4FFA-9B9B-BA2BF6C162C7"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://techdocs.genetec.com/r/en-US/Security-Updates-for-GenetecTM-Update-Service-2.10/Resolved-vulnerabilities-in-Genetec-Update-Service-2.10",
+        "source": "security@genetec.com",
+        "tags": [
+          "Issue Tracking",
+          "Vendor Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-25112",
+    "sourceIdentifier": "security@genetec.com",
+    "published": "2026-05-26T16:16:22.977",
+    "lastModified": "2026-07-24T11:10:00.170",
+    "vulnStatus": "Awaiting Analysis",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "A high-severity vulnerability in the deployment of Genetec RabbitMQ that allows a privilege escalation attack."
+      },
+      {
+        "lang": "es",
+        "value": "Una vulnerabilidad de alta gravedad en la implementaci\u00f3n de Genetec RabbitMQ que permite un ataque de escalada de privilegios."
+      }
+    ],
+    "affected": [
+      {
+        "source": "security@genetec.com",
+        "affectedData": [
+          {
+            "vendor": "Genetec Inc.",
+            "product": "Genetec RabbitMQ",
+            "defaultStatus": "unaffected",
+            "platforms": [
+              "Windows"
+            ],
+            "versions": [
+              {
+                "version": "<3.13.7.19",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">=3.13.7.19",
+                "versionType": "semver",
+                "status": "unaffected"
+              }
+            ]
+          },
+          {
+            "vendor": "Genetec Inc.",
+            "product": "Genetec Mission Control",
+            "defaultStatus": "unaffected",
+            "platforms": [
+              "Windows"
+            ],
+            "versions": [
+              {
+                "version": "<3.4.1.0",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">=3.4.1.0",
+                "versionType": "semver",
+                "status": "unaffected"
+              }
+            ]
+          },
+          {
+            "vendor": "Genetec Inc.",
+            "product": "Genetec Sipelia",
+            "defaultStatus": "unaffected",
+            "platforms": [
+              "Windows"
+            ],
+            "versions": [
+              {
+                "version": "<2.11",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">=2.11",
+                "versionType": "semver",
+                "status": "unaffected"
+              }
+            ]
+          },
+          {
+            "vendor": "Genetec Inc.",
+            "product": "Genetec Industrial IoT",
+            "defaultStatus": "unaffected",
+            "platforms": [
+              "Windows"
+            ],
+            "versions": [
+              {
+                "version": "<5.5.118.0",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">=5.5.118.0",
+                "versionType": "semver",
+                "status": "unaffected"
+              },
+              {
+                "version": "<6.0.196.0",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">=6.0.196.0",
+                "versionType": "semver",
+                "status": "unaffected"
+              }
+            ]
+          },
+          {
+            "vendor": "Genetec Inc.",
+            "product": "Genetec Airport Operational Manager",
+            "defaultStatus": "unaffected",
+            "platforms": [
+              "Windows"
+            ],
+            "versions": [
+              {
+                "version": "<1.6",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">=1.6",
+                "versionType": "semver",
+                "status": "unaffected"
+              }
+            ]
+          },
+          {
+            "vendor": "Genetec Inc.",
+            "product": "Genetec Restricted Security Area",
+            "defaultStatus": "unaffected",
+            "platforms": [
+              "Windows"
+            ],
+            "versions": [
+              {
+                "version": "<5.2.1",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">=5.2.1",
+                "versionType": "semver",
+                "status": "unaffected"
+              }
+            ]
+          },
+          {
+            "vendor": "Genetec Inc.",
+            "product": "Genetec Inter-System Gateway",
+            "defaultStatus": "unaffected",
+            "platforms": [
+              "Windows"
+            ],
+            "versions": [
+              {
+                "version": "<1.2",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">=1.2",
+                "versionType": "semver",
+                "status": "unaffected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "security@genetec.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 7.8,
+            "baseSeverity": "HIGH",
+            "attackVector": "LOCAL",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 1.8,
+          "impactScore": 5.9
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-05-26T15:50:33.121101Z",
+            "id": "CVE-2026-25112",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "security@genetec.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-732"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://resources.genetec.com/security-advisories/vulnerability-affecting-rabbitmq-deployment-in-genetec-products",
+        "source": "security@genetec.com"
+      },
+      {
+        "url": "https://ressources.genetec.com/bulletins-de-securite/vulnerabilite-d-elevation-de-privileges-affectant-le-deploiement-de-rabbitmq-dans-les-produits-genetec",
+        "source": "security@genetec.com"
+      },
+      {
+        "url": "http://seclists.org/fulldisclosure/2026/Jun/2",
+        "source": "af854a3a-2127-422b-91ae-364da2661108"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-40619",
+    "sourceIdentifier": "security@genetec.com",
+    "published": "2026-06-02T16:16:39.127",
+    "lastModified": "2026-07-22T19:10:00.120",
+    "vulnStatus": "Awaiting Analysis",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "A high security vulnerability affecting Security Center main server installations has been identified. It could allow an attacker with local OS privileges to the main server to access the Server Admin credentials. A third party hired by Genetec found the issue. There is currently no evidence of active exploitation.\n\nThis vulnerability is associated with specific installation package builds rather than the product version identifier alone. Certain versions (including 5.10.4.0, 5.11.3.0, 5.12.2.0 and 5.13.3.0) were released with both vulnerable and remediated installation packages under the same version number.\n\nConsequently, version-based comparison alone is insufficient to determine exposure. Only installations performed using vulnerable builds are affected. Remediated builds can be distinguished using verified installation package hashes. For the complete list of fixed build hashes, refer to the security advisory section."
+      },
+      {
+        "lang": "es",
+        "value": "Una vulnerabilidad de alta seguridad que afecta a las instalaciones del servidor principal de Security Center ha sido identificada. Podr\u00eda permitir a un atacante con privilegios de SO local en el servidor principal acceder a las credenciales de Administrador del Servidor. Un tercero contratado por Genetec encontr\u00f3 el problema. Actualmente no hay evidencia de explotaci\u00f3n activa.\n\nEsta vulnerabilidad est\u00e1 asociada con compilaciones de paquetes de instalaci\u00f3n espec\u00edficas en lugar de solo el identificador de versi\u00f3n del producto. Ciertas versiones (incluyendo 5.10.4.0, 5.11.3.0, 5.12.2.0 y 5.13.3.0) fueron lanzadas con paquetes de instalaci\u00f3n tanto vulnerables como remediados bajo el mismo n\u00famero de versi\u00f3n.\n\nEn consecuencia, la comparaci\u00f3n basada \u00fanicamente en la versi\u00f3n es insuficiente para determinar la exposici\u00f3n. Solo las instalaciones realizadas utilizando compilaciones vulnerables est\u00e1n afectadas. Las compilaciones remediadas pueden distinguirse utilizando hashes de paquetes de instalaci\u00f3n verificados. Para la lista completa de hashes de compilaciones corregidas, consulte la secci\u00f3n de avisos de seguridad."
+      }
+    ],
+    "affected": [
+      {
+        "source": "security@genetec.com",
+        "affectedData": [
+          {
+            "vendor": "Genetec Inc.",
+            "product": "Genetec Security Center",
+            "defaultStatus": "unaffected",
+            "platforms": [
+              "Windows"
+            ],
+            "versions": [
+              {
+                "version": ">=5.7 SR6 <=5.10.4.0",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">5.10.4.0",
+                "versionType": "semver",
+                "status": "unaffected"
+              },
+              {
+                "version": ">=5.11.0.0 <=5.11.3.0",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">5.11.3.0",
+                "versionType": "semver",
+                "status": "unaffected"
+              },
+              {
+                "version": ">=5.12.0.0 <=5.12.2.0",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">5.12.2.0",
+                "versionType": "semver",
+                "status": "unaffected"
+              },
+              {
+                "version": ">=5.13.0.0 <=5.13.3.0",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">5.13.3.0",
+                "versionType": "semver",
+                "status": "unaffected"
+              },
+              {
+                "version": ">=5.14.0.0",
+                "versionType": "semver",
+                "status": "unaffected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "security@genetec.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 7.8,
+            "baseSeverity": "HIGH",
+            "attackVector": "LOCAL",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 1.8,
+          "impactScore": 5.9
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-06-02T00:00:00+00:00",
+            "id": "CVE-2026-40619",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "security@genetec.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-532"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://resources.genetec.com/security-advisories/vulnerability-affecting-security-center-systems-main-server-installations",
+        "source": "security@genetec.com"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-55727",
+    "sourceIdentifier": "security@genetec.com",
+    "published": "2026-07-06T21:16:57.580",
+    "lastModified": "2026-10-25T20:10:00.147",
+    "vulnStatus": "Awaiting Analysis",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "A flaw in the authentication mechanism for video stream requests in Genetec Security Center 5.14.0.0 prior to build 5.14.178.18 may allow an unauthenticated attacker to access live video streams."
+      },
+      {
+        "lang": "es",
+        "value": "Una falla en el mecanismo de autenticaci\u00f3n para solicitudes de transmisiones de video en Genetec Security Center 5.14.0.0 anterior a la compilaci\u00f3n 5.14.178.18 podr\u00eda permitir a un atacante no autenticado acceder a transmisiones de video en vivo."
+      }
+    ],
+    "affected": [
+      {
+        "source": "security@genetec.com",
+        "affectedData": [
+          {
+            "vendor": "Genetec Inc.",
+            "product": "Genetec Security Center",
+            "defaultStatus": "unaffected",
+            "platforms": [
+              "Windows"
+            ],
+            "versions": [
+              {
+                "version": "5.14.0.0 build 5.14.178.8",
+                "lessThan": "5.14.0.0 build 5.14.178.18",
+                "versionType": "custom",
+                "status": "affected"
+              },
+              {
+                "version": "5.14.0.0 build 5.14.178.18",
+                "versionType": "custom",
+                "status": "unaffected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "security@genetec.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+            "baseScore": 7.5,
+            "baseSeverity": "HIGH",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "NONE",
+            "availabilityImpact": "NONE"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 3.6
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-07-06T20:52:10.299500Z",
+            "id": "CVE-2026-55727",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "yes"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "security@genetec.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-287"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://resources.genetec.com/security-advisories/vulnerability-affecting-live-video-retrieval-in-security-center-5-14-0-0",
+        "source": "security@genetec.com"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-65422",
+    "sourceIdentifier": "security@genetec.com",
+    "published": "2026-09-24T15:17:27.960",
+    "lastModified": "2026-09-24T19:37:47.987",
+    "vulnStatus": "Awaiting Analysis",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "A flaw in the authorization mechanism for Media Gateway API in Genetec Security Center may allow a user with no playback privileges to generate video thumbnails."
+      }
+    ],
+    "affected": [
+      {
+        "source": "security@genetec.com",
+        "affectedData": [
+          {
+            "vendor": "Genetec Inc.",
+            "product": "Genetec Security Center",
+            "defaultStatus": "unaffected",
+            "platforms": [
+              "Windows"
+            ],
+            "versions": [
+              {
+                "version": "<5.12.2.22",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">=5.12.2.22",
+                "versionType": "semver",
+                "status": "unaffected"
+              },
+              {
+                "version": "<5.13.3.9",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">=5.13.3.9",
+                "versionType": "semver",
+                "status": "unaffected"
+              },
+              {
+                "version": "<5.14.1.2",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">=5.14.1.2",
+                "versionType": "semver",
+                "status": "unaffected"
+              },
+              {
+                "version": ">=5.14.2.0",
+                "versionType": "semver",
+                "status": "unaffected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "security@genetec.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+            "baseScore": 6.5,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "NONE",
+            "availabilityImpact": "NONE"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 3.6
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-09-24T14:54:16.470446Z",
+            "id": "CVE-2026-65422",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "security@genetec.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-862"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://techdocs.genetec.com/r/en-US/Security-Updates-for-Security-Center-5.14/Resolved-vulnerabilities-in-Security-Center-5.14.1.2",
+        "source": "security@genetec.com"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-50048",
+    "sourceIdentifier": "security@genetec.com",
+    "published": "2026-11-24T17:18:51.510",
+    "lastModified": "2026-11-25T05:18:36.290",
+    "vulnStatus": "Received",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Genetec Security Center can expose access control unit credentials in plain text in server log files when specific non-default logging options are enabled. An attacker with local access to the affected log files could retrieve and use these credentials."
+      }
+    ],
+    "affected": [
+      {
+        "source": "security@genetec.com",
+        "affectedData": [
+          {
+            "vendor": "Genetec Inc.",
+            "product": "Genetec Security Center",
+            "defaultStatus": "affected",
+            "platforms": [
+              "Windows"
+            ],
+            "versions": [
+              {
+                "version": "5.10.4.32",
+                "lessThan": "5.11.0.0",
+                "versionType": "semver",
+                "status": "unaffected"
+              },
+              {
+                "version": "5.11.3.30",
+                "lessThan": "5.12.0.0",
+                "versionType": "semver",
+                "status": "unaffected"
+              },
+              {
+                "version": "5.12.2.20",
+                "lessThan": "5.13.0.0",
+                "versionType": "semver",
+                "status": "unaffected"
+              },
+              {
+                "version": "5.13.3.8",
+                "lessThan": "5.14.0.0",
+                "versionType": "semver",
+                "status": "unaffected"
+              },
+              {
+                "version": "5.14.0.1",
+                "lessThan": "*",
+                "versionType": "semver",
+                "status": "unaffected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "security@genetec.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 7.8,
+            "baseSeverity": "HIGH",
+            "attackVector": "LOCAL",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 1.8,
+          "impactScore": 5.9
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-11-24T00:00:00+00:00",
+            "id": "CVE-2026-50048",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "security@genetec.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-532"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://techdocs.genetec.com/r/en-US/Security-Center-5.10-guides/5.10-Security-Updates",
+        "source": "security@genetec.com"
+      },
+      {
+        "url": "https://techdocs.genetec.com/r/en-US/Security-Center-5.11-guides/5.11-Security-Updates",
+        "source": "security@genetec.com"
+      },
+      {
+        "url": "https://techdocs.genetec.com/r/en-US/Security-Updates-for-Security-Center-5.12/Resolved-vulnerabilities-in-Security-Center-5.12.2.20",
+        "source": "security@genetec.com"
+      },
+      {
+        "url": "https://techdocs.genetec.com/r/en-US/Security-Updates-for-Security-Center-5.13/Resolved-vulnerabilities-in-Security-Center-5.13.3.8",
+        "source": "security@genetec.com"
+      },
+      {
+        "url": "https://techdocs.genetec.com/r/en-US/Security-Updates-for-Security-Center-5.14/Resolved-vulnerabilities-in-Security-Center-5.14.0.1",
+        "source": "security@genetec.com"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-124284",
+    "sourceIdentifier": "security@genetec.com",
+    "published": "2026-11-24T22:18:49.567",
+    "lastModified": "2026-11-27T15:17:36.480",
+    "vulnStatus": "Received",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "A critical security vulnerability affects certain authentication methods in Genetec Security Center, including external identity providers using OpenID Connect (OIDC) or SAML 2.0, and Active Directory Federation Services (AD FS) using WS-Trust or WS-Federation.\nUnder specific conditions, successful exploitation may allow an unauthenticated attacker to gain unauthorized access to the system with the privileges of an affected user. Successful exploitation requires a specific combination of conditions to be met, which reduces the likelihood of a successful attack."
+      }
+    ],
+    "affected": [
+      {
+        "source": "security@genetec.com",
+        "affectedData": [
+          {
+            "vendor": "Genetec Inc.",
+            "product": "Genetec Security Center",
+            "defaultStatus": "unaffected",
+            "platforms": [
+              "Windows"
+            ],
+            "versions": [
+              {
+                "version": ">=5.10.0 <5.10.4.34",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">=5.10.4.34",
+                "versionType": "semver",
+                "status": "unaffected"
+              },
+              {
+                "version": ">=5.11.0 <5.11.3.32",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">=5.11.3.32",
+                "versionType": "semver",
+                "status": "unaffected"
+              },
+              {
+                "version": ">=5.12.0 <5.12.2.25",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">=5.12.2.25",
+                "versionType": "semver",
+                "status": "unaffected"
+              },
+              {
+                "version": ">=5.13.0 <5.13.3.11",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">=5.13.3.11",
+                "versionType": "semver",
+                "status": "unaffected"
+              },
+              {
+                "version": ">=5.14.0 <5.14.1.4",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">=5.14.1.4",
+                "versionType": "semver",
+                "status": "unaffected"
+              },
+              {
+                "version": ">=5.14.2.0 <5.14.2.1",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": ">=5.14.2.1",
+                "versionType": "semver",
+                "status": "unaffected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "security@genetec.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 9.8,
+            "baseSeverity": "CRITICAL",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 5.9
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-11-26T04:55:20.693237Z",
+            "id": "CVE-2026-124284",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "yes"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "security@genetec.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-522"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://techdocs.genetec.com/r/en-US/Security-Center-5.10-guides/5.10-Security-Updates",
+        "source": "security@genetec.com"
+      },
+      {
+        "url": "https://techdocs.genetec.com/r/en-US/Security-Center-5.11-guides/5.11-Security-Updates",
+        "source": "security@genetec.com"
+      },
+      {
+        "url": "https://techdocs.genetec.com/r/en-US/Security-Updates-for-Security-Center-5.12/Resolved-vulnerabilities-in-Security-Center-5.12.2.0",
+        "source": "security@genetec.com"
+      },
+      {
+        "url": "https://techdocs.genetec.com/r/en-US/Security-Updates-for-Security-Center-5.13/Resolved-vulnerabilities-in-Security-Center-5.13.3.0",
+        "source": "security@genetec.com"
+      },
+      {
+        "url": "https://techdocs.genetec.com/r/en-US/Security-Updates-for-Security-Center-5.14/Resolved-vulnerabilities-in-Security-Center-5.14.1.0",
+        "source": "security@genetec.com"
+      }
+    ]
+  }
+]

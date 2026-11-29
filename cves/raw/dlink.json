@@ -1,0 +1,2048 @@
+[
+  {
+    "id": "CVE-2023-51624",
+    "sourceIdentifier": "zdi-disclosures@trendmicro.com",
+    "published": "2024-05-03T03:16:25.373",
+    "lastModified": "2026-06-17T06:41:21.013",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "D-Link DCS-8300LHV2 RTSP ValidateAuthorizationHeader Nonce Stack-Based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of D-Link DCS-8300LHV2 IP cameras. Authentication is not required to exploit this vulnerability.\n\nThe specific flaw exists within the handling of the Authorization header by the RTSP server, which listens on TCP port 554. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a fixed-length stack-based buffer. An attacker can leverage this vulnerability to execute code in the context of root. Was ZDI-CAN-20072."
+      },
+      {
+        "lang": "es",
+        "value": "D-Link DCS-8300LHV2 RTSP ValidateAuthorizationHeader Nonce Vulnerabilidad de ejecuci\u00f3n remota de c\u00f3digo de desbordamiento de b\u00fafer en la regi\u00f3n stack de la memoria. Esta vulnerabilidad permite a atacantes adyacentes a la red ejecutar c\u00f3digo arbitrario en instalaciones afectadas de c\u00e1maras IP D-Link DCS-8300LHV2. No se requiere autenticaci\u00f3n para aprovechar esta vulnerabilidad. La falla espec\u00edfica existe en el manejo del encabezado de Autorizaci\u00f3n por parte del servidor RTSP, que escucha en el puerto TCP 554. El problema se debe a la falta de una validaci\u00f3n adecuada de la longitud de los datos proporcionados por el usuario antes de copiarlos en un b\u00fafer basado en pila de longitud fija. Un atacante puede aprovechar esta vulnerabilidad para ejecutar c\u00f3digo en el contexto de la ra\u00edz. Fue ZDI-CAN-20072."
+      }
+    ],
+    "affected": [
+      {
+        "source": "zdi-disclosures@trendmicro.com",
+        "affectedData": [
+          {
+            "vendor": "D-Link",
+            "product": "DCS-8300LHV2",
+            "defaultStatus": "unknown",
+            "versions": [
+              {
+                "version": "1.06.01",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "affectedData": [
+          {
+            "vendor": "d-link",
+            "product": "DCS-8300LHV2",
+            "defaultStatus": "unknown",
+            "cpes": [
+              "cpe:2.3:a:d-link:DCS-8300LHV2:1.06.01:*:*:*:*:*:*:*"
+            ],
+            "versions": [
+              {
+                "version": "1.06.01",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "nvd@nist.gov",
+          "type": "Primary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 8.8,
+            "baseSeverity": "HIGH",
+            "attackVector": "ADJACENT_NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 5.9
+        }
+      ],
+      "cvssMetricV30": [
+        {
+          "source": "zdi-disclosures@trendmicro.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.0",
+            "vectorString": "CVSS:3.0/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 8.8,
+            "baseSeverity": "HIGH",
+            "attackVector": "ADJACENT_NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 5.9
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2024-05-03T18:14:43.187628Z",
+            "id": "CVE-2023-51624",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "zdi-disclosures@trendmicro.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-121"
+          }
+        ]
+      },
+      {
+        "source": "nvd@nist.gov",
+        "type": "Primary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-787"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "operator": "AND",
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:dlink:dcs-8300lhv2_firmware:*:*:*:*:*:*:*:*",
+                "versionEndExcluding": "1.07.02",
+                "matchCriteriaId": "B5E6108B-5223-48D0-ACD3-56A21F091F6C"
+              }
+            ]
+          },
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": false,
+                "criteria": "cpe:2.3:h:dlink:dcs-8300lhv2:-:*:*:*:*:*:*:*",
+                "matchCriteriaId": "370C3425-5B83-4E93-9C84-FA625EFB93EC"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10370",
+        "source": "zdi-disclosures@trendmicro.com",
+        "tags": [
+          "Vendor Advisory"
+        ]
+      },
+      {
+        "url": "https://www.zerodayinitiative.com/advisories/ZDI-24-044/",
+        "source": "zdi-disclosures@trendmicro.com",
+        "tags": [
+          "Third Party Advisory"
+        ]
+      },
+      {
+        "url": "https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10370",
+        "source": "af854a3a-2127-422b-91ae-364da2661108",
+        "tags": [
+          "Vendor Advisory"
+        ]
+      },
+      {
+        "url": "https://www.zerodayinitiative.com/advisories/ZDI-24-044/",
+        "source": "af854a3a-2127-422b-91ae-364da2661108",
+        "tags": [
+          "Third Party Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2023-51625",
+    "sourceIdentifier": "zdi-disclosures@trendmicro.com",
+    "published": "2024-05-03T03:16:25.543",
+    "lastModified": "2026-06-17T06:41:21.140",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "D-Link DCS-8300LHV2 ONVIF SetSystemDateAndTime Command Injection Remote Code Execution Vulnerability. This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of D-Link DCS-8300LHV2 IP cameras. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed.\n\nThe specific flaw exists within the implementation of the ONVIF API, which listens on TCP port 80. When parsing the sch:TZ XML element, the process does not properly validate a user-supplied string before using it to execute a system call. An attacker can leverage this vulnerability to execute code in the context of root. Was ZDI-CAN-21319."
+      },
+      {
+        "lang": "es",
+        "value": "Vulnerabilidad de ejecuci\u00f3n remota de c\u00f3digo de inyecci\u00f3n de comando D-Link DCS-8300LHV2 ONVIF SetSystemDateAndTime. Esta vulnerabilidad permite a atacantes adyacentes a la red ejecutar c\u00f3digo arbitrario en instalaciones afectadas de c\u00e1maras IP D-Link DCS-8300LHV2. Aunque se requiere autenticaci\u00f3n para aprovechar esta vulnerabilidad, se puede omitir el mecanismo de autenticaci\u00f3n existente. La falla espec\u00edfica existe en la implementaci\u00f3n de la API ONVIF, que escucha en el puerto TCP 80. Al analizar el elemento XML sch:TZ, el proceso no valida adecuadamente una cadena proporcionada por el usuario antes de usarla para ejecutar una llamada al sistema. Un atacante puede aprovechar esta vulnerabilidad para ejecutar c\u00f3digo en el contexto de la ra\u00edz. Era ZDI-CAN-21319."
+      }
+    ],
+    "affected": [
+      {
+        "source": "zdi-disclosures@trendmicro.com",
+        "affectedData": [
+          {
+            "vendor": "D-Link",
+            "product": "DCS-8300LHV2",
+            "defaultStatus": "unknown",
+            "versions": [
+              {
+                "version": "1.06.01",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "affectedData": [
+          {
+            "vendor": "d-link",
+            "product": "DCS-8300LHV2",
+            "defaultStatus": "unknown",
+            "cpes": [
+              "cpe:2.3:a:d-link:DCS-8300LHV2:1.06.01:*:*:*:*:*:*:*"
+            ],
+            "versions": [
+              {
+                "version": "1.06.01",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "nvd@nist.gov",
+          "type": "Primary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 8.0,
+            "baseSeverity": "HIGH",
+            "attackVector": "ADJACENT_NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 2.1,
+          "impactScore": 5.9
+        }
+      ],
+      "cvssMetricV30": [
+        {
+          "source": "zdi-disclosures@trendmicro.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.0",
+            "vectorString": "CVSS:3.0/AV:A/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 8.0,
+            "baseSeverity": "HIGH",
+            "attackVector": "ADJACENT_NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 2.1,
+          "impactScore": 5.9
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2024-05-03T16:23:59.825714Z",
+            "id": "CVE-2023-51625",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "zdi-disclosures@trendmicro.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-78"
+          }
+        ]
+      },
+      {
+        "source": "nvd@nist.gov",
+        "type": "Primary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-78"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "operator": "AND",
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:dlink:dcs-8300lhv2_firmware:*:*:*:*:*:*:*:*",
+                "versionEndExcluding": "1.07.02",
+                "matchCriteriaId": "B5E6108B-5223-48D0-ACD3-56A21F091F6C"
+              }
+            ]
+          },
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": false,
+                "criteria": "cpe:2.3:h:dlink:dcs-8300lhv2:-:*:*:*:*:*:*:*",
+                "matchCriteriaId": "370C3425-5B83-4E93-9C84-FA625EFB93EC"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10370",
+        "source": "zdi-disclosures@trendmicro.com",
+        "tags": [
+          "Vendor Advisory"
+        ]
+      },
+      {
+        "url": "https://www.zerodayinitiative.com/advisories/ZDI-24-045/",
+        "source": "zdi-disclosures@trendmicro.com",
+        "tags": [
+          "Third Party Advisory"
+        ]
+      },
+      {
+        "url": "https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10370",
+        "source": "af854a3a-2127-422b-91ae-364da2661108",
+        "tags": [
+          "Vendor Advisory"
+        ]
+      },
+      {
+        "url": "https://www.zerodayinitiative.com/advisories/ZDI-24-045/",
+        "source": "af854a3a-2127-422b-91ae-364da2661108",
+        "tags": [
+          "Third Party Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2023-51626",
+    "sourceIdentifier": "zdi-disclosures@trendmicro.com",
+    "published": "2024-05-03T03:16:25.713",
+    "lastModified": "2026-06-17T06:41:21.260",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "D-Link DCS-8300LHV2 RTSP ValidateAuthorizationHeader Username Stack-Based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of D-Link DCS-8300LHV2 IP cameras. Authentication is not required to exploit this vulnerability.\n\nThe specific flaw exists within the handling of the Authorization header by the RTSP server, which listens on TCP port 554. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a fixed-length stack-based buffer. An attacker can leverage this vulnerability to execute code in the context of root. Was ZDI-CAN-21320."
+      },
+      {
+        "lang": "es",
+        "value": "D-Link DCS-8300LHV2 RTSP ValidateAuthorizationHeader Username Vulnerabilidad de ejecuci\u00f3n remota de c\u00f3digo de desbordamiento de b\u00fafer en la regi\u00f3n stack de la memoria. Esta vulnerabilidad permite a atacantes adyacentes a la red ejecutar c\u00f3digo arbitrario en instalaciones afectadas de c\u00e1maras IP D-Link DCS-8300LHV2. No se requiere autenticaci\u00f3n para aprovechar esta vulnerabilidad. La falla espec\u00edfica existe en el manejo del encabezado de Autorizaci\u00f3n por parte del servidor RTSP, que escucha en el puerto TCP 554. El problema se debe a la falta de una validaci\u00f3n adecuada de la longitud de los datos proporcionados por el usuario antes de copiarlos en un b\u00fafer basado en pila de longitud fija. Un atacante puede aprovechar esta vulnerabilidad para ejecutar c\u00f3digo en el contexto de la ra\u00edz. Era ZDI-CAN-21320."
+      }
+    ],
+    "affected": [
+      {
+        "source": "zdi-disclosures@trendmicro.com",
+        "affectedData": [
+          {
+            "vendor": "D-Link",
+            "product": "DCS-8300LHV2",
+            "defaultStatus": "unknown",
+            "versions": [
+              {
+                "version": "1.06.01",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "affectedData": [
+          {
+            "vendor": "dlink",
+            "product": "dcs-8300lvh2_firmware",
+            "defaultStatus": "unknown",
+            "cpes": [
+              "cpe:2.3:o:dlink:dcs-8300lvh2_firmware:1.06.01:*:*:*:*:*:*:*"
+            ],
+            "versions": [
+              {
+                "version": "1.06.01",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "nvd@nist.gov",
+          "type": "Primary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 8.8,
+            "baseSeverity": "HIGH",
+            "attackVector": "ADJACENT_NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 5.9
+        }
+      ],
+      "cvssMetricV30": [
+        {
+          "source": "zdi-disclosures@trendmicro.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.0",
+            "vectorString": "CVSS:3.0/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 8.8,
+            "baseSeverity": "HIGH",
+            "attackVector": "ADJACENT_NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 5.9
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2024-05-06T17:54:28.518664Z",
+            "id": "CVE-2023-51626",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "zdi-disclosures@trendmicro.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-121"
+          }
+        ]
+      },
+      {
+        "source": "nvd@nist.gov",
+        "type": "Primary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-787"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "operator": "AND",
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:dlink:dcs-8300lhv2_firmware:*:*:*:*:*:*:*:*",
+                "versionEndExcluding": "1.07.02",
+                "matchCriteriaId": "B5E6108B-5223-48D0-ACD3-56A21F091F6C"
+              }
+            ]
+          },
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": false,
+                "criteria": "cpe:2.3:h:dlink:dcs-8300lhv2:-:*:*:*:*:*:*:*",
+                "matchCriteriaId": "370C3425-5B83-4E93-9C84-FA625EFB93EC"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10370",
+        "source": "zdi-disclosures@trendmicro.com",
+        "tags": [
+          "Vendor Advisory"
+        ]
+      },
+      {
+        "url": "https://www.zerodayinitiative.com/advisories/ZDI-24-046/",
+        "source": "zdi-disclosures@trendmicro.com",
+        "tags": [
+          "Third Party Advisory"
+        ]
+      },
+      {
+        "url": "https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10370",
+        "source": "af854a3a-2127-422b-91ae-364da2661108",
+        "tags": [
+          "Vendor Advisory"
+        ]
+      },
+      {
+        "url": "https://www.zerodayinitiative.com/advisories/ZDI-24-046/",
+        "source": "af854a3a-2127-422b-91ae-364da2661108",
+        "tags": [
+          "Third Party Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2023-51627",
+    "sourceIdentifier": "zdi-disclosures@trendmicro.com",
+    "published": "2024-05-03T03:16:25.893",
+    "lastModified": "2026-06-17T06:41:21.387",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "D-Link DCS-8300LHV2 ONVIF Duration Stack-Based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of D-Link DCS-8300LHV2 IP cameras. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed.\n\nThe specific flaw exists within the parsing of Duration XML elements. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a fixed-length stack-based buffer. An attacker can leverage this vulnerability to execute code in the context of root. Was ZDI-CAN-21321."
+      },
+      {
+        "lang": "es",
+        "value": "Vulnerabilidad de ejecuci\u00f3n remota de c\u00f3digo de desbordamiento de b\u00fafer en la regi\u00f3n stack de la memoria de duraci\u00f3n ONVIF de D-Link DCS-8300LHV2. Esta vulnerabilidad permite a atacantes adyacentes a la red ejecutar c\u00f3digo arbitrario en instalaciones afectadas de c\u00e1maras IP D-Link DCS-8300LHV2. Aunque se requiere autenticaci\u00f3n para aprovechar esta vulnerabilidad, se puede omitir el mecanismo de autenticaci\u00f3n existente. La falla espec\u00edfica existe en el an\u00e1lisis de elementos XML de duraci\u00f3n. El problema se debe a la falta de una validaci\u00f3n adecuada de la longitud de los datos proporcionados por el usuario antes de copiarlos en un b\u00fafer basado en pila de longitud fija. Un atacante puede aprovechar esta vulnerabilidad para ejecutar c\u00f3digo en el contexto de la ra\u00edz. Era ZDI-CAN-21321."
+      }
+    ],
+    "affected": [
+      {
+        "source": "zdi-disclosures@trendmicro.com",
+        "affectedData": [
+          {
+            "vendor": "D-Link",
+            "product": "DCS-8300LHV2",
+            "defaultStatus": "unknown",
+            "versions": [
+              {
+                "version": "1.06.01",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "affectedData": [
+          {
+            "vendor": "dlink",
+            "product": "dcs-8300lvh2_firmware",
+            "defaultStatus": "unknown",
+            "cpes": [
+              "cpe:2.3:o:dlink:dcs-8300lvh2_firmware:1.06.01:*:*:*:*:*:*:*"
+            ],
+            "versions": [
+              {
+                "version": "1.06.01",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "nvd@nist.gov",
+          "type": "Primary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 8.0,
+            "baseSeverity": "HIGH",
+            "attackVector": "ADJACENT_NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 2.1,
+          "impactScore": 5.9
+        }
+      ],
+      "cvssMetricV30": [
+        {
+          "source": "zdi-disclosures@trendmicro.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.0",
+            "vectorString": "CVSS:3.0/AV:A/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 8.0,
+            "baseSeverity": "HIGH",
+            "attackVector": "ADJACENT_NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 2.1,
+          "impactScore": 5.9
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2024-05-06T17:54:32.999025Z",
+            "id": "CVE-2023-51627",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "zdi-disclosures@trendmicro.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-121"
+          }
+        ]
+      },
+      {
+        "source": "nvd@nist.gov",
+        "type": "Primary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-787"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "operator": "AND",
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:dlink:dcs-8300lhv2_firmware:*:*:*:*:*:*:*:*",
+                "versionEndExcluding": "1.07.02",
+                "matchCriteriaId": "B5E6108B-5223-48D0-ACD3-56A21F091F6C"
+              }
+            ]
+          },
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": false,
+                "criteria": "cpe:2.3:h:dlink:dcs-8300lhv2:-:*:*:*:*:*:*:*",
+                "matchCriteriaId": "370C3425-5B83-4E93-9C84-FA625EFB93EC"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10370",
+        "source": "zdi-disclosures@trendmicro.com",
+        "tags": [
+          "Vendor Advisory"
+        ]
+      },
+      {
+        "url": "https://www.zerodayinitiative.com/advisories/ZDI-24-047/",
+        "source": "zdi-disclosures@trendmicro.com",
+        "tags": [
+          "Third Party Advisory"
+        ]
+      },
+      {
+        "url": "https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10370",
+        "source": "af854a3a-2127-422b-91ae-364da2661108",
+        "tags": [
+          "Vendor Advisory"
+        ]
+      },
+      {
+        "url": "https://www.zerodayinitiative.com/advisories/ZDI-24-047/",
+        "source": "af854a3a-2127-422b-91ae-364da2661108",
+        "tags": [
+          "Third Party Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2023-51628",
+    "sourceIdentifier": "zdi-disclosures@trendmicro.com",
+    "published": "2024-05-03T03:16:26.093",
+    "lastModified": "2026-06-17T06:41:21.523",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "D-Link DCS-8300LHV2 ONVIF SetHostName Stack-Based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of D-Link DCS-8300LHV2 IP cameras. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed.\n\nThe specific flaw exists within the handling of the SetHostName ONVIF call. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a fixed-length stack-based buffer. An attacker can leverage this vulnerability to execute code in the context of root. Was ZDI-CAN-21322."
+      },
+      {
+        "lang": "es",
+        "value": "Vulnerabilidad de ejecuci\u00f3n remota de c\u00f3digo de desbordamiento de b\u00fafer en la regi\u00f3n stack de la memoria de D-Link DCS-8300LHV2 ONVIF SetHostName. Esta vulnerabilidad permite a atacantes adyacentes a la red ejecutar c\u00f3digo arbitrario en instalaciones afectadas de c\u00e1maras IP D-Link DCS-8300LHV2. Aunque se requiere autenticaci\u00f3n para aprovechar esta vulnerabilidad, se puede omitir el mecanismo de autenticaci\u00f3n existente. La falla espec\u00edfica existe en el manejo de la llamada ONVIF SetHostName. El problema se debe a la falta de una validaci\u00f3n adecuada de la longitud de los datos proporcionados por el usuario antes de copiarlos en un b\u00fafer basado en pila de longitud fija. Un atacante puede aprovechar esta vulnerabilidad para ejecutar c\u00f3digo en el contexto de la ra\u00edz. Era ZDI-CAN-21322."
+      }
+    ],
+    "affected": [
+      {
+        "source": "zdi-disclosures@trendmicro.com",
+        "affectedData": [
+          {
+            "vendor": "D-Link",
+            "product": "DCS-8300LHV2",
+            "defaultStatus": "unknown",
+            "versions": [
+              {
+                "version": "1.06.01",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "affectedData": [
+          {
+            "vendor": "dlink",
+            "product": "dcs-8300lvh2_firmware",
+            "defaultStatus": "unknown",
+            "cpes": [
+              "cpe:2.3:o:dlink:dcs-8300lvh2_firmware:1.06.01:*:*:*:*:*:*:*"
+            ],
+            "versions": [
+              {
+                "version": "1.06.01",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "nvd@nist.gov",
+          "type": "Primary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 8.0,
+            "baseSeverity": "HIGH",
+            "attackVector": "ADJACENT_NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 2.1,
+          "impactScore": 5.9
+        }
+      ],
+      "cvssMetricV30": [
+        {
+          "source": "zdi-disclosures@trendmicro.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.0",
+            "vectorString": "CVSS:3.0/AV:A/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 8.0,
+            "baseSeverity": "HIGH",
+            "attackVector": "ADJACENT_NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 2.1,
+          "impactScore": 5.9
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2024-05-06T17:54:37.587648Z",
+            "id": "CVE-2023-51628",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "zdi-disclosures@trendmicro.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-121"
+          }
+        ]
+      },
+      {
+        "source": "nvd@nist.gov",
+        "type": "Primary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-787"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "operator": "AND",
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:dlink:dcs-8300lhv2_firmware:*:*:*:*:*:*:*:*",
+                "versionEndExcluding": "1.07.02",
+                "matchCriteriaId": "B5E6108B-5223-48D0-ACD3-56A21F091F6C"
+              }
+            ]
+          },
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": false,
+                "criteria": "cpe:2.3:h:dlink:dcs-8300lhv2:-:*:*:*:*:*:*:*",
+                "matchCriteriaId": "370C3425-5B83-4E93-9C84-FA625EFB93EC"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10370",
+        "source": "zdi-disclosures@trendmicro.com",
+        "tags": [
+          "Vendor Advisory"
+        ]
+      },
+      {
+        "url": "https://www.zerodayinitiative.com/advisories/ZDI-24-048/",
+        "source": "zdi-disclosures@trendmicro.com",
+        "tags": [
+          "Third Party Advisory"
+        ]
+      },
+      {
+        "url": "https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10370",
+        "source": "af854a3a-2127-422b-91ae-364da2661108",
+        "tags": [
+          "Vendor Advisory"
+        ]
+      },
+      {
+        "url": "https://www.zerodayinitiative.com/advisories/ZDI-24-048/",
+        "source": "af854a3a-2127-422b-91ae-364da2661108",
+        "tags": [
+          "Third Party Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2023-51629",
+    "sourceIdentifier": "zdi-disclosures@trendmicro.com",
+    "published": "2024-05-03T03:16:26.273",
+    "lastModified": "2026-06-17T06:41:21.660",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "D-Link DCS-8300LHV2 ONVIF Hardcoded PIN Authentication Bypass Vulnerability. This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of D-Link DCS-8300LHV2 IP cameras. Authentication is not required to exploit this vulnerability.\n\nThe specific flaw exists within the configuration of the ONVIF API. The issue results from the use of a hardcoded PIN. An attacker can leverage this vulnerability to bypass authentication on the system. Was ZDI-CAN-21492."
+      },
+      {
+        "lang": "es",
+        "value": "Vulnerabilidad de omisi\u00f3n de autenticaci\u00f3n con PIN codificado ONVIF de D-Link DCS-8300LHV2. Esta vulnerabilidad permite a atacantes adyacentes a la red eludir la autenticaci\u00f3n en las instalaciones afectadas de c\u00e1maras IP D-Link DCS-8300LHV2. No se requiere autenticaci\u00f3n para aprovechar esta vulnerabilidad. La falla espec\u00edfica existe dentro de la configuraci\u00f3n de la API ONVIF. El problema se debe al uso de un PIN codificado. Un atacante puede aprovechar esta vulnerabilidad para eludir la autenticaci\u00f3n en el sistema. Era ZDI-CAN-21492."
+      }
+    ],
+    "affected": [
+      {
+        "source": "zdi-disclosures@trendmicro.com",
+        "affectedData": [
+          {
+            "vendor": "D-Link",
+            "product": "DCS-8300LHV2",
+            "defaultStatus": "unknown",
+            "versions": [
+              {
+                "version": "1.06.01",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "affectedData": [
+          {
+            "vendor": "d-link",
+            "product": "DCS-8300LHV2",
+            "defaultStatus": "unknown",
+            "cpes": [
+              "cpe:2.3:a:d-link:DCS-8300LHV2:1.06.01:*:*:*:*:*:*:*"
+            ],
+            "versions": [
+              {
+                "version": "1.06.01",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "nvd@nist.gov",
+          "type": "Primary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 8.8,
+            "baseSeverity": "HIGH",
+            "attackVector": "ADJACENT_NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 5.9
+        }
+      ],
+      "cvssMetricV30": [
+        {
+          "source": "zdi-disclosures@trendmicro.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.0",
+            "vectorString": "CVSS:3.0/AV:A/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+            "baseScore": 6.3,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "ADJACENT_NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "LOW",
+            "availabilityImpact": "LOW"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 3.4
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2024-05-03T15:05:31.378071Z",
+            "id": "CVE-2023-51629",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "zdi-disclosures@trendmicro.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-259"
+          }
+        ]
+      },
+      {
+        "source": "nvd@nist.gov",
+        "type": "Primary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-798"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "operator": "AND",
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:dlink:dcs-8300lhv2_firmware:*:*:*:*:*:*:*:*",
+                "versionEndExcluding": "1.07.02",
+                "matchCriteriaId": "B5E6108B-5223-48D0-ACD3-56A21F091F6C"
+              }
+            ]
+          },
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": false,
+                "criteria": "cpe:2.3:h:dlink:dcs-8300lhv2:-:*:*:*:*:*:*:*",
+                "matchCriteriaId": "370C3425-5B83-4E93-9C84-FA625EFB93EC"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10370",
+        "source": "zdi-disclosures@trendmicro.com",
+        "tags": [
+          "Vendor Advisory"
+        ]
+      },
+      {
+        "url": "https://www.zerodayinitiative.com/advisories/ZDI-24-049/",
+        "source": "zdi-disclosures@trendmicro.com",
+        "tags": [
+          "Third Party Advisory"
+        ]
+      },
+      {
+        "url": "https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10370",
+        "source": "af854a3a-2127-422b-91ae-364da2661108",
+        "tags": [
+          "Vendor Advisory"
+        ]
+      },
+      {
+        "url": "https://www.zerodayinitiative.com/advisories/ZDI-24-049/",
+        "source": "af854a3a-2127-422b-91ae-364da2661108",
+        "tags": [
+          "Third Party Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-4841",
+    "sourceIdentifier": "cna@vuldb.com",
+    "published": "2025-05-17T23:15:36.407",
+    "lastModified": "2026-06-17T09:34:08.113",
+    "vulnStatus": "Analyzed",
+    "cveTags": [
+      {
+        "sourceIdentifier": "cna@vuldb.com",
+        "tags": [
+          "unsupported-when-assigned"
+        ]
+      }
+    ],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "A vulnerability was found in D-Link DCS-932L 2.18.01 and classified as critical. Affected by this issue is the function sub_404780 of the file /bin/gpio. The manipulation of the argument CameraName leads to stack-based buffer overflow. The attack may be launched remotely. The exploit has been disclosed to the public and may be used. This vulnerability only affects products that are no longer supported by the maintainer."
+      },
+      {
+        "lang": "es",
+        "value": "Se encontr\u00f3 una vulnerabilidad en D-Link DCS-932L 2.18.01, clasificada como cr\u00edtica. Este problema afecta a la funci\u00f3n sub_404780 del archivo /bin/gpio. La manipulaci\u00f3n del argumento CameraName provoca un desbordamiento del b\u00fafer en la pila. El ataque puede ejecutarse en remoto. Se ha hecho p\u00fablico el exploit y puede que sea utilizado  Esta vulnerabilidad solo afecta a los productos que ya no reciben soporte del fabricante."
+      }
+    ],
+    "affected": [
+      {
+        "source": "cna@vuldb.com",
+        "affectedData": [
+          {
+            "vendor": "D-Link",
+            "product": "DCS-932L",
+            "versions": [
+              {
+                "version": "2.18.01",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV40": [
+        {
+          "source": "cna@vuldb.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "4.0",
+            "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+            "baseScore": 8.7,
+            "baseSeverity": "HIGH",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "attackRequirements": "NONE",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "vulnConfidentialityImpact": "HIGH",
+            "vulnIntegrityImpact": "HIGH",
+            "vulnAvailabilityImpact": "HIGH",
+            "subConfidentialityImpact": "NONE",
+            "subIntegrityImpact": "NONE",
+            "subAvailabilityImpact": "NONE",
+            "exploitMaturity": "NOT_DEFINED",
+            "confidentialityRequirement": "NOT_DEFINED",
+            "integrityRequirement": "NOT_DEFINED",
+            "availabilityRequirement": "NOT_DEFINED",
+            "modifiedAttackVector": "NOT_DEFINED",
+            "modifiedAttackComplexity": "NOT_DEFINED",
+            "modifiedAttackRequirements": "NOT_DEFINED",
+            "modifiedPrivilegesRequired": "NOT_DEFINED",
+            "modifiedUserInteraction": "NOT_DEFINED",
+            "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+            "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+            "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+            "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+            "modifiedSubIntegrityImpact": "NOT_DEFINED",
+            "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+            "Safety": "NOT_DEFINED",
+            "Automatable": "NOT_DEFINED",
+            "Recovery": "NOT_DEFINED",
+            "valueDensity": "NOT_DEFINED",
+            "vulnerabilityResponseEffort": "NOT_DEFINED",
+            "providerUrgency": "NOT_DEFINED"
+          }
+        }
+      ],
+      "cvssMetricV31": [
+        {
+          "source": "cna@vuldb.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 8.8,
+            "baseSeverity": "HIGH",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 5.9
+        },
+        {
+          "source": "nvd@nist.gov",
+          "type": "Primary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 9.8,
+            "baseSeverity": "CRITICAL",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 5.9
+        }
+      ],
+      "cvssMetricV2": [
+        {
+          "source": "cna@vuldb.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "2.0",
+            "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+            "baseScore": 9.0,
+            "accessVector": "NETWORK",
+            "accessComplexity": "LOW",
+            "authentication": "SINGLE",
+            "confidentialityImpact": "COMPLETE",
+            "integrityImpact": "COMPLETE",
+            "availabilityImpact": "COMPLETE"
+          },
+          "baseSeverity": "HIGH",
+          "exploitabilityScore": 8.0,
+          "impactScore": 10.0,
+          "acInsufInfo": false,
+          "obtainAllPrivilege": false,
+          "obtainUserPrivilege": false,
+          "obtainOtherPrivilege": false,
+          "userInteractionRequired": false
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-05-19T14:55:39.435159Z",
+            "id": "CVE-2025-4841",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "cna@vuldb.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-119"
+          },
+          {
+            "lang": "en",
+            "value": "CWE-121"
+          }
+        ]
+      },
+      {
+        "source": "nvd@nist.gov",
+        "type": "Primary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-787"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "operator": "AND",
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:dlink:dcs-932l_firmware:2.18.01:*:*:*:*:*:*:*",
+                "matchCriteriaId": "2AD4BC0A-6ADE-47C3-83D9-288D46A60EA4"
+              }
+            ]
+          },
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": false,
+                "criteria": "cpe:2.3:h:dlink:dcs-932l:-:*:*:*:*:*:*:*",
+                "matchCriteriaId": "34775D9A-F16B-43C5-A8F4-88C0F9760364"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://github.com/BeaCox/IoT_vuln/tree/main/D-Link/DCS-932L/gpio_bof",
+        "source": "cna@vuldb.com",
+        "tags": [
+          "Exploit"
+        ]
+      },
+      {
+        "url": "https://vuldb.com/?ctiid.309308",
+        "source": "cna@vuldb.com",
+        "tags": [
+          "Permissions Required",
+          "VDB Entry"
+        ]
+      },
+      {
+        "url": "https://vuldb.com/?id.309308",
+        "source": "cna@vuldb.com",
+        "tags": [
+          "Third Party Advisory",
+          "VDB Entry"
+        ]
+      },
+      {
+        "url": "https://vuldb.com/?submit.574924",
+        "source": "cna@vuldb.com",
+        "tags": [
+          "Third Party Advisory",
+          "VDB Entry"
+        ]
+      },
+      {
+        "url": "https://www.dlink.com/",
+        "source": "cna@vuldb.com",
+        "tags": [
+          "Product"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-4842",
+    "sourceIdentifier": "cna@vuldb.com",
+    "published": "2025-05-17T23:15:36.617",
+    "lastModified": "2026-06-17T09:34:08.253",
+    "vulnStatus": "Analyzed",
+    "cveTags": [
+      {
+        "sourceIdentifier": "cna@vuldb.com",
+        "tags": [
+          "unsupported-when-assigned"
+        ]
+      }
+    ],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "A vulnerability was found in D-Link DCS-932L 2.18.01. It has been declared as critical. This vulnerability affects the function isUCPCameraNameChanged of the file /sbin/ucp. The manipulation of the argument CameraName leads to stack-based buffer overflow. The attack can be initiated remotely. The exploit has been disclosed to the public and may be used. This vulnerability only affects products that are no longer supported by the maintainer."
+      },
+      {
+        "lang": "es",
+        "value": "Se encontr\u00f3 una vulnerabilidad en D-Link DCS-932L 2.18.01. Se ha declarado cr\u00edtica. Esta vulnerabilidad afecta a la funci\u00f3n isUCPCameraNameChanged del archivo /sbin/ucp. La manipulaci\u00f3n del argumento CameraName provoca un desbordamiento del b\u00fafer basado en la pila. El ataque puede ejecutarse en remoto. Se ha hecho p\u00fablico el exploit y puede que sea utilizado  Esta vulnerabilidad solo afecta a los productos que ya no reciben soporte del fabricante."
+      }
+    ],
+    "affected": [
+      {
+        "source": "cna@vuldb.com",
+        "affectedData": [
+          {
+            "vendor": "D-Link",
+            "product": "DCS-932L",
+            "versions": [
+              {
+                "version": "2.18.01",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV40": [
+        {
+          "source": "cna@vuldb.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "4.0",
+            "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+            "baseScore": 8.7,
+            "baseSeverity": "HIGH",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "attackRequirements": "NONE",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "vulnConfidentialityImpact": "HIGH",
+            "vulnIntegrityImpact": "HIGH",
+            "vulnAvailabilityImpact": "HIGH",
+            "subConfidentialityImpact": "NONE",
+            "subIntegrityImpact": "NONE",
+            "subAvailabilityImpact": "NONE",
+            "exploitMaturity": "NOT_DEFINED",
+            "confidentialityRequirement": "NOT_DEFINED",
+            "integrityRequirement": "NOT_DEFINED",
+            "availabilityRequirement": "NOT_DEFINED",
+            "modifiedAttackVector": "NOT_DEFINED",
+            "modifiedAttackComplexity": "NOT_DEFINED",
+            "modifiedAttackRequirements": "NOT_DEFINED",
+            "modifiedPrivilegesRequired": "NOT_DEFINED",
+            "modifiedUserInteraction": "NOT_DEFINED",
+            "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+            "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+            "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+            "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+            "modifiedSubIntegrityImpact": "NOT_DEFINED",
+            "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+            "Safety": "NOT_DEFINED",
+            "Automatable": "NOT_DEFINED",
+            "Recovery": "NOT_DEFINED",
+            "valueDensity": "NOT_DEFINED",
+            "vulnerabilityResponseEffort": "NOT_DEFINED",
+            "providerUrgency": "NOT_DEFINED"
+          }
+        }
+      ],
+      "cvssMetricV31": [
+        {
+          "source": "cna@vuldb.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 8.8,
+            "baseSeverity": "HIGH",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 5.9
+        },
+        {
+          "source": "nvd@nist.gov",
+          "type": "Primary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 9.8,
+            "baseSeverity": "CRITICAL",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 5.9
+        }
+      ],
+      "cvssMetricV2": [
+        {
+          "source": "cna@vuldb.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "2.0",
+            "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+            "baseScore": 9.0,
+            "accessVector": "NETWORK",
+            "accessComplexity": "LOW",
+            "authentication": "SINGLE",
+            "confidentialityImpact": "COMPLETE",
+            "integrityImpact": "COMPLETE",
+            "availabilityImpact": "COMPLETE"
+          },
+          "baseSeverity": "HIGH",
+          "exploitabilityScore": 8.0,
+          "impactScore": 10.0,
+          "acInsufInfo": false,
+          "obtainAllPrivilege": false,
+          "obtainUserPrivilege": false,
+          "obtainOtherPrivilege": false,
+          "userInteractionRequired": false
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-05-19T14:55:29.640921Z",
+            "id": "CVE-2025-4842",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "cna@vuldb.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-119"
+          },
+          {
+            "lang": "en",
+            "value": "CWE-121"
+          }
+        ]
+      },
+      {
+        "source": "nvd@nist.gov",
+        "type": "Primary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-787"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "operator": "AND",
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:dlink:dcs-932l_firmware:2.18.01:*:*:*:*:*:*:*",
+                "matchCriteriaId": "2AD4BC0A-6ADE-47C3-83D9-288D46A60EA4"
+              }
+            ]
+          },
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": false,
+                "criteria": "cpe:2.3:h:dlink:dcs-932l:-:*:*:*:*:*:*:*",
+                "matchCriteriaId": "34775D9A-F16B-43C5-A8F4-88C0F9760364"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://github.com/BeaCox/IoT_vuln/tree/main/D-Link/DCS-932L/ucp_bof",
+        "source": "cna@vuldb.com",
+        "tags": [
+          "Exploit"
+        ]
+      },
+      {
+        "url": "https://vuldb.com/?ctiid.309310",
+        "source": "cna@vuldb.com",
+        "tags": [
+          "Permissions Required",
+          "VDB Entry"
+        ]
+      },
+      {
+        "url": "https://vuldb.com/?id.309310",
+        "source": "cna@vuldb.com",
+        "tags": [
+          "Third Party Advisory",
+          "VDB Entry"
+        ]
+      },
+      {
+        "url": "https://vuldb.com/?submit.574925",
+        "source": "cna@vuldb.com",
+        "tags": [
+          "Third Party Advisory",
+          "VDB Entry"
+        ]
+      },
+      {
+        "url": "https://www.dlink.com/",
+        "source": "cna@vuldb.com",
+        "tags": [
+          "Product"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-4843",
+    "sourceIdentifier": "cna@vuldb.com",
+    "published": "2025-05-18T00:15:18.233",
+    "lastModified": "2026-06-17T09:34:08.397",
+    "vulnStatus": "Analyzed",
+    "cveTags": [
+      {
+        "sourceIdentifier": "cna@vuldb.com",
+        "tags": [
+          "unsupported-when-assigned"
+        ]
+      }
+    ],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "A vulnerability was found in D-Link DCS-932L 2.18.01. It has been classified as critical. This affects the function SubUPnPCSInit of the file /sbin/udev. The manipulation of the argument CameraName leads to stack-based buffer overflow. It is possible to initiate the attack remotely. The exploit has been disclosed to the public and may be used. This vulnerability only affects products that are no longer supported by the maintainer."
+      },
+      {
+        "lang": "es",
+        "value": "Se encontr\u00f3 una vulnerabilidad en D-Link DCS-932L 2.18.01. Se ha clasificado como cr\u00edtica. Afecta a la funci\u00f3n SubUPnPCSInit del archivo /sbin/udev. La manipulaci\u00f3n del argumento CameraName provoca un desbordamiento del b\u00fafer en la pila. Es posible iniciar el ataque de forma remota. Se ha hecho p\u00fablico el exploit y puede que sea utilizado  Esta vulnerabilidad solo afecta a los productos que ya no reciben soporte del fabricante."
+      }
+    ],
+    "affected": [
+      {
+        "source": "cna@vuldb.com",
+        "affectedData": [
+          {
+            "vendor": "D-Link",
+            "product": "DCS-932L",
+            "versions": [
+              {
+                "version": "2.18.01",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV40": [
+        {
+          "source": "cna@vuldb.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "4.0",
+            "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+            "baseScore": 8.7,
+            "baseSeverity": "HIGH",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "attackRequirements": "NONE",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "vulnConfidentialityImpact": "HIGH",
+            "vulnIntegrityImpact": "HIGH",
+            "vulnAvailabilityImpact": "HIGH",
+            "subConfidentialityImpact": "NONE",
+            "subIntegrityImpact": "NONE",
+            "subAvailabilityImpact": "NONE",
+            "exploitMaturity": "NOT_DEFINED",
+            "confidentialityRequirement": "NOT_DEFINED",
+            "integrityRequirement": "NOT_DEFINED",
+            "availabilityRequirement": "NOT_DEFINED",
+            "modifiedAttackVector": "NOT_DEFINED",
+            "modifiedAttackComplexity": "NOT_DEFINED",
+            "modifiedAttackRequirements": "NOT_DEFINED",
+            "modifiedPrivilegesRequired": "NOT_DEFINED",
+            "modifiedUserInteraction": "NOT_DEFINED",
+            "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+            "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+            "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+            "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+            "modifiedSubIntegrityImpact": "NOT_DEFINED",
+            "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+            "Safety": "NOT_DEFINED",
+            "Automatable": "NOT_DEFINED",
+            "Recovery": "NOT_DEFINED",
+            "valueDensity": "NOT_DEFINED",
+            "vulnerabilityResponseEffort": "NOT_DEFINED",
+            "providerUrgency": "NOT_DEFINED"
+          }
+        }
+      ],
+      "cvssMetricV31": [
+        {
+          "source": "cna@vuldb.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 8.8,
+            "baseSeverity": "HIGH",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 5.9
+        },
+        {
+          "source": "nvd@nist.gov",
+          "type": "Primary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 9.8,
+            "baseSeverity": "CRITICAL",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 5.9
+        }
+      ],
+      "cvssMetricV2": [
+        {
+          "source": "cna@vuldb.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "2.0",
+            "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+            "baseScore": 9.0,
+            "accessVector": "NETWORK",
+            "accessComplexity": "LOW",
+            "authentication": "SINGLE",
+            "confidentialityImpact": "COMPLETE",
+            "integrityImpact": "COMPLETE",
+            "availabilityImpact": "COMPLETE"
+          },
+          "baseSeverity": "HIGH",
+          "exploitabilityScore": 8.0,
+          "impactScore": 10.0,
+          "acInsufInfo": false,
+          "obtainAllPrivilege": false,
+          "obtainUserPrivilege": false,
+          "obtainOtherPrivilege": false,
+          "userInteractionRequired": false
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-05-19T14:55:20.640379Z",
+            "id": "CVE-2025-4843",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "cna@vuldb.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-119"
+          },
+          {
+            "lang": "en",
+            "value": "CWE-121"
+          }
+        ]
+      },
+      {
+        "source": "nvd@nist.gov",
+        "type": "Primary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-787"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "operator": "AND",
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:dlink:dcs-932l_firmware:2.18.01:*:*:*:*:*:*:*",
+                "matchCriteriaId": "2AD4BC0A-6ADE-47C3-83D9-288D46A60EA4"
+              }
+            ]
+          },
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": false,
+                "criteria": "cpe:2.3:h:dlink:dcs-932l:-:*:*:*:*:*:*:*",
+                "matchCriteriaId": "34775D9A-F16B-43C5-A8F4-88C0F9760364"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://github.com/BeaCox/IoT_vuln/tree/main/D-Link/DCS-932L/udev_bof",
+        "source": "cna@vuldb.com",
+        "tags": [
+          "Exploit"
+        ]
+      },
+      {
+        "url": "https://vuldb.com/?ctiid.309309",
+        "source": "cna@vuldb.com",
+        "tags": [
+          "Permissions Required",
+          "VDB Entry"
+        ]
+      },
+      {
+        "url": "https://vuldb.com/?id.309309",
+        "source": "cna@vuldb.com",
+        "tags": [
+          "Third Party Advisory",
+          "VDB Entry"
+        ]
+      },
+      {
+        "url": "https://vuldb.com/?submit.574926",
+        "source": "cna@vuldb.com",
+        "tags": [
+          "Third Party Advisory",
+          "VDB Entry"
+        ]
+      },
+      {
+        "url": "https://www.dlink.com/",
+        "source": "cna@vuldb.com",
+        "tags": [
+          "Product"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,3046 @@
+[
+  {
+    "id": "CVE-2020-25730",
+    "sourceIdentifier": "cve@mitre.org",
+    "published": "2024-04-04T08:15:06.283",
+    "lastModified": "2026-06-17T03:07:12.443",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Cross Site Scripting (XSS) vulnerability in ZoneMinder before version 1.34.21, allows remote attackers execute arbitrary code, escalate privileges, and obtain sensitive information via PHP_SELF component in classic/views/download.php."
+      },
+      {
+        "lang": "es",
+        "value": "Una vulnerabilidad de Cross Site Scripting (XSS) en ZoneMinder anterior a la versi\u00f3n 1.34.21, permite a atacantes remotos ejecutar c\u00f3digo arbitrario, escalar privilegios y obtener informaci\u00f3n confidencial a trav\u00e9s del componente PHP_SELF en classic/views/download.php."
+      }
+    ],
+    "affected": [
+      {
+        "source": "cve@mitre.org",
+        "affectedData": [
+          {
+            "vendor": "n/a",
+            "product": "n/a",
+            "versions": [
+              {
+                "version": "n/a",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:L/A:N",
+            "baseScore": 8.2,
+            "baseSeverity": "HIGH",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "REQUIRED",
+            "scope": "CHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "LOW",
+            "availabilityImpact": "NONE"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 4.7
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2024-04-04T15:46:50.759677Z",
+            "id": "CVE-2020-25730",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-79"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:a:zoneminder:zoneminder:*:*:*:*:*:*:*:*",
+                "versionEndExcluding": "1.34.21",
+                "matchCriteriaId": "B0F1456B-A3D0-449E-8E56-C65E6546C05E"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/9268db14a79c4ccd444c2bf8d24e62b13207b413",
+        "source": "cve@mitre.org",
+        "tags": [
+          "Patch"
+        ]
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/9268db14a79c4ccd444c2bf8d24e62b13207b413",
+        "source": "af854a3a-2127-422b-91ae-364da2661108",
+        "tags": [
+          "Patch"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2023-41884",
+    "sourceIdentifier": "security-advisories@github.com",
+    "published": "2024-08-12T20:15:07.917",
+    "lastModified": "2026-06-17T06:23:00.120",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "ZoneMinder is a free, open source Closed-circuit television software application. In WWW/AJAX/watch.php, Line: 51 takes a few parameter in sql query without sanitizing it which makes it vulnerable to sql injection. This vulnerability is fixed in 1.36.34."
+      },
+      {
+        "lang": "es",
+        "value": "ZoneMinder es una aplicaci\u00f3n de software de circuito cerrado de televisi\u00f3n gratuita y de c\u00f3digo abierto. En WWW/AJAX/watch.php, L\u00ednea: 51 toma algunos par\u00e1metros en la consulta SQL sin desinfectarlos, lo que lo hace vulnerable a la inyecci\u00f3n de SQL. Esta vulnerabilidad se solucion\u00f3 en 1.36.34."
+      }
+    ],
+    "affected": [
+      {
+        "source": "security-advisories@github.com",
+        "affectedData": [
+          {
+            "vendor": "ZoneMinder",
+            "product": "zoneminder",
+            "versions": [
+              {
+                "version": "< 1.36.34",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "affectedData": [
+          {
+            "vendor": "zoneminder",
+            "product": "zoneminder",
+            "defaultStatus": "unknown",
+            "cpes": [
+              "cpe:2.3:a:zoneminder:zoneminder:*:*:*:*:*:*:*:*"
+            ],
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "1.36.34",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "security-advisories@github.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N",
+            "baseScore": 7.1,
+            "baseSeverity": "HIGH",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "LOW",
+            "availabilityImpact": "NONE"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 4.2
+        },
+        {
+          "source": "nvd@nist.gov",
+          "type": "Primary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+            "baseScore": 6.5,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "NONE",
+            "availabilityImpact": "NONE"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 3.6
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2024-08-13T17:33:59.888497Z",
+            "id": "CVE-2023-41884",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "security-advisories@github.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-89"
+          }
+        ]
+      },
+      {
+        "source": "nvd@nist.gov",
+        "type": "Primary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-89"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:a:zoneminder:zoneminder:*:*:*:*:*:*:*:*",
+                "versionEndExcluding": "1.36.34",
+                "matchCriteriaId": "E534CF78-63E9-4A19-A0E6-C7D2642FBA54"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/677f6a31551f128554f7b0110a52fd76453a657a",
+        "source": "security-advisories@github.com",
+        "tags": [
+          "Patch"
+        ]
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/a194fe81d34c5eea2ab1dc18dc8df615fca634a6",
+        "source": "security-advisories@github.com",
+        "tags": [
+          "Patch"
+        ]
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/security/advisories/GHSA-2qp3-fwpv-mc96",
+        "source": "security-advisories@github.com",
+        "tags": [
+          "Exploit",
+          "Third Party Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2024-43358",
+    "sourceIdentifier": "security-advisories@github.com",
+    "published": "2024-08-12T21:15:33.350",
+    "lastModified": "2026-06-17T07:50:52.873",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "ZoneMinder is a free, open source closed-circuit television software application. ZoneMinder has a cross-site scripting vulnerability in the filter view via the filter[Id]. This vulnerability is fixed in 1.36.34 and 1.37.61."
+      },
+      {
+        "lang": "es",
+        "value": "ZoneMinder es una aplicaci\u00f3n de software de televisi\u00f3n de circuito cerrado de c\u00f3digo abierto y gratuita. ZoneMinder tiene una vulnerabilidad de cross site scripting en la vista de filtro a trav\u00e9s del filtro [Id]. Esta vulnerabilidad se solucion\u00f3 en 1.36.34 y 1.37.61."
+      }
+    ],
+    "affected": [
+      {
+        "source": "security-advisories@github.com",
+        "affectedData": [
+          {
+            "vendor": "ZoneMinder",
+            "product": "zoneminder",
+            "versions": [
+              {
+                "version": "< 1.36.34",
+                "status": "affected"
+              },
+              {
+                "version": ">= 1.37.0, < 1.37.61",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "security-advisories@github.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+            "baseScore": 6.1,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "REQUIRED",
+            "scope": "CHANGED",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "LOW",
+            "availabilityImpact": "NONE"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 2.7
+        },
+        {
+          "source": "nvd@nist.gov",
+          "type": "Primary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+            "baseScore": 6.1,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "REQUIRED",
+            "scope": "CHANGED",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "LOW",
+            "availabilityImpact": "NONE"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 2.7
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2024-08-14T13:39:31.416791Z",
+            "id": "CVE-2024-43358",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "security-advisories@github.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-79"
+          }
+        ]
+      },
+      {
+        "source": "nvd@nist.gov",
+        "type": "Primary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-79"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:a:zoneminder:zoneminder:*:*:*:*:*:*:*:*",
+                "versionEndExcluding": "1.36.34",
+                "matchCriteriaId": "E534CF78-63E9-4A19-A0E6-C7D2642FBA54"
+              },
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:a:zoneminder:zoneminder:*:*:*:*:*:*:*:*",
+                "versionStartIncluding": "1.37.00",
+                "versionEndExcluding": "1.37.61",
+                "matchCriteriaId": "1F041298-326C-4833-9B77-611CE8A4E800"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/062cf568a33fb6a8604ec327b1de8bb2e0d1ff77",
+        "source": "security-advisories@github.com",
+        "tags": [
+          "Patch"
+        ]
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/4602cd0470a3b90b18bcc44b3c86d963872d1ba0",
+        "source": "security-advisories@github.com",
+        "tags": [
+          "Patch"
+        ]
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/security/advisories/GHSA-6rrw-66rf-6g5f",
+        "source": "security-advisories@github.com",
+        "tags": [
+          "Vendor Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2024-43359",
+    "sourceIdentifier": "security-advisories@github.com",
+    "published": "2024-08-12T21:15:33.580",
+    "lastModified": "2026-06-17T07:50:52.980",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "ZoneMinder is a free, open source closed-circuit television software application. ZoneMinder has a cross-site scripting vulnerability in the montagereview via the displayinterval, speed, and scale parameters. This vulnerability is fixed in 1.36.34 and 1.37.61."
+      },
+      {
+        "lang": "es",
+        "value": "ZoneMinder es una aplicaci\u00f3n de software de circuito cerrado de televisi\u00f3n de c\u00f3digo abierto y gratuita. ZoneMinder tiene una vulnerabilidad de cross site scripting en la revisi\u00f3n del montaje a trav\u00e9s de los par\u00e1metros de intervalo de visualizaci\u00f3n, velocidad y escala. Esta vulnerabilidad se solucion\u00f3 en 1.36.34 y 1.37.61."
+      }
+    ],
+    "affected": [
+      {
+        "source": "security-advisories@github.com",
+        "affectedData": [
+          {
+            "vendor": "ZoneMinder",
+            "product": "zoneminder",
+            "versions": [
+              {
+                "version": "< 1.36.34",
+                "status": "affected"
+              },
+              {
+                "version": ">= 1.37.0, < 1.37.61",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "affectedData": [
+          {
+            "vendor": "zoneminder",
+            "product": "zoneminder",
+            "defaultStatus": "unknown",
+            "cpes": [
+              "cpe:2.3:a:zoneminder:zoneminder:*:*:*:*:*:*:*:*"
+            ],
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "1.36.34",
+                "versionType": "custom",
+                "status": "affected"
+              },
+              {
+                "version": "1.37.0",
+                "lessThan": "1.37.61",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "security-advisories@github.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:N",
+            "baseScore": 0.0,
+            "baseSeverity": "NONE",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "NONE",
+            "availabilityImpact": "NONE"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 0.0
+        },
+        {
+          "source": "nvd@nist.gov",
+          "type": "Primary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+            "baseScore": 6.1,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "REQUIRED",
+            "scope": "CHANGED",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "LOW",
+            "availabilityImpact": "NONE"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 2.7
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2024-08-13T17:03:34.296728Z",
+            "id": "CVE-2024-43359",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "yes"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "security-advisories@github.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-79"
+          }
+        ]
+      },
+      {
+        "source": "nvd@nist.gov",
+        "type": "Primary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-79"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:a:zoneminder:zoneminder:*:*:*:*:*:*:*:*",
+                "versionEndExcluding": "1.36.34",
+                "matchCriteriaId": "E534CF78-63E9-4A19-A0E6-C7D2642FBA54"
+              },
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:a:zoneminder:zoneminder:*:*:*:*:*:*:*:*",
+                "versionStartIncluding": "1.37.00",
+                "versionEndExcluding": "1.37.61",
+                "matchCriteriaId": "1F041298-326C-4833-9B77-611CE8A4E800"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/6cc64dddff6144a98680f65ecf8dc249028431af",
+        "source": "security-advisories@github.com",
+        "tags": [
+          "Patch"
+        ]
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/b51c5df0cb869ca48fccfc6e6fd7c19bf717ecd2",
+        "source": "security-advisories@github.com",
+        "tags": [
+          "Patch"
+        ]
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/security/advisories/GHSA-pjjm-3qxp-6hj8",
+        "source": "security-advisories@github.com",
+        "tags": [
+          "Third Party Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2024-43360",
+    "sourceIdentifier": "security-advisories@github.com",
+    "published": "2024-08-12T21:15:33.813",
+    "lastModified": "2026-06-17T07:50:53.090",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "ZoneMinder is a free, open source closed-circuit television software application. ZoneMinder is affected by a time-based SQL Injection vulnerability. This vulnerability is fixed in 1.36.34 and 1.37.61."
+      },
+      {
+        "lang": "es",
+        "value": "ZoneMinder es una aplicaci\u00f3n de software de circuito cerrado de televisi\u00f3n de c\u00f3digo abierto y gratuita. ZoneMinder se ve afectado por una vulnerabilidad de inyecci\u00f3n SQL basada en el tiempo. Esta vulnerabilidad se solucion\u00f3 en 1.36.34 y 1.37.61."
+      }
+    ],
+    "affected": [
+      {
+        "source": "security-advisories@github.com",
+        "affectedData": [
+          {
+            "vendor": "ZoneMinder",
+            "product": "zoneminder",
+            "versions": [
+              {
+                "version": "< 1.36.34",
+                "status": "affected"
+              },
+              {
+                "version": ">= 1.37.0, < 1.37.61",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "affectedData": [
+          {
+            "vendor": "zoneminder",
+            "product": "zoneminder",
+            "defaultStatus": "unknown",
+            "cpes": [
+              "cpe:2.3:a:zoneminder:zoneminder:*:*:*:*:*:*:*:*"
+            ],
+            "versions": [
+              {
+                "version": "\\u003c.1.36.34",
+                "status": "affected"
+              },
+              {
+                "version": "1.37.0",
+                "lessThanOrEqual": "1.37.61",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "security-advisories@github.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 9.8,
+            "baseSeverity": "CRITICAL",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 5.9
+        },
+        {
+          "source": "nvd@nist.gov",
+          "type": "Primary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 9.8,
+            "baseSeverity": "CRITICAL",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 5.9
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2024-08-15T18:53:18.459320Z",
+            "id": "CVE-2024-43360",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "security-advisories@github.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-89"
+          }
+        ]
+      },
+      {
+        "source": "nvd@nist.gov",
+        "type": "Primary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-89"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:a:zoneminder:zoneminder:*:*:*:*:*:*:*:*",
+                "versionEndExcluding": "1.36.34",
+                "matchCriteriaId": "E534CF78-63E9-4A19-A0E6-C7D2642FBA54"
+              },
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:a:zoneminder:zoneminder:*:*:*:*:*:*:*:*",
+                "versionStartIncluding": "1.37.00",
+                "versionEndExcluding": "1.37.61",
+                "matchCriteriaId": "1F041298-326C-4833-9B77-611CE8A4E800"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/677f6a31551f128554f7b0110a52fd76453a657a",
+        "source": "security-advisories@github.com",
+        "tags": [
+          "Patch"
+        ]
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/a194fe81d34c5eea2ab1dc18dc8df615fca634a6",
+        "source": "security-advisories@github.com",
+        "tags": [
+          "Patch"
+        ]
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/bb07118118e23b5670c2c18be8be2cc6b8529397",
+        "source": "security-advisories@github.com",
+        "tags": [
+          "Patch"
+        ]
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/de8f387207e9c506e8e8007eda725741a25601c5",
+        "source": "security-advisories@github.com",
+        "tags": [
+          "Patch"
+        ]
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/security/advisories/GHSA-9cmr-7437-v9fj",
+        "source": "security-advisories@github.com",
+        "tags": [
+          "Exploit",
+          "Vendor Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2023-31493",
+    "sourceIdentifier": "cve@mitre.org",
+    "published": "2024-10-15T15:15:12.393",
+    "lastModified": "2026-07-05T01:18:30.550",
+    "vulnStatus": "Modified",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "RCE (Remote Code Execution) exists in ZoneMinder through 1.36.33 as an attacker can create a new .php log file in language folder, while executing a crafted payload and escalate privileges allowing execution of any commands on the remote system."
+      },
+      {
+        "lang": "es",
+        "value": "RCE (Remote Code Execution) existe en ZoneMinder hasta la versi\u00f3n 1.36.33, ya que un atacante puede crear un nuevo archivo de registro .php en la carpeta de idioma, mientras ejecuta un payload manipulado y escalar privilegios que permitan la ejecuci\u00f3n de cualquier comando en el sistema remoto."
+      }
+    ],
+    "affected": [
+      {
+        "source": "cve@mitre.org",
+        "affectedData": [
+          {
+            "vendor": "n/a",
+            "product": "n/a",
+            "versions": [
+              {
+                "version": "n/a",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "affectedData": [
+          {
+            "vendor": "zoneminder",
+            "product": "zoneminder",
+            "defaultStatus": "unknown",
+            "cpes": [
+              "cpe:2.3:a:zoneminder:zoneminder:-:*:*:*:*:*:*:*"
+            ],
+            "versions": [
+              {
+                "version": "0",
+                "lessThanOrEqual": "1.36.33",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:L",
+            "baseScore": 6.6,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "LOCAL",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "LOW",
+            "availabilityImpact": "LOW"
+          },
+          "exploitabilityScore": 1.8,
+          "impactScore": 4.7
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2024-10-16T18:53:24.875640Z",
+            "id": "CVE-2023-31493",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-94"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:a:zoneminder:zoneminder:*:*:*:*:*:*:*:*",
+                "versionEndIncluding": "1.36.33",
+                "matchCriteriaId": "F24A8CB0-246C-4A43-965B-F5A10953422A"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://medium.com/@dk50u1/rce-remote-code-execution-in-zoneminder-up-to-1-36-33-0686f5bcd370",
+        "source": "cve@mitre.org"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2024-51482",
+    "sourceIdentifier": "security-advisories@github.com",
+    "published": "2024-10-31T18:15:05.997",
+    "lastModified": "2026-06-17T08:05:46.733",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "ZoneMinder is a free, open source closed-circuit television software application. ZoneMinder v1.37.* <= 1.37.64 is vulnerable to boolean-based SQL Injection in function of web/ajax/event.php. This is fixed in 1.37.65."
+      },
+      {
+        "lang": "es",
+        "value": "ZoneMinder es una aplicaci\u00f3n de software de circuito cerrado de televisi\u00f3n gratuita y de c\u00f3digo abierto. ZoneMinder v1.37.* &lt;= 1.37.64 es vulnerable a la inyecci\u00f3n SQL basada en booleanos en funci\u00f3n de web/ajax/event.php. Esto se solucion\u00f3 en 1.37.64."
+      }
+    ],
+    "affected": [
+      {
+        "source": "security-advisories@github.com",
+        "affectedData": [
+          {
+            "vendor": "ZoneMinder",
+            "product": "zoneminder",
+            "versions": [
+              {
+                "version": ">= 1.37.0, < 1.37.65",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "affectedData": [
+          {
+            "vendor": "zoneminder",
+            "product": "zoneminder",
+            "defaultStatus": "unknown",
+            "cpes": [
+              "cpe:2.3:a:zoneminder:zoneminder:*:*:*:*:*:*:*:*"
+            ],
+            "versions": [
+              {
+                "version": "1.37.0",
+                "lessThanOrEqual": "1.37.64",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "security-advisories@github.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+            "baseScore": 9.9,
+            "baseSeverity": "CRITICAL",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "scope": "CHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 3.1,
+          "impactScore": 6.0
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2024-10-31T19:38:43.424341Z",
+            "id": "CVE-2024-51482",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "security-advisories@github.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-89"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/9e7d31841ed9678a7dd06869037686fc9925e59f",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/security/advisories/GHSA-qm8h-3xvf-m7j3",
+        "source": "security-advisories@github.com"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-65791",
+    "sourceIdentifier": "cve@mitre.org",
+    "published": "2026-02-18T16:22:29.093",
+    "lastModified": "2026-06-17T09:55:55.450",
+    "vulnStatus": "Modified",
+    "cveTags": [
+      {
+        "sourceIdentifier": "cve@mitre.org",
+        "tags": [
+          "disputed"
+        ]
+      }
+    ],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "ZoneMinder v1.36.34 is vulnerable to Command Injection in web/views/image.php. The application passes unsanitized user input directly to the exec() function. NOTE: this is disputed by the Supplier because there is no unsanitized user input to web/views/image.php."
+      },
+      {
+        "lang": "es",
+        "value": "ZoneMinder v1.36.34 es vulnerable a inyecci\u00f3n de comandos en web/views/image.PHP. La aplicaci\u00f3n pasa entrada de usuario no saneada directamente a la funci\u00f3n exec()."
+      }
+    ],
+    "affected": [
+      {
+        "source": "cve@mitre.org",
+        "affectedData": [
+          {
+            "vendor": "n/a",
+            "product": "n/a",
+            "versions": [
+              {
+                "version": "n/a",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 9.8,
+            "baseSeverity": "CRITICAL",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 5.9
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-02-18T16:28:08.980767Z",
+            "id": "CVE-2025-65791",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "yes"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-78"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:a:zoneminder:zoneminder:1.36.34:*:*:*:*:*:*:*",
+                "matchCriteriaId": "32E63229-6E1B-40E1-810D-AF5EEF1C244B"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://github.com/rishavand1/CVE-2025-65791",
+        "source": "cve@mitre.org",
+        "tags": [
+          "Exploit",
+          "Third Party Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-27470",
+    "sourceIdentifier": "security-advisories@github.com",
+    "published": "2026-02-21T08:16:12.197",
+    "lastModified": "2026-06-17T10:27:12.420",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "ZoneMinder is a free, open source closed-circuit television software application. In versions 1.36.37 and below and 1.37.61 through 1.38.0, there is a second-order SQL Injection vulnerability in the web/ajax/status.php file within the getNearEvents() function. Event field values (specifically Name and Cause) are stored safely via parameterized queries but are later retrieved and concatenated directly into SQL WHERE clauses without escaping. An authenticated user with Events edit and view permissions can exploit this to execute arbitrary SQL queries."
+      },
+      {
+        "lang": "es",
+        "value": "ZoneMinder es una aplicaci\u00f3n de software de televisi\u00f3n de circuito cerrado gratuita y de c\u00f3digo abierto. En las versiones 1.36.37 e inferiores y de la 1.37.61 hasta la 1.38.0, existe una vulnerabilidad de inyecci\u00f3n SQL de segundo orden en el archivo web/ajax/status.php dentro de la funci\u00f3n getNearEvents(). Los valores de los campos de evento (espec\u00edficamente Nombre y Causa) se almacenan de forma segura mediante consultas parametrizadas, pero luego se recuperan y se concatenan directamente en las cl\u00e1usulas SQL WHERE sin escapar. Un usuario autenticado con permisos de edici\u00f3n y visualizaci\u00f3n de Eventos puede explotar esto para ejecutar consultas SQL arbitrarias."
+      }
+    ],
+    "affected": [
+      {
+        "source": "security-advisories@github.com",
+        "affectedData": [
+          {
+            "vendor": "ZoneMinder",
+            "product": "zoneminder",
+            "versions": [
+              {
+                "version": "< 1.36.38",
+                "status": "affected"
+              },
+              {
+                "version": ">= 1.37.61, < 1.38.1",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "security-advisories@github.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 8.8,
+            "baseSeverity": "HIGH",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 5.9
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-02-24T18:29:18.991539Z",
+            "id": "CVE-2026-27470",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "security-advisories@github.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-89"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:a:zoneminder:zoneminder:*:*:*:*:*:*:*:*",
+                "versionEndExcluding": "1.36.38",
+                "matchCriteriaId": "464C2B6D-B9E6-429B-A894-099EC5A3F552"
+              },
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:a:zoneminder:zoneminder:*:*:*:*:*:*:*:*",
+                "versionStartIncluding": "1.37.61",
+                "versionEndExcluding": "1.38.1",
+                "matchCriteriaId": "EFEBDB7E-89B6-41EB-934B-2C1F214D1A91"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/releases/tag/1.36.38",
+        "source": "security-advisories@github.com",
+        "tags": [
+          "Product",
+          "Release Notes"
+        ]
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/releases/tag/1.38.1",
+        "source": "security-advisories@github.com",
+        "tags": [
+          "Product",
+          "Release Notes"
+        ]
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/security/advisories/GHSA-r6gm-478g-f2c4",
+        "source": "security-advisories@github.com",
+        "tags": [
+          "Exploit",
+          "Mitigation",
+          "Vendor Advisory"
+        ]
+      },
+      {
+        "url": "https://owasp.org/www-community/attacks/SQL_Injection",
+        "source": "security-advisories@github.com",
+        "tags": [
+          "Not Applicable"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-72556",
+    "sourceIdentifier": "309f9ea4-e3e9-4c6c-b79d-e8eb01244f2c",
+    "published": "2026-08-11T12:17:41.377",
+    "lastModified": "2026-10-24T15:10:00.190",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "A remote code execution vulnerability in ZoneMinder 1.39.17 allows any authenticated user to execute OS commands by exploiting a broken permission check in the Filter class. The canEdit() and canDelete() methods invoke nonexistent methods on the ZM\\User class, causing PHP __call() to return a truthy value that bypasses the permission check for all users. Any authenticated user can trigger filter-based OS command execution regardless of their assigned role."
+      },
+      {
+        "lang": "es",
+        "value": "Una vulnerabilidad de ejecuci\u00f3n remota de c\u00f3digo en ZoneMinder 1.39.17 permite a cualquier usuario autenticado ejecutar comandos del sistema operativo al explotar una verificaci\u00f3n de permisos defectuosa en la clase Filter. Los m\u00e9todos canEdit() y canDelete() invocan m\u00e9todos inexistentes en la clase ZM\\User, lo que provoca que PHP __call() devuelva un valor verdadero que omite la verificaci\u00f3n de permisos para todos los usuarios. Cualquier usuario autenticado puede desencadenar la ejecuci\u00f3n de comandos del sistema operativo basada en filtros independientemente de su rol asignado."
+      }
+    ],
+    "affected": [
+      {
+        "source": "309f9ea4-e3e9-4c6c-b79d-e8eb01244f2c",
+        "affectedData": [
+          {
+            "vendor": "ZoneMinder",
+            "product": "ZoneMinder",
+            "versions": [
+              {
+                "version": "0",
+                "lessThanOrEqual": "1.39.17",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "309f9ea4-e3e9-4c6c-b79d-e8eb01244f2c",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 8.8,
+            "baseSeverity": "HIGH",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 5.9
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-08-11T15:18:09.527054Z",
+            "id": "CVE-2026-72556",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "309f9ea4-e3e9-4c6c-b79d-e8eb01244f2c",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-78"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder",
+        "source": "309f9ea4-e3e9-4c6c-b79d-e8eb01244f2c"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-76060",
+    "sourceIdentifier": "ics-cert@hq.dhs.gov",
+    "published": "2026-08-28T00:18:14.273",
+    "lastModified": "2026-08-31T19:18:40.503",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "An authenticated OS command injection vulnerability exists in ZoneMinder's event export functionality. The exportFile HTTP request parameter is passed unsanitized into a shell command executed via PHP's exec(), allowing any authenticated user with View Events permission to execute arbitrary operating system commands on the server."
+      }
+    ],
+    "affected": [
+      {
+        "source": "ics-cert@hq.dhs.gov",
+        "affectedData": [
+          {
+            "vendor": "Zoneminder",
+            "product": "Zoneminder",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "1.37.48",
+                "lessThan": "1.38.3",
+                "versionType": "custom",
+                "status": "affected"
+              },
+              {
+                "version": "1.38.3",
+                "status": "unaffected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV40": [
+        {
+          "source": "ics-cert@hq.dhs.gov",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "4.0",
+            "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+            "baseScore": 8.7,
+            "baseSeverity": "HIGH",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "attackRequirements": "NONE",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "vulnConfidentialityImpact": "HIGH",
+            "vulnIntegrityImpact": "HIGH",
+            "vulnAvailabilityImpact": "HIGH",
+            "subConfidentialityImpact": "NONE",
+            "subIntegrityImpact": "NONE",
+            "subAvailabilityImpact": "NONE",
+            "exploitMaturity": "NOT_DEFINED",
+            "confidentialityRequirement": "NOT_DEFINED",
+            "integrityRequirement": "NOT_DEFINED",
+            "availabilityRequirement": "NOT_DEFINED",
+            "modifiedAttackVector": "NOT_DEFINED",
+            "modifiedAttackComplexity": "NOT_DEFINED",
+            "modifiedAttackRequirements": "NOT_DEFINED",
+            "modifiedPrivilegesRequired": "NOT_DEFINED",
+            "modifiedUserInteraction": "NOT_DEFINED",
+            "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+            "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+            "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+            "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+            "modifiedSubIntegrityImpact": "NOT_DEFINED",
+            "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+            "Safety": "NOT_DEFINED",
+            "Automatable": "NOT_DEFINED",
+            "Recovery": "NOT_DEFINED",
+            "valueDensity": "NOT_DEFINED",
+            "vulnerabilityResponseEffort": "NOT_DEFINED",
+            "providerUrgency": "NOT_DEFINED"
+          }
+        }
+      ],
+      "cvssMetricV31": [
+        {
+          "source": "ics-cert@hq.dhs.gov",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 8.8,
+            "baseSeverity": "HIGH",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 5.9
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-08-28T15:45:46.658133Z",
+            "id": "CVE-2026-76060",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "ics-cert@hq.dhs.gov",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-78"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder",
+        "source": "ics-cert@hq.dhs.gov"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/security/advisories/GHSA-88m4-hrgp-m9v3",
+        "source": "ics-cert@hq.dhs.gov"
+      },
+      {
+        "url": "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-237-02.json",
+        "source": "ics-cert@hq.dhs.gov"
+      },
+      {
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-237-02",
+        "source": "ics-cert@hq.dhs.gov"
+      },
+      {
+        "url": "https://zoneminder.com/downloads",
+        "source": "ics-cert@hq.dhs.gov"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-54258",
+    "sourceIdentifier": "security-advisories@github.com",
+    "published": "2026-09-11T22:16:38.497",
+    "lastModified": "2026-09-30T17:51:56.193",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "ZoneMinder is a free, open source closed-circuit television software application. Versions prior to 1.36.39, 1.38.4, and 1.39.11 allow an authenticated low-privileged user with coarse `Events=View` and/or `Snapshots=View` permissions to directly fetch media for events belonging to monitors they are not allowed to access. The normal UI correctly hides the restricted monitor and its events, but direct event media views accept an arbitrary `eid` and stream media from the event path without enforcing the event/monitor-level ACL. This exposes private surveillance footage across monitor boundaries. Versions 1.36.39, 1.38.4, and 1.39.11 fix the issue."
+      }
+    ],
+    "affected": [
+      {
+        "source": "security-advisories@github.com",
+        "affectedData": [
+          {
+            "vendor": "ZoneMinder",
+            "product": "zoneminder",
+            "versions": [
+              {
+                "version": "< 1.36.39",
+                "status": "affected"
+              },
+              {
+                "version": ">= 1.37.0, < 1.38.4",
+                "status": "affected"
+              },
+              {
+                "version": ">= 1.39.0, < 1.39.11",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "security-advisories@github.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+            "baseScore": 6.5,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "NONE",
+            "availabilityImpact": "NONE"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 3.6
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-09-15T16:49:55.325622Z",
+            "id": "CVE-2026-54258",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "security-advisories@github.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-639"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/security/advisories/GHSA-vj5r-pc2v-gfwv",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/security/advisories/GHSA-vj5r-pc2v-gfwv",
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2024-58386",
+    "sourceIdentifier": "disclosure@vulncheck.com",
+    "published": "2026-09-28T22:17:29.893",
+    "lastModified": "2026-11-09T10:10:00.217",
+    "vulnStatus": "Awaiting Analysis",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "ZoneMinder versions 1.37.0 before 1.38.0 contain a path traversal vulnerability in the files view that allows authenticated users to read arbitrary files. The path parameter is not properly validated before being passed to output_file, enabling attackers with Events view permission to access sensitive files like configuration files containing database credentials."
+      },
+      {
+        "lang": "es",
+        "value": "Las versiones 1.37.0 anteriores a la 1.38.0 de ZoneMinder contienen una vulnerabilidad de salto de ruta en la vista de archivos que permite a usuarios autenticados leer archivos arbitrarios. El par\u00e1metro path no se valida correctamente antes de ser pasado a output_file, lo que permite a atacantes con permiso de vista de Eventos acceder a archivos sensibles, como archivos de configuraci\u00f3n que contienen credenciales de base de datos."
+      }
+    ],
+    "affected": [
+      {
+        "source": "disclosure@vulncheck.com",
+        "affectedData": [
+          {
+            "vendor": "ZoneMinder",
+            "product": "zoneminder",
+            "defaultStatus": "unaffected",
+            "collectionURL": "https://github.com/ZoneMinder/zoneminder",
+            "packageURL": "pkg:github/ZoneMinder/zoneminder",
+            "versions": [
+              {
+                "version": "1.37.0",
+                "lessThan": "1.38.0",
+                "versionType": "semver",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV40": [
+        {
+          "source": "disclosure@vulncheck.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "4.0",
+            "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+            "baseScore": 7.1,
+            "baseSeverity": "HIGH",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "attackRequirements": "NONE",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "vulnConfidentialityImpact": "HIGH",
+            "vulnIntegrityImpact": "NONE",
+            "vulnAvailabilityImpact": "NONE",
+            "subConfidentialityImpact": "NONE",
+            "subIntegrityImpact": "NONE",
+            "subAvailabilityImpact": "NONE",
+            "exploitMaturity": "NOT_DEFINED",
+            "confidentialityRequirement": "NOT_DEFINED",
+            "integrityRequirement": "NOT_DEFINED",
+            "availabilityRequirement": "NOT_DEFINED",
+            "modifiedAttackVector": "NOT_DEFINED",
+            "modifiedAttackComplexity": "NOT_DEFINED",
+            "modifiedAttackRequirements": "NOT_DEFINED",
+            "modifiedPrivilegesRequired": "NOT_DEFINED",
+            "modifiedUserInteraction": "NOT_DEFINED",
+            "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+            "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+            "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+            "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+            "modifiedSubIntegrityImpact": "NOT_DEFINED",
+            "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+            "Safety": "NOT_DEFINED",
+            "Automatable": "NOT_DEFINED",
+            "Recovery": "NOT_DEFINED",
+            "valueDensity": "NOT_DEFINED",
+            "vulnerabilityResponseEffort": "NOT_DEFINED",
+            "providerUrgency": "NOT_DEFINED"
+          }
+        }
+      ],
+      "cvssMetricV31": [
+        {
+          "source": "disclosure@vulncheck.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+            "baseScore": 6.5,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "NONE",
+            "availabilityImpact": "NONE"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 3.6
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-09-29T19:42:42.975996Z",
+            "id": "CVE-2024-58386",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "disclosure@vulncheck.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-22"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder",
+        "source": "disclosure@vulncheck.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/blob/1.37.64/web/skins/classic/views/files.php#L26-L39",
+        "source": "disclosure@vulncheck.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/071d968bc8ecd5c4f56a87cbe0c3063bc35dbc5d",
+        "source": "disclosure@vulncheck.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/3b379e99c0c1e539334ad4186c15ad0dc6c238b9",
+        "source": "disclosure@vulncheck.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/issues/4472",
+        "source": "disclosure@vulncheck.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/releases/tag/1.38.0",
+        "source": "disclosure@vulncheck.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/security/advisories/GHSA-8fw2-wh82-vv4h",
+        "source": "disclosure@vulncheck.com"
+      },
+      {
+        "url": "https://www.vulncheck.com/advisories/zoneminder-1.37-x-path-traversal-via-files-view",
+        "source": "disclosure@vulncheck.com"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-102296",
+    "sourceIdentifier": "disclosure@vulncheck.com",
+    "published": "2026-09-28T22:17:32.233",
+    "lastModified": "2026-09-30T17:23:08.953",
+    "vulnStatus": "Awaiting Analysis",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "ZoneMinder before 1.38.4 contains static buffer overflow vulnerabilities in RemoteCameraHttp::GetResponse() that allow malicious HTTP cameras or intercepting attackers to overflow fixed-size buffers by sending oversized response headers. Attackers can send crafted HTTP responses with oversized status messages, Connection headers, Content-Type values, or multipart boundaries to corrupt parser state and crash the capture process or corrupt memory."
+      }
+    ],
+    "affected": [
+      {
+        "source": "disclosure@vulncheck.com",
+        "affectedData": [
+          {
+            "vendor": "ZoneMinder",
+            "product": "zoneminder",
+            "defaultStatus": "unaffected",
+            "collectionURL": "https://github.com/ZoneMinder/zoneminder",
+            "packageURL": "pkg:github/ZoneMinder/zoneminder",
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "1.38.4",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": "1.38.4",
+                "versionType": "semver",
+                "status": "unaffected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV40": [
+        {
+          "source": "disclosure@vulncheck.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "4.0",
+            "vectorString": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+            "baseScore": 8.3,
+            "baseSeverity": "HIGH",
+            "attackVector": "NETWORK",
+            "attackComplexity": "HIGH",
+            "attackRequirements": "PRESENT",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "vulnConfidentialityImpact": "NONE",
+            "vulnIntegrityImpact": "LOW",
+            "vulnAvailabilityImpact": "HIGH",
+            "subConfidentialityImpact": "NONE",
+            "subIntegrityImpact": "NONE",
+            "subAvailabilityImpact": "NONE",
+            "exploitMaturity": "NOT_DEFINED",
+            "confidentialityRequirement": "NOT_DEFINED",
+            "integrityRequirement": "NOT_DEFINED",
+            "availabilityRequirement": "NOT_DEFINED",
+            "modifiedAttackVector": "NOT_DEFINED",
+            "modifiedAttackComplexity": "NOT_DEFINED",
+            "modifiedAttackRequirements": "NOT_DEFINED",
+            "modifiedPrivilegesRequired": "NOT_DEFINED",
+            "modifiedUserInteraction": "NOT_DEFINED",
+            "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+            "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+            "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+            "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+            "modifiedSubIntegrityImpact": "NOT_DEFINED",
+            "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+            "Safety": "NOT_DEFINED",
+            "Automatable": "NOT_DEFINED",
+            "Recovery": "NOT_DEFINED",
+            "valueDensity": "NOT_DEFINED",
+            "vulnerabilityResponseEffort": "NOT_DEFINED",
+            "providerUrgency": "NOT_DEFINED"
+          }
+        }
+      ],
+      "cvssMetricV31": [
+        {
+          "source": "disclosure@vulncheck.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:H",
+            "baseScore": 6.5,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "NETWORK",
+            "attackComplexity": "HIGH",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "LOW",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 2.2,
+          "impactScore": 4.2
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-09-29T19:44:10.856899Z",
+            "id": "CVE-2026-102296",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "disclosure@vulncheck.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-120"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder",
+        "source": "disclosure@vulncheck.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/blob/1.38.3/src/zm_remote_camera_http.cpp#L736",
+        "source": "disclosure@vulncheck.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/2596e5fb64c0348e615577b0ab08dc38b6dc6ed8",
+        "source": "disclosure@vulncheck.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/813bf6f1a3ffc92c163352f2480477ba571fca5b",
+        "source": "disclosure@vulncheck.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/releases/tag/1.38.4",
+        "source": "disclosure@vulncheck.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/security/advisories/GHSA-93j4-rcp9-9jx6",
+        "source": "disclosure@vulncheck.com"
+      },
+      {
+        "url": "https://www.vulncheck.com/advisories/zoneminder-before-1.38.4-buffer-overflow-via-http-camera-response",
+        "source": "disclosure@vulncheck.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/security/advisories/GHSA-93j4-rcp9-9jx6",
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-102297",
+    "sourceIdentifier": "disclosure@vulncheck.com",
+    "published": "2026-09-28T22:17:32.407",
+    "lastModified": "2026-09-30T17:23:08.953",
+    "vulnStatus": "Awaiting Analysis",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "ZoneMinder before 1.38.4 fails to apply per-monitor access restrictions in the FramesController index endpoint. Authenticated users with Events view permission can call the frames API to list frame records from monitors they are denied access to, disclosing event and frame metadata across monitor boundaries."
+      }
+    ],
+    "affected": [
+      {
+        "source": "disclosure@vulncheck.com",
+        "affectedData": [
+          {
+            "vendor": "ZoneMinder",
+            "product": "zoneminder",
+            "defaultStatus": "unaffected",
+            "collectionURL": "https://github.com/ZoneMinder/zoneminder",
+            "packageURL": "pkg:github/ZoneMinder/zoneminder",
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "1.38.4",
+                "versionType": "semver",
+                "status": "affected"
+              },
+              {
+                "version": "1.38.4",
+                "versionType": "semver",
+                "status": "unaffected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV40": [
+        {
+          "source": "disclosure@vulncheck.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "4.0",
+            "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+            "baseScore": 5.3,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "attackRequirements": "NONE",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "vulnConfidentialityImpact": "LOW",
+            "vulnIntegrityImpact": "NONE",
+            "vulnAvailabilityImpact": "NONE",
+            "subConfidentialityImpact": "NONE",
+            "subIntegrityImpact": "NONE",
+            "subAvailabilityImpact": "NONE",
+            "exploitMaturity": "NOT_DEFINED",
+            "confidentialityRequirement": "NOT_DEFINED",
+            "integrityRequirement": "NOT_DEFINED",
+            "availabilityRequirement": "NOT_DEFINED",
+            "modifiedAttackVector": "NOT_DEFINED",
+            "modifiedAttackComplexity": "NOT_DEFINED",
+            "modifiedAttackRequirements": "NOT_DEFINED",
+            "modifiedPrivilegesRequired": "NOT_DEFINED",
+            "modifiedUserInteraction": "NOT_DEFINED",
+            "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+            "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+            "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+            "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+            "modifiedSubIntegrityImpact": "NOT_DEFINED",
+            "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+            "Safety": "NOT_DEFINED",
+            "Automatable": "NOT_DEFINED",
+            "Recovery": "NOT_DEFINED",
+            "valueDensity": "NOT_DEFINED",
+            "vulnerabilityResponseEffort": "NOT_DEFINED",
+            "providerUrgency": "NOT_DEFINED"
+          }
+        }
+      ],
+      "cvssMetricV31": [
+        {
+          "source": "disclosure@vulncheck.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+            "baseScore": 4.3,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "NONE",
+            "availabilityImpact": "NONE"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 1.4
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-09-29T18:00:09.719698Z",
+            "id": "CVE-2026-102297",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "disclosure@vulncheck.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-863"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder",
+        "source": "disclosure@vulncheck.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/blob/1.38.3/web/api/app/Controller/FramesController.php#L51",
+        "source": "disclosure@vulncheck.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/aafe580b231bbeead12a110a957d85a26f7a23be",
+        "source": "disclosure@vulncheck.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/efe6c60d8798c60ab41b120dc034488388c47dda",
+        "source": "disclosure@vulncheck.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/releases/tag/1.38.4",
+        "source": "disclosure@vulncheck.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/security/advisories/GHSA-mg2g-jmfc-3w8g",
+        "source": "disclosure@vulncheck.com"
+      },
+      {
+        "url": "https://www.vulncheck.com/advisories/zoneminder-before-1.38.4-incorrect-authorization-in-frames-api-index",
+        "source": "disclosure@vulncheck.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/security/advisories/GHSA-mg2g-jmfc-3w8g",
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-104198",
+    "sourceIdentifier": "security-advisories@github.com",
+    "published": "2026-10-15T20:17:06.127",
+    "lastModified": "2026-10-15T21:17:02.680",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "ZoneMinder is a free, open source closed-circuit television software application. In versions 1.34.0 through 1.36.38, the web interface mishandles failed token authentication in web/includes/auth.php. validateToken() returns false when a token is malformed or has an invalid signature, but the caller assigns that value to the global $user variable; because web/index.php tests isset($user), boolean false is treated as a present user and the normal login redirect is skipped. This can dispatch views that rely on the outer authentication gate, including the zones view, which accepts an attacker-selected monitor ID and discloses monitor and zone metadata without an independent permission check. Permission helpers receive the false user value and deny privileged operations, so unauthorized state changes have not been established. This vulnerability is fixed in version 1.36.63, where conversion to ZM\\User objects causes invalid token state to fail before view dispatch. Later defense-in-depth changes explicitly leave $user unset after failed token validation and reject non-ZM\\User values at the web authentication gate."
+      }
+    ],
+    "affected": [
+      {
+        "source": "security-advisories@github.com",
+        "affectedData": [
+          {
+            "vendor": "ZoneMinder",
+            "product": "zoneminder",
+            "versions": [
+              {
+                "version": ">= 1.34.0, < 1.36.63",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "security-advisories@github.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+            "baseScore": 5.3,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "NONE",
+            "availabilityImpact": "NONE"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 1.4
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-10-15T20:34:15.363799Z",
+            "id": "CVE-2026-104198",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "yes"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "security-advisories@github.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-287"
+          },
+          {
+            "lang": "en",
+            "value": "CWE-697"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/144a04ca4fff5fd02745ce8afc239ba5e05cf8ac",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/6b94903e634fdb46cb71a48eadccf1aa14f0c2bb",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/71bb186b230dbe2aba5e2f804c36810aae892088",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/95460a945ab7e5c63dc0551bdd6230a3026ceb9e",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/969baa38912018b502617d09e836d0bfa57d4af6",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/d71fbb805e4695a9599498a1a2ee3b286ef41c96",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/security/advisories/GHSA-23fj-frfw-hmcr",
+        "source": "security-advisories@github.com"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-102607",
+    "sourceIdentifier": "security-advisories@github.com",
+    "published": "2026-10-16T20:17:17.097",
+    "lastModified": "2026-10-19T15:16:53.960",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "ZoneMinder is a free, open source closed-circuit television software application. Prior to 1.38.3, the exportEvents() function concatenates the attacker-controlled exportFile request parameter into a shell command without neutralizing shell metacharacters when an authenticated user with View Events or View Snapshots permission submits an event export request with a crafted exportFile value, a valid CSRF token, and exportDetail enabled. The affected components are exportEvents(), exportFile, web/ajax/event.php, web/skins/classic/includes/export_functions.php. In this attack mechanism, the crafted exportFile value reaches the trailing directory argument of a tar or zip command executed by exec(). The attacker can execute arbitrary operating system commands as the web server user. This issue is fixed in version 1.38.3."
+      }
+    ],
+    "affected": [
+      {
+        "source": "security-advisories@github.com",
+        "affectedData": [
+          {
+            "vendor": "ZoneMinder",
+            "product": "zoneminder",
+            "versions": [
+              {
+                "version": "< 1.38.2",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "security-advisories@github.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 8.8,
+            "baseSeverity": "HIGH",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 5.9
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-10-19T14:25:03.645262Z",
+            "id": "CVE-2026-102607",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "security-advisories@github.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-78"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/548ed87d47a49c17b4c842f6fee8a08660deb427",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/605f962b7b6ba7f5780b3e6715b5418b8b2addca",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/releases/tag/1.38.3",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/security/advisories/GHSA-7j62-cjxp-3cj5",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/security/advisories/GHSA-7j62-cjxp-3cj5",
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-102608",
+    "sourceIdentifier": "security-advisories@github.com",
+    "published": "2026-10-16T20:17:17.253",
+    "lastModified": "2026-10-19T17:17:00.277",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "ZoneMinder is a free, open source closed-circuit television software application. Prior to 1.38.3, downloadEvents() manually wraps a monitor Name value in single quotes instead of using escapeshellarg() before placing it in shell commands when a user with monitor-create or monitor-edit permission stores a monitor Name containing shell metacharacters and a user with Events View permission exports that monitor's events. In this attack mechanism, the stored monitor Name reaches both the ffmpeg concatenation command and the tar or zip archive command and breaks out of manual quoting. Arbitrary commands execute as the web server user. This issue is fixed in version 1.38.3."
+      }
+    ],
+    "affected": [
+      {
+        "source": "security-advisories@github.com",
+        "affectedData": [
+          {
+            "vendor": "ZoneMinder",
+            "product": "zoneminder",
+            "versions": [
+              {
+                "version": ">= 1.37.48, < 1.38.3",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "security-advisories@github.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:H",
+            "baseScore": 9.0,
+            "baseSeverity": "CRITICAL",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "LOW",
+            "userInteraction": "REQUIRED",
+            "scope": "CHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 2.3,
+          "impactScore": 6.0
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-10-19T15:41:30.335802Z",
+            "id": "CVE-2026-102608",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "security-advisories@github.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-78"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/2de2ae44a1d751bad4b020c5573b2d58c59c1525",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/b3a7c05f079c87badf4b0ce052da0acfd4047a4b",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/b5605e01c14354fc8e2dcae8cefd90c3674880d9",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/releases/tag/1.38.3",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/security/advisories/GHSA-88m4-hrgp-m9v3",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://www.scriptkittens.com/blog/two-sinks-one-shell",
+        "source": "security-advisories@github.com"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-30971",
+    "sourceIdentifier": "security-advisories@github.com",
+    "published": "2026-10-16T20:17:23.190",
+    "lastModified": "2026-10-16T20:17:23.320",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "ZoneMinder is a free, open source closed-circuit television software application. Prior to 1.39.2, 1.38.2, and 1.36.40, ZoneMinder interpolates an unvalidated monitor Device field into shell commands in PHP and Perl control paths when an authenticated user with monitor-create or monitor-edit permission saves a Local monitor whose Device Path contains shell metacharacters and the monitor control or startup path runs. In this attack mechanism, the stored Device value reaches Perl qx() and backtick execution before zmdc.pl argument detainting, while separate PHP command paths use bypassable escapeshellcmd defenses. The attacker can execute arbitrary commands as the web server user. This vulnerability is fixed in 1.39.2, 1.38.2, and 1.36.40."
+      }
+    ],
+    "affected": [
+      {
+        "source": "security-advisories@github.com",
+        "affectedData": [
+          {
+            "vendor": "ZoneMinder",
+            "product": "zoneminder",
+            "versions": [
+              {
+                "version": "< 1.36.40",
+                "status": "affected"
+              },
+              {
+                "version": ">= 1.38.0, < 1.38.2",
+                "status": "affected"
+              },
+              {
+                "version": ">= 1.39.0, < 1.39.2",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "security-advisories@github.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 8.8,
+            "baseSeverity": "HIGH",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 5.9
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-10-16T19:56:46.321699Z",
+            "id": "CVE-2026-30971",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "security-advisories@github.com",
+        "type": "Primary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-78"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/419846c8750c3f45b9b8a1df8cd49c189a14dc03",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/security/advisories/GHSA-g66m-77fq-79v9",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/security/advisories/GHSA-g66m-77fq-79v9",
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2024-43361",
+    "sourceIdentifier": "security-advisories@github.com",
+    "published": "2026-11-17T19:17:42.580",
+    "lastModified": "2026-11-17T20:17:33.590",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "ZoneMinder is a free, open source closed-circuit television software application. Prior to 1.38.4, detaintPath() in web/includes/functions.php can be bypassed with a PHP stream-wrapper path when sanitizing modal.php input. A remote unauthenticated attacker can submit such a path through the affected input and potentially read unauthorized local files through local file inclusion. This issue is fixed in version 1.38.4."
+      }
+    ],
+    "affected": [
+      {
+        "source": "security-advisories@github.com",
+        "affectedData": [
+          {
+            "vendor": "ZoneMinder",
+            "product": "zoneminder",
+            "versions": [
+              {
+                "version": "< 1.38.4",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "security-advisories@github.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:L",
+            "baseScore": 6.5,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "NONE",
+            "availabilityImpact": "LOW"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 2.5
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-11-17T19:31:22.028423Z",
+            "id": "CVE-2024-43361",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "yes"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "security-advisories@github.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-22"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/6c98ed5f12fc8849b4ee30e691866f7c8883d458",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/c5f24a1d1fb42a047a51ecf71cc39bc3e33f61ba",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/pull/4991",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/releases/tag/1.38.4",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/security/advisories/GHSA-wgqf-6fjf-7gxw",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/security/advisories/GHSA-wgqf-6fjf-7gxw",
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-28273",
+    "sourceIdentifier": "security-advisories@github.com",
+    "published": "2026-11-17T19:18:00.103",
+    "lastModified": "2026-11-19T04:17:28.043",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "ZoneMinder is a free, open source closed-circuit television software application. Prior to 1.38.4, any authenticated user can use the /api/configs/edit/{name}.json endpoint to modify protected configuration settings because ConfigsController::edit() does not enforce the System=Edit authorization requirement and its system-variable protection is ineffective. An attacker can set ZM_PATH_FFMPEG to a command-bearing value and trigger an exec() sink in web/views/image.php or web/includes/Event.php by requesting frame extraction. This permits arbitrary command execution with the privileges of the web server user and can expose private camera feeds, recordings, and database data or establish persistence. This issue is fixed in version 1.38.4."
+      }
+    ],
+    "affected": [
+      {
+        "source": "security-advisories@github.com",
+        "affectedData": [
+          {
+            "vendor": "ZoneMinder",
+            "product": "zoneminder",
+            "versions": [
+              {
+                "version": "<= 1.36.38",
+                "status": "affected"
+              },
+              {
+                "version": ">= 1.37.61, < 1.38.4",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "security-advisories@github.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+            "baseScore": 9.9,
+            "baseSeverity": "CRITICAL",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "scope": "CHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 3.1,
+          "impactScore": 6.0
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-11-19T04:01:29.897522Z",
+            "id": "CVE-2026-28273",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "security-advisories@github.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-862"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/5add2f922cb1e3ff4da1cdd5c23d55f2b6f271d5",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/commit/bbb03d2d052ee78076ed7942bce5c099bc8c8abe",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/pull/4987",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/releases/tag/1.38.4",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/security/advisories/GHSA-mvj8-mqqq-2w5f",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://github.com/ZoneMinder/zoneminder/security/advisories/GHSA-mvj8-mqqq-2w5f",
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+      }
+    ]
+  }
+]

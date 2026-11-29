@@ -1,0 +1,3623 @@
+[
+  {
+    "id": "CVE-2023-35717",
+    "sourceIdentifier": "zdi-disclosures@trendmicro.com",
+    "published": "2024-05-03T02:15:34.287",
+    "lastModified": "2026-06-17T06:05:04.060",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "TP-Link Tapo C210 Password Recovery Authentication Bypass Vulnerability. This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of TP-Link Tapo C210 IP cameras. Authentication is not required to exploit this vulnerability.\n\nThe specific flaw exists within the password recovery mechanism. The issue results from reliance upon the secrecy of the password derivation algorithm when generating a recovery password. An attacker can leverage this vulnerability to bypass authentication on the system.\n. Was ZDI-CAN-20484."
+      },
+      {
+        "lang": "es",
+        "value": "Vulnerabilidad de omisi\u00f3n de autenticaci\u00f3n de recuperaci\u00f3n de contrase\u00f1a de TP-Link Tapo C210. Esta vulnerabilidad permite a atacantes adyacentes a la red eludir la autenticaci\u00f3n en las instalaciones afectadas de las c\u00e1maras IP TP-Link Tapo C210. No se requiere autenticaci\u00f3n para aprovechar esta vulnerabilidad. La falla espec\u00edfica existe dentro del mecanismo de recuperaci\u00f3n de contrase\u00f1a. El problema se debe a la confianza en el secreto del algoritmo de derivaci\u00f3n de contrase\u00f1a al generar una contrase\u00f1a de recuperaci\u00f3n. Un atacante puede aprovechar esta vulnerabilidad para eludir la autenticaci\u00f3n en el sistema. Era ZDI-CAN-20484."
+      }
+    ],
+    "affected": [
+      {
+        "source": "zdi-disclosures@trendmicro.com",
+        "affectedData": [
+          {
+            "vendor": "TP-Link",
+            "product": "Tapo C210",
+            "defaultStatus": "unknown",
+            "versions": [
+              {
+                "version": "1.3.0 Build 220830 Rel.69909n (release 2022-09-22)",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV30": [
+        {
+          "source": "zdi-disclosures@trendmicro.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.0",
+            "vectorString": "CVSS:3.0/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 8.8,
+            "baseSeverity": "HIGH",
+            "attackVector": "ADJACENT_NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 5.9
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2024-07-18T13:26:17.142708Z",
+            "id": "CVE-2023-35717",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "zdi-disclosures@trendmicro.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-640"
+          }
+        ]
+      },
+      {
+        "source": "nvd@nist.gov",
+        "type": "Primary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-640"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "operator": "AND",
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:tp-link:tapo_c210_firmware:1.3.0:*:*:*:*:*:*:*",
+                "matchCriteriaId": "85187C09-72B0-4106-ACED-8ADD751DD7BC"
+              }
+            ]
+          },
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": false,
+                "criteria": "cpe:2.3:h:tp-link:tapo_c210:v2:*:*:*:*:*:*:*",
+                "matchCriteriaId": "1F50A88A-1B04-4D26-B30A-0A0046466638"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://www.zerodayinitiative.com/advisories/ZDI-23-895/",
+        "source": "zdi-disclosures@trendmicro.com",
+        "tags": [
+          "Third Party Advisory"
+        ]
+      },
+      {
+        "url": "https://www.zerodayinitiative.com/advisories/ZDI-23-895/",
+        "source": "af854a3a-2127-422b-91ae-364da2661108",
+        "tags": [
+          "Third Party Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2023-41184",
+    "sourceIdentifier": "zdi-disclosures@trendmicro.com",
+    "published": "2024-05-03T03:15:28.073",
+    "lastModified": "2026-06-17T06:20:57.090",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "TP-Link Tapo C210 ActiveCells Stack-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of TP-Link Tapo C210 IP cameras. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed.\n\nThe specific flaw exists within the handling of the ActiveCells parameter of the CreateRules and ModifyRules APIs. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a fixed-length stack-based buffer. An attacker can leverage this vulnerability to execute code in the context of root.\n. Was ZDI-CAN-20589."
+      },
+      {
+        "lang": "es",
+        "value": "Vulnerabilidad de ejecuci\u00f3n remota de c\u00f3digo de desbordamiento de b\u00fafer en la regi\u00f3n stack de la memoria de TP-Link Tapo C210 ActiveCells. Esta vulnerabilidad permite a atacantes adyacentes a la red ejecutar c\u00f3digo arbitrario en las instalaciones afectadas de las c\u00e1maras IP TP-Link Tapo C210. Aunque se requiere autenticaci\u00f3n para aprovechar esta vulnerabilidad, se puede omitir el mecanismo de autenticaci\u00f3n existente. La falla espec\u00edfica existe en el manejo del par\u00e1metro ActiveCells de las API CreateRules y ModifyRules. El problema se debe a la falta de una validaci\u00f3n adecuada de la longitud de los datos proporcionados por el usuario antes de copiarlos en un b\u00fafer basado en pila de longitud fija. Un atacante puede aprovechar esta vulnerabilidad para ejecutar c\u00f3digo en el contexto de la ra\u00edz. Era ZDI-CAN-20589."
+      }
+    ],
+    "affected": [
+      {
+        "source": "zdi-disclosures@trendmicro.com",
+        "affectedData": [
+          {
+            "vendor": "TP-Link",
+            "product": "Tapo C210",
+            "defaultStatus": "unknown",
+            "versions": [
+              {
+                "version": "1.3.0 Build 220830 Rel.69909n (release 2022-09-22)",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "affectedData": [
+          {
+            "vendor": "tp-link",
+            "product": "c210",
+            "defaultStatus": "unknown",
+            "cpes": [
+              "cpe:2.3:a:tp-link:c210:*:*:*:*:*:*:*:*"
+            ],
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "1.3.6 Build 230426 Rel.48373n",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV31": [
+        {
+          "source": "nvd@nist.gov",
+          "type": "Primary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 8.0,
+            "baseSeverity": "HIGH",
+            "attackVector": "ADJACENT_NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 2.1,
+          "impactScore": 5.9
+        }
+      ],
+      "cvssMetricV30": [
+        {
+          "source": "zdi-disclosures@trendmicro.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "3.0",
+            "vectorString": "CVSS:3.0/AV:A/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 6.8,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "ADJACENT_NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "HIGH",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 0.9,
+          "impactScore": 5.9
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2024-05-03T20:58:00.449518Z",
+            "id": "CVE-2023-41184",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "zdi-disclosures@trendmicro.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-121"
+          }
+        ]
+      },
+      {
+        "source": "nvd@nist.gov",
+        "type": "Primary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-787"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "operator": "AND",
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:tp-link:tapo_c210_firmware:1.3.0:*:*:*:*:*:*:*",
+                "matchCriteriaId": "85187C09-72B0-4106-ACED-8ADD751DD7BC"
+              }
+            ]
+          },
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": false,
+                "criteria": "cpe:2.3:h:tp-link:tapo_c210:v2:*:*:*:*:*:*:*",
+                "matchCriteriaId": "1F50A88A-1B04-4D26-B30A-0A0046466638"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://www.zerodayinitiative.com/advisories/ZDI-23-1287/",
+        "source": "zdi-disclosures@trendmicro.com",
+        "tags": [
+          "Third Party Advisory"
+        ]
+      },
+      {
+        "url": "https://www.zerodayinitiative.com/advisories/ZDI-23-1287/",
+        "source": "af854a3a-2127-422b-91ae-364da2661108",
+        "tags": [
+          "Third Party Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-14553",
+    "sourceIdentifier": "f23511db-6c3e-4e32-a477-6aa17d310630",
+    "published": "2025-12-16T19:15:54.307",
+    "lastModified": "2026-06-17T08:36:09.610",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Exposure of password hashes through an unauthenticated API response in TP-Link Tapo app on iOS and Android for Tapo cameras, allowing attackers to brute force the password in the local network.\u00a0Issue can be mitigated through mobile application updates. Device firmware remains unchanged."
+      }
+    ],
+    "affected": [
+      {
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "affectedData": [
+          {
+            "vendor": "TP-Link Systems Inc.",
+            "product": "TP-Link Tapo App",
+            "defaultStatus": "unaffected",
+            "modules": [
+              "Application"
+            ],
+            "platforms": [
+              "Android"
+            ],
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "3.1.6",
+                "versionType": "3.1.6",
+                "status": "affected"
+              }
+            ]
+          },
+          {
+            "vendor": "TP-Link Systems Inc.",
+            "product": "TP-Link Tapo App",
+            "defaultStatus": "unaffected",
+            "modules": [
+              "Application"
+            ],
+            "platforms": [
+              "iOS"
+            ],
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "3.1.601",
+                "versionType": "3.1.601",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV40": [
+        {
+          "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "4.0",
+            "vectorString": "CVSS:4.0/AV:A/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+            "baseScore": 7.0,
+            "baseSeverity": "HIGH",
+            "attackVector": "ADJACENT",
+            "attackComplexity": "LOW",
+            "attackRequirements": "PRESENT",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "vulnConfidentialityImpact": "HIGH",
+            "vulnIntegrityImpact": "NONE",
+            "vulnAvailabilityImpact": "NONE",
+            "subConfidentialityImpact": "HIGH",
+            "subIntegrityImpact": "NONE",
+            "subAvailabilityImpact": "NONE",
+            "exploitMaturity": "NOT_DEFINED",
+            "confidentialityRequirement": "NOT_DEFINED",
+            "integrityRequirement": "NOT_DEFINED",
+            "availabilityRequirement": "NOT_DEFINED",
+            "modifiedAttackVector": "NOT_DEFINED",
+            "modifiedAttackComplexity": "NOT_DEFINED",
+            "modifiedAttackRequirements": "NOT_DEFINED",
+            "modifiedPrivilegesRequired": "NOT_DEFINED",
+            "modifiedUserInteraction": "NOT_DEFINED",
+            "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+            "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+            "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+            "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+            "modifiedSubIntegrityImpact": "NOT_DEFINED",
+            "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+            "Safety": "NOT_DEFINED",
+            "Automatable": "NOT_DEFINED",
+            "Recovery": "NOT_DEFINED",
+            "valueDensity": "NOT_DEFINED",
+            "vulnerabilityResponseEffort": "NOT_DEFINED",
+            "providerUrgency": "NOT_DEFINED"
+          }
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-12-16T19:09:57.442313Z",
+            "id": "CVE-2025-14553",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-200"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://apps.apple.com/us/app/tp-link-tapo/id1472718009",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.tplink.iot",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/faq/4840/",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-34118",
+    "sourceIdentifier": "f23511db-6c3e-4e32-a477-6aa17d310630",
+    "published": "2026-04-02T18:16:28.503",
+    "lastModified": "2026-11-02T18:18:54.910",
+    "vulnStatus": "Modified",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "A heap-based buffer overflow vulnerability was identified in multiple TP-Link Tapo cameras in the HTTP POST body parsing logic due to missing validation of remaining buffer capacity after dynamic allocation, due to\u00a0insufficient boundary validation when handling externally supplied HTTP input.\u00a0\u00a0\n\nAn attacker\non the same network segment could trigger heap memory corruption conditions by\nsending crafted payloads that cause write operations beyond allocated buffer\nboundaries.\u00a0 Successful exploitation\ncauses a Denial-of-Service (DoS) condition, causing the device\u2019s process to\ncrash or become unresponsive."
+      },
+      {
+        "lang": "es",
+        "value": "Una vulnerabilidad de desbordamiento de b\u00fafer basado en mont\u00edculo fue identificada en TP-Link Tapo C520WS v2.6 en la l\u00f3gica de an\u00e1lisis del cuerpo HTTP POST debido a la falta de validaci\u00f3n de la capacidad restante del b\u00fafer despu\u00e9s de la asignaci\u00f3n din\u00e1mica, debido a una validaci\u00f3n de l\u00edmites insuficiente al manejar entrada HTTP suministrada externamente. Un atacante en el mismo segmento de red podr\u00eda desencadenar condiciones de corrupci\u00f3n de memoria del mont\u00edculo al enviar cargas \u00fatiles manipuladas que causan operaciones de escritura m\u00e1s all\u00e1 de los l\u00edmites del b\u00fafer asignado. La explotaci\u00f3n exitosa causa una condici\u00f3n de Denegaci\u00f3n de Servicio (DoS), haciendo que el proceso del dispositivo se bloquee o deje de responder."
+      }
+    ],
+    "affected": [
+      {
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "affectedData": [
+          {
+            "vendor": "TP-Link Systems Inc.",
+            "product": "Tapo C520WS v2.6",
+            "defaultStatus": "unaffected",
+            "modules": [
+              "HTTP POST"
+            ],
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "1.2.4 Build 260326 Rel.24666n",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          },
+          {
+            "vendor": "TP Link Systems Inc.",
+            "product": "Tapo C100 v5",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "1.5.4 Build 260528 Rel.11462n",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          },
+          {
+            "vendor": "TP Link Systems Inc.",
+            "product": "Tapo C101 v5",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "1.5.4 Build 260528 Rel.11462n",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          },
+          {
+            "vendor": "TP Link Systems Inc.",
+            "product": "Tapo C210 v3",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "V3.6_1.2.7 Build 260818",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          },
+          {
+            "vendor": "TP Link Systems Inc.",
+            "product": "Tapo TC70 v3",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "1.9.2 Build 261009 Rel.61408n",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          },
+          {
+            "vendor": "TP Link Systems Inc.",
+            "product": "Tapo C200 v3",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "1.9.2 Build 261009 Rel.61408n",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV40": [
+        {
+          "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "4.0",
+            "vectorString": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+            "baseScore": 7.1,
+            "baseSeverity": "HIGH",
+            "attackVector": "ADJACENT",
+            "attackComplexity": "LOW",
+            "attackRequirements": "NONE",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "vulnConfidentialityImpact": "NONE",
+            "vulnIntegrityImpact": "NONE",
+            "vulnAvailabilityImpact": "HIGH",
+            "subConfidentialityImpact": "NONE",
+            "subIntegrityImpact": "NONE",
+            "subAvailabilityImpact": "NONE",
+            "exploitMaturity": "NOT_DEFINED",
+            "confidentialityRequirement": "NOT_DEFINED",
+            "integrityRequirement": "NOT_DEFINED",
+            "availabilityRequirement": "NOT_DEFINED",
+            "modifiedAttackVector": "NOT_DEFINED",
+            "modifiedAttackComplexity": "NOT_DEFINED",
+            "modifiedAttackRequirements": "NOT_DEFINED",
+            "modifiedPrivilegesRequired": "NOT_DEFINED",
+            "modifiedUserInteraction": "NOT_DEFINED",
+            "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+            "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+            "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+            "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+            "modifiedSubIntegrityImpact": "NOT_DEFINED",
+            "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+            "Safety": "NOT_DEFINED",
+            "Automatable": "NOT_DEFINED",
+            "Recovery": "NOT_DEFINED",
+            "valueDensity": "NOT_DEFINED",
+            "vulnerabilityResponseEffort": "NOT_DEFINED",
+            "providerUrgency": "NOT_DEFINED"
+          }
+        }
+      ],
+      "cvssMetricV31": [
+        {
+          "source": "nvd@nist.gov",
+          "type": "Primary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+            "baseScore": 6.5,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "ADJACENT_NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "NONE",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 3.6
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-04-02T17:48:35.729427Z",
+            "id": "CVE-2026-34118",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-122"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "operator": "AND",
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:tp-link:tapo_c520ws_firmware:*:*:*:*:*:*:*:*",
+                "versionEndExcluding": "1.2.4",
+                "matchCriteriaId": "710DD89A-E94F-4371-A03F-698C2F61D9C1"
+              }
+            ]
+          },
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": false,
+                "criteria": "cpe:2.3:h:tp-link:tapo_c520ws:2.6:*:*:*:*:*:*:*",
+                "matchCriteriaId": "72666951-E72F-4494-9A90-1F0B22E2F3CD"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://www.tp-link.com/en/support/download/tapo-c100/v5/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      },
+      {
+        "url": "https://www.tp-link.com/en/support/download/tapo-c200/v3/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      },
+      {
+        "url": "https://www.tp-link.com/en/support/download/tapo-c520ws/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "tags": [
+          "Release Notes"
+        ]
+      },
+      {
+        "url": "https://www.tp-link.com/en/support/download/tc70/v3/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/download/tapo-c100/v5/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/download/tapo-c101/v5/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/download/tapo-c200/v3/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/download/tapo-c210/v3.60/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/download/tapo-c520ws/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "tags": [
+          "Release Notes"
+        ]
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/faq/5047/",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "tags": [
+          "Vendor Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-34126",
+    "sourceIdentifier": "f23511db-6c3e-4e32-a477-6aa17d310630",
+    "published": "2026-05-28T18:16:31.300",
+    "lastModified": "2026-06-17T10:38:34.487",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "TP-Link has identified a vulnerability in Tapo L535E v1.0 and v3.0, Tapo P300 v1.0, and Tapo D100C v1.0, where Bluetooth communication during the initial setup phase is transmitted in cleartext without encryption.  Bluetooth is only used during initialization.\n\nAn attacker within the Bluetooth range could exploit this behavior using Bluetooth sniffing or man-in-the-middle techniques, which may allow eavesdropping on Bluetooth communication, manipulate transmitted setup data and potentially gain unauthorized control of the device during initialization.\u00a0\n\n\nAn attacker\nwithin the Bluetooth range could exploit this behavior using Bluetooth sniffing\nor man-in-the-middle techniques, which may allow eavesdropping on Bluetooth\ncommunication, manipulate transmitted setup data and potentially gain\nunauthorized control of the device during initialization.\n\n\n\nD100C is the\nchime delivered with your Tapo camera, and it is delivered with the following\nTapo products:\n\n\n\n\n\n\n\n\n\nD130, D210, D235,\nD225, TD21, TDB21 and TD25"
+      }
+    ],
+    "affected": [
+      {
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "affectedData": [
+          {
+            "vendor": "TP-Link Systems Inc.",
+            "product": "Tapo L535E v1.0, v3.0",
+            "defaultStatus": "unaffected",
+            "platforms": [
+              "RTOS"
+            ],
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "1.4.1 Build 251016 Rel.204554",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          },
+          {
+            "vendor": "TP-Link Systems Inc.",
+            "product": "Tapo P300 v1.0",
+            "defaultStatus": "unaffected",
+            "platforms": [
+              "RTOS"
+            ],
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "EU_1.4.2 Build 251219 Rel.142654",
+                "versionType": "custom",
+                "status": "affected"
+              },
+              {
+                "version": "0",
+                "lessThan": "JP_1.4.0 Build 260416 Rel.014037",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          },
+          {
+            "vendor": "TP Link Systems Inc.",
+            "product": "Tapo D100C v1.0",
+            "defaultStatus": "unaffected",
+            "platforms": [
+              "RTOS"
+            ],
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "1.3.1 Build 260421 Rel.031658",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV40": [
+        {
+          "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "4.0",
+            "vectorString": "CVSS:4.0/AV:A/AC:L/AT:P/PR:N/UI:A/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+            "baseScore": 7.3,
+            "baseSeverity": "HIGH",
+            "attackVector": "ADJACENT",
+            "attackComplexity": "LOW",
+            "attackRequirements": "PRESENT",
+            "privilegesRequired": "NONE",
+            "userInteraction": "ACTIVE",
+            "vulnConfidentialityImpact": "HIGH",
+            "vulnIntegrityImpact": "HIGH",
+            "vulnAvailabilityImpact": "LOW",
+            "subConfidentialityImpact": "NONE",
+            "subIntegrityImpact": "NONE",
+            "subAvailabilityImpact": "NONE",
+            "exploitMaturity": "NOT_DEFINED",
+            "confidentialityRequirement": "NOT_DEFINED",
+            "integrityRequirement": "NOT_DEFINED",
+            "availabilityRequirement": "NOT_DEFINED",
+            "modifiedAttackVector": "NOT_DEFINED",
+            "modifiedAttackComplexity": "NOT_DEFINED",
+            "modifiedAttackRequirements": "NOT_DEFINED",
+            "modifiedPrivilegesRequired": "NOT_DEFINED",
+            "modifiedUserInteraction": "NOT_DEFINED",
+            "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+            "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+            "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+            "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+            "modifiedSubIntegrityImpact": "NOT_DEFINED",
+            "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+            "Safety": "NOT_DEFINED",
+            "Automatable": "NOT_DEFINED",
+            "Recovery": "NOT_DEFINED",
+            "valueDensity": "NOT_DEFINED",
+            "vulnerabilityResponseEffort": "NOT_DEFINED",
+            "providerUrgency": "NOT_DEFINED"
+          }
+        }
+      ],
+      "cvssMetricV31": [
+        {
+          "source": "nvd@nist.gov",
+          "type": "Primary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 7.5,
+            "baseSeverity": "HIGH",
+            "attackVector": "ADJACENT_NETWORK",
+            "attackComplexity": "HIGH",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 1.6,
+          "impactScore": 5.9
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-05-28T19:21:58.314711Z",
+            "id": "CVE-2026-34126",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-319"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "operator": "AND",
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:tp-link:tapo_l535e_firmware:1.4.1:*:*:*:*:*:*:*",
+                "matchCriteriaId": "66C62FA6-8B46-4144-AFF5-8A3B07B8B34E"
+              }
+            ]
+          },
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": false,
+                "criteria": "cpe:2.3:h:tp-link:tapo_l535e:1.0:*:*:*:*:*:*:*",
+                "matchCriteriaId": "25A01338-FD62-4C0E-872E-EC7060089F41"
+              },
+              {
+                "vulnerable": false,
+                "criteria": "cpe:2.3:h:tp-link:tapo_l535e:3.0:*:*:*:*:*:*:*",
+                "matchCriteriaId": "B1C2CC72-EE11-4427-84A0-A6662D83E9D3"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "operator": "AND",
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:tp-link:tapo_p300_firmware:1.4.0:*:*:*:*:*:*:*",
+                "matchCriteriaId": "54D60BC5-5051-477B-9C85-BF9F6AFD76C4"
+              },
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:tp-link:tapo_p300_firmware:1.4.2:*:*:*:*:*:*:*",
+                "matchCriteriaId": "E116CB2F-3915-43B4-8CDD-07028BE04D32"
+              }
+            ]
+          },
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": false,
+                "criteria": "cpe:2.3:h:tp-link:tapo_p300:1.0:*:*:*:*:*:*:*",
+                "matchCriteriaId": "7CA10890-3A88-4CC2-A61F-C1C021DBF679"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "operator": "AND",
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:tp-link:tapo_d100c_firmware:1.3.1:*:*:*:*:*:*:*",
+                "matchCriteriaId": "E29826BF-461F-4DED-A80A-EBAC1433F7D0"
+              }
+            ]
+          },
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": false,
+                "criteria": "cpe:2.3:h:tp-link:tapo_d100c:1.0:*:*:*:*:*:*:*",
+                "matchCriteriaId": "855058AF-80BD-47F4-98B5-A20EEC1132AD"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://www.tp-link.com/en/support/download/tapo-l535e/v3/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "tags": [
+          "Release Notes"
+        ]
+      },
+      {
+        "url": "https://www.tp-link.com/en/support/download/tapo-p300/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "tags": [
+          "Release Notes"
+        ]
+      },
+      {
+        "url": "https://www.tp-link.com/jp/support/download/tapo-l535e/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "tags": [
+          "Release Notes"
+        ]
+      },
+      {
+        "url": "https://www.tp-link.com/jp/support/download/tapo-p300/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "tags": [
+          "Release Notes"
+        ]
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/download/tapo-l535e/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "tags": [
+          "Release Notes"
+        ]
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/faq/5106/",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "tags": [
+          "Vendor Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-1871",
+    "sourceIdentifier": "f23511db-6c3e-4e32-a477-6aa17d310630",
+    "published": "2026-06-02T17:16:26.967",
+    "lastModified": "2026-07-22T19:10:00.120",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "TP-Link Tapo C200 v5 contains a stack-based buffer overflow flaw in RTSP authentication handling due to improper validation of Authorization header field lengths, which can be triggered by a crafted authentication request.\n\nSuccessful exploitation causes the affected RTSP core service process to crash and triggers an automatic system reboot, resulting in a denial of service (DoS) condition.  This prevents legitimate users from accessing the camera\u2019s live video stream or management interface until the service restarts."
+      },
+      {
+        "lang": "es",
+        "value": "TP-Link Tapo C200 v5 contiene una falla de desbordamiento de b\u00fafer basado en pila en el manejo de la autenticaci\u00f3n RTSP debido a la validaci\u00f3n incorrecta de las longitudes de los campos del encabezado de autorizaci\u00f3n, que puede ser activada por una solicitud de autenticaci\u00f3n manipulada.\n\nLa explotaci\u00f3n exitosa provoca que el proceso del servicio central RTSP afectado se bloquee y desencadena un reinicio autom\u00e1tico del sistema, lo que resulta en una condici\u00f3n de denegaci\u00f3n de servicio (DoS). Esto impide que los usuarios leg\u00edtimos accedan a la transmisi\u00f3n de video en vivo de la c\u00e1mara o la interfaz de administraci\u00f3n hasta que el servicio se reinicie."
+      }
+    ],
+    "affected": [
+      {
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "affectedData": [
+          {
+            "vendor": "TP-Link Systems Inc.",
+            "product": "Tapo C200 v5",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "1.4.4 Build 260527 Rel.28339n",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV40": [
+        {
+          "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "4.0",
+            "vectorString": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+            "baseScore": 7.1,
+            "baseSeverity": "HIGH",
+            "attackVector": "ADJACENT",
+            "attackComplexity": "LOW",
+            "attackRequirements": "NONE",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "vulnConfidentialityImpact": "NONE",
+            "vulnIntegrityImpact": "NONE",
+            "vulnAvailabilityImpact": "HIGH",
+            "subConfidentialityImpact": "NONE",
+            "subIntegrityImpact": "NONE",
+            "subAvailabilityImpact": "NONE",
+            "exploitMaturity": "NOT_DEFINED",
+            "confidentialityRequirement": "NOT_DEFINED",
+            "integrityRequirement": "NOT_DEFINED",
+            "availabilityRequirement": "NOT_DEFINED",
+            "modifiedAttackVector": "NOT_DEFINED",
+            "modifiedAttackComplexity": "NOT_DEFINED",
+            "modifiedAttackRequirements": "NOT_DEFINED",
+            "modifiedPrivilegesRequired": "NOT_DEFINED",
+            "modifiedUserInteraction": "NOT_DEFINED",
+            "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+            "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+            "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+            "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+            "modifiedSubIntegrityImpact": "NOT_DEFINED",
+            "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+            "Safety": "NOT_DEFINED",
+            "Automatable": "NOT_DEFINED",
+            "Recovery": "NOT_DEFINED",
+            "valueDensity": "NOT_DEFINED",
+            "vulnerabilityResponseEffort": "NOT_DEFINED",
+            "providerUrgency": "NOT_DEFINED"
+          }
+        }
+      ],
+      "cvssMetricV31": [
+        {
+          "source": "nvd@nist.gov",
+          "type": "Primary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+            "baseScore": 6.5,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "ADJACENT_NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "NONE",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 3.6
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-06-02T18:21:22.840412Z",
+            "id": "CVE-2026-1871",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-121"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "operator": "AND",
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:tp-link:tapo_c200_firmware:1.0.5:build_240327:*:*:*:*:*:*",
+                "matchCriteriaId": "05C15E7C-DAED-4332-B38E-492608EA97CD"
+              },
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:tp-link:tapo_c200_firmware:1.0.12:build_240527:*:*:*:*:*:*",
+                "matchCriteriaId": "729217F5-CB01-4B88-BDC0-4765DF737758"
+              },
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:tp-link:tapo_c200_firmware:1.0.13:build_240619:*:*:*:*:*:*",
+                "matchCriteriaId": "544121C2-D1BA-4FF5-9DA8-26CD67119774"
+              },
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:tp-link:tapo_c200_firmware:1.0.17:build_240806:*:*:*:*:*:*",
+                "matchCriteriaId": "950B6D8F-158C-4DC6-BDC0-6923B0836DAF"
+              },
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:tp-link:tapo_c200_firmware:1.1.4:build_241219:*:*:*:*:*:*",
+                "matchCriteriaId": "0AA70F8C-56CA-4A9E-8BFE-4B8BE5127015"
+              },
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:tp-link:tapo_c200_firmware:1.1.8:build_250310:*:*:*:*:*:*",
+                "matchCriteriaId": "800DB4F6-511D-489F-A500-CF1575A86539"
+              },
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:tp-link:tapo_c200_firmware:1.2.3:build_250610:*:*:*:*:*:*",
+                "matchCriteriaId": "40E223AB-51B4-4843-A82F-32145A89CFFA"
+              },
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:tp-link:tapo_c200_firmware:1.3.1:build_250910:*:*:*:*:*:*",
+                "matchCriteriaId": "98638E32-86B0-451C-96CA-E39C092CEB49"
+              },
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:tp-link:tapo_c200_firmware:1.3.3:build_251119:*:*:*:*:*:*",
+                "matchCriteriaId": "C7BC3B8D-0AAB-472A-9DC3-1FCACD246183"
+              },
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:tp-link:tapo_c200_firmware:1.3.5:build_260228:*:*:*:*:*:*",
+                "matchCriteriaId": "340E2167-A8D1-4B17-904F-895574C9A3FF"
+              }
+            ]
+          },
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": false,
+                "criteria": "cpe:2.3:h:tp-link:tapo_c200:5:*:*:*:*:*:*:*",
+                "matchCriteriaId": "DF4B31A6-FDFD-41C5-9BEF-114B290CCBAE"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://www.tp-link.com/en/support/download/tapo-c200/v5/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "tags": [
+          "Release Notes"
+        ]
+      },
+      {
+        "url": "https://www.tp-link.com/kr/support/download/tapo-c200/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "tags": [
+          "Release Notes"
+        ]
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/download/tapo-c200/v5/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "tags": [
+          "Release Notes"
+        ]
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/faq/5113/",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "tags": [
+          "Vendor Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-104945",
+    "sourceIdentifier": "f23511db-6c3e-4e32-a477-6aa17d310630",
+    "published": "2026-10-06T19:17:40.840",
+    "lastModified": "2026-10-07T15:17:05.753",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "TP-Link Tapo\nC500 v2.0 contains an out-of-bounds stack write vulnerability in its ONVIF PTZ\nSOAP handlers. An authenticated ONVIF client can submit an excessive number of\npreset-related elements, causing writes beyond the bounds of fixed-size stack\narrays and resulting in a crash of the affected service.\n\n\n\n\n\n\n\n\n\nSuccessful\nexploitation may allow an authenticated attacker to cause the affected service\nto crash, resulting in a denial-of-service condition. Repeated exploitation may\nrepeatedly disrupt camera management and PTZ-related functionality until the\nservice recovers or restarts."
+      }
+    ],
+    "affected": [
+      {
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "affectedData": [
+          {
+            "vendor": "TP-Link Systems Inc.",
+            "product": "Tapo C500 v2.0",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "1.3.5 Build 260810",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV40": [
+        {
+          "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "4.0",
+            "vectorString": "CVSS:4.0/AV:A/AC:L/AT:N/PR:H/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+            "baseScore": 6.8,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "ADJACENT",
+            "attackComplexity": "LOW",
+            "attackRequirements": "NONE",
+            "privilegesRequired": "HIGH",
+            "userInteraction": "NONE",
+            "vulnConfidentialityImpact": "NONE",
+            "vulnIntegrityImpact": "NONE",
+            "vulnAvailabilityImpact": "HIGH",
+            "subConfidentialityImpact": "NONE",
+            "subIntegrityImpact": "NONE",
+            "subAvailabilityImpact": "NONE",
+            "exploitMaturity": "NOT_DEFINED",
+            "confidentialityRequirement": "NOT_DEFINED",
+            "integrityRequirement": "NOT_DEFINED",
+            "availabilityRequirement": "NOT_DEFINED",
+            "modifiedAttackVector": "NOT_DEFINED",
+            "modifiedAttackComplexity": "NOT_DEFINED",
+            "modifiedAttackRequirements": "NOT_DEFINED",
+            "modifiedPrivilegesRequired": "NOT_DEFINED",
+            "modifiedUserInteraction": "NOT_DEFINED",
+            "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+            "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+            "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+            "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+            "modifiedSubIntegrityImpact": "NOT_DEFINED",
+            "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+            "Safety": "NOT_DEFINED",
+            "Automatable": "NOT_DEFINED",
+            "Recovery": "NOT_DEFINED",
+            "valueDensity": "NOT_DEFINED",
+            "vulnerabilityResponseEffort": "NOT_DEFINED",
+            "providerUrgency": "NOT_DEFINED"
+          }
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-10-07T14:03:36.570769Z",
+            "id": "CVE-2026-104945",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-121"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://www.tp-link.com/en/support/download/tapo-c500/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/download/tapo-c500/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/faq/5327/",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-105674",
+    "sourceIdentifier": "f23511db-6c3e-4e32-a477-6aa17d310630",
+    "published": "2026-10-08T23:16:57.663",
+    "lastModified": "2026-10-15T16:17:34.640",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "TP-Link Tapo\nC325WB V2 generates the pre-shared key used by its local media streaming\nservice with a time-seeded pseudo-random number generator, making the key\npredictable and recoverable. An unauthenticated attacker on the adjacent\nnetwork can recover the key and authenticate to the media streaming service\nwithout valid user credentials.\u00a0\n\n\n\n\n\n\n\n\n\nSuccessful\nexploitation may allow an unauthenticated adjacent-network attacker to access\nand take over live video and audio streams, compromising the confidentiality\nand integrity of camera media."
+      }
+    ],
+    "affected": [
+      {
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "affectedData": [
+          {
+            "vendor": "TP-Link Systems Inc.",
+            "product": "Tapo C325WB v2",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "V2_1.3.3 Build 260914",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV40": [
+        {
+          "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "4.0",
+            "vectorString": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+            "baseScore": 8.7,
+            "baseSeverity": "HIGH",
+            "attackVector": "ADJACENT",
+            "attackComplexity": "LOW",
+            "attackRequirements": "NONE",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "vulnConfidentialityImpact": "HIGH",
+            "vulnIntegrityImpact": "HIGH",
+            "vulnAvailabilityImpact": "HIGH",
+            "subConfidentialityImpact": "NONE",
+            "subIntegrityImpact": "NONE",
+            "subAvailabilityImpact": "NONE",
+            "exploitMaturity": "NOT_DEFINED",
+            "confidentialityRequirement": "NOT_DEFINED",
+            "integrityRequirement": "NOT_DEFINED",
+            "availabilityRequirement": "NOT_DEFINED",
+            "modifiedAttackVector": "NOT_DEFINED",
+            "modifiedAttackComplexity": "NOT_DEFINED",
+            "modifiedAttackRequirements": "NOT_DEFINED",
+            "modifiedPrivilegesRequired": "NOT_DEFINED",
+            "modifiedUserInteraction": "NOT_DEFINED",
+            "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+            "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+            "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+            "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+            "modifiedSubIntegrityImpact": "NOT_DEFINED",
+            "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+            "Safety": "NOT_DEFINED",
+            "Automatable": "NOT_DEFINED",
+            "Recovery": "NOT_DEFINED",
+            "valueDensity": "NOT_DEFINED",
+            "vulnerabilityResponseEffort": "NOT_DEFINED",
+            "providerUrgency": "NOT_DEFINED"
+          }
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-10-15T15:20:55.782424Z",
+            "id": "CVE-2026-105674",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-330"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://www.tp-link.com/en/support/download/tapo-c325wb/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/download/tapo-c325wb/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/faq/5333/",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-105814",
+    "sourceIdentifier": "f23511db-6c3e-4e32-a477-6aa17d310630",
+    "published": "2026-10-19T22:17:03.027",
+    "lastModified": "2026-10-20T20:17:12.723",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "TP-Link Tapo\nC210 V3.60 contains an authentication bypass vulnerability in the DS JSON API.\nA crafted JSON request containing both a protected operation and public\nonboarding-related fields may cause module-level authorization checks to be\napplied inconsistently, allowing protected camera operations, including\npan-tilt-zoom control, to be executed without a valid authenticated\nsession.\u00a0\n\n\n\n\n\nSuccessful\nexploitation may allow an unauthenticated attacker on the adjacent network to\nperform protected camera operations, including pan-tilt-zoom (PTZ) control,\nwithout a valid authenticated session. This could result in unauthorized\nmanipulation of camera functionality."
+      }
+    ],
+    "affected": [
+      {
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "affectedData": [
+          {
+            "vendor": "TP-Link Systems Inc.",
+            "product": "Tapo C210 v3.6",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "V3.6_1.2.7 Build 260818",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV40": [
+        {
+          "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "4.0",
+            "vectorString": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+            "baseScore": 5.3,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "ADJACENT",
+            "attackComplexity": "LOW",
+            "attackRequirements": "NONE",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "vulnConfidentialityImpact": "LOW",
+            "vulnIntegrityImpact": "LOW",
+            "vulnAvailabilityImpact": "NONE",
+            "subConfidentialityImpact": "NONE",
+            "subIntegrityImpact": "NONE",
+            "subAvailabilityImpact": "NONE",
+            "exploitMaturity": "NOT_DEFINED",
+            "confidentialityRequirement": "NOT_DEFINED",
+            "integrityRequirement": "NOT_DEFINED",
+            "availabilityRequirement": "NOT_DEFINED",
+            "modifiedAttackVector": "NOT_DEFINED",
+            "modifiedAttackComplexity": "NOT_DEFINED",
+            "modifiedAttackRequirements": "NOT_DEFINED",
+            "modifiedPrivilegesRequired": "NOT_DEFINED",
+            "modifiedUserInteraction": "NOT_DEFINED",
+            "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+            "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+            "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+            "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+            "modifiedSubIntegrityImpact": "NOT_DEFINED",
+            "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+            "Safety": "NOT_DEFINED",
+            "Automatable": "NOT_DEFINED",
+            "Recovery": "NOT_DEFINED",
+            "valueDensity": "NOT_DEFINED",
+            "vulnerabilityResponseEffort": "NOT_DEFINED",
+            "providerUrgency": "NOT_DEFINED"
+          }
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-10-20T19:22:50.471358Z",
+            "id": "CVE-2026-105814",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-287"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://www.tp-link.com/us/support/download/tapo-c210/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/faq/5352/",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-77329",
+    "sourceIdentifier": "security-advisories@github.com",
+    "published": "2026-11-20T17:18:26.917",
+    "lastModified": "2026-11-20T21:17:39.293",
+    "vulnStatus": "Received",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Tapo provides Rust and Python APIs and an MCP server for TP-Link Tapo smart devices. From 0.3.1 until 0.5.0, the Streamable HTTP implementation in tapo-mcp/src/server.rs calls disable_allowed_hosts() without replacement Host or Origin validation, while TAPO_MCP_API_KEY remains optional for a listener that can bind to all interfaces. A malicious website can use DNS rebinding to send same-origin browser requests to the victim's local or LAN Tapo MCP listener when it runs without an API key. The attacker can invoke exposed tools including control_device for smart-device actuation and take_snapshot for configured cameras. Deployments with TAPO_MCP_API_KEY set are not affected by the unauthenticated path, and exploitation requires a running listener configured with real Tapo credentials and devices, plus victim interaction with the malicious site. This issue is fixed in version 0.5.0."
+      }
+    ],
+    "affected": [
+      {
+        "source": "security-advisories@github.com",
+        "affectedData": [
+          {
+            "vendor": "mihai-dinculescu",
+            "product": "tapo",
+            "versions": [
+              {
+                "version": ">= 0.3.1, < 0.5.0",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV40": [
+        {
+          "source": "security-advisories@github.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "4.0",
+            "vectorString": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+            "baseScore": 8.8,
+            "baseSeverity": "HIGH",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "attackRequirements": "PRESENT",
+            "privilegesRequired": "NONE",
+            "userInteraction": "PASSIVE",
+            "vulnConfidentialityImpact": "HIGH",
+            "vulnIntegrityImpact": "HIGH",
+            "vulnAvailabilityImpact": "NONE",
+            "subConfidentialityImpact": "HIGH",
+            "subIntegrityImpact": "HIGH",
+            "subAvailabilityImpact": "NONE",
+            "exploitMaturity": "NOT_DEFINED",
+            "confidentialityRequirement": "NOT_DEFINED",
+            "integrityRequirement": "NOT_DEFINED",
+            "availabilityRequirement": "NOT_DEFINED",
+            "modifiedAttackVector": "NOT_DEFINED",
+            "modifiedAttackComplexity": "NOT_DEFINED",
+            "modifiedAttackRequirements": "NOT_DEFINED",
+            "modifiedPrivilegesRequired": "NOT_DEFINED",
+            "modifiedUserInteraction": "NOT_DEFINED",
+            "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+            "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+            "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+            "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+            "modifiedSubIntegrityImpact": "NOT_DEFINED",
+            "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+            "Safety": "NOT_DEFINED",
+            "Automatable": "NOT_DEFINED",
+            "Recovery": "NOT_DEFINED",
+            "valueDensity": "NOT_DEFINED",
+            "vulnerabilityResponseEffort": "NOT_DEFINED",
+            "providerUrgency": "NOT_DEFINED"
+          }
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-11-20T20:58:47.675566Z",
+            "id": "CVE-2026-77329",
+            "options": [
+              {
+                "exploitation": "poc"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "security-advisories@github.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-346"
+          },
+          {
+            "lang": "en",
+            "value": "CWE-350"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://github.com/mihai-dinculescu/tapo/commit/cb9c5d4372bddfa11f19dc653a27c9aa4fa92833",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://github.com/mihai-dinculescu/tapo/releases/tag/tapo-mcp-v0.5.0",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://github.com/mihai-dinculescu/tapo/security/advisories/GHSA-2cwc-6wwp-62q6",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://github.com/mihai-dinculescu/tapo/security/advisories/GHSA-2cwc-6wwp-62q6",
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-1099",
+    "sourceIdentifier": "vdisclose@cert-in.org.in",
+    "published": "2025-02-10T11:15:21.147",
+    "lastModified": "2026-06-17T08:38:22.987",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "This vulnerability exists in Tapo C500 Wi-Fi camera due to hard-coded RSA private key embedded within the device firmware. An attacker with physical access could exploit this vulnerability to obtain cryptographic private keys which can then be used to perform impersonation, data decryption and man in the middle attacks on the targeted device."
+      },
+      {
+        "lang": "es",
+        "value": "Las c\u00e1maras de seguridad Wi-Fi para exteriores TP-Link Tapo C500 V1 y V2 son c\u00e1maras de seguridad Wi-Fi con movimiento horizontal y vertical dise\u00f1adas para una vigilancia integral. Esta vulnerabilidad existe en la c\u00e1mara Wi-Fi Tapo C500 debido a una clave privada RSA codificada de forma r\u00edgida integrada en el firmware del dispositivo. Un atacante con acceso f\u00edsico podr\u00eda aprovechar esta vulnerabilidad para obtener claves privadas criptogr\u00e1ficas que luego se pueden utilizar para realizar suplantaciones de identidad, descifrado de datos y ataques de intermediario en el dispositivo objetivo."
+      }
+    ],
+    "affected": [
+      {
+        "source": "vdisclose@cert-in.org.in",
+        "affectedData": [
+          {
+            "vendor": "TP-Link",
+            "product": "Tapo C500 V1 Wi-Fi Camera",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "<=1.1.4",
+                "status": "affected"
+              }
+            ]
+          },
+          {
+            "vendor": "TP-Link",
+            "product": "Tapo C500 V2 Wi-Fi Camera",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "<=1.0.2",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV40": [
+        {
+          "source": "vdisclose@cert-in.org.in",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "4.0",
+            "vectorString": "CVSS:4.0/AV:P/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+            "baseScore": 7.0,
+            "baseSeverity": "HIGH",
+            "attackVector": "PHYSICAL",
+            "attackComplexity": "LOW",
+            "attackRequirements": "NONE",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "vulnConfidentialityImpact": "HIGH",
+            "vulnIntegrityImpact": "HIGH",
+            "vulnAvailabilityImpact": "HIGH",
+            "subConfidentialityImpact": "NONE",
+            "subIntegrityImpact": "NONE",
+            "subAvailabilityImpact": "NONE",
+            "exploitMaturity": "NOT_DEFINED",
+            "confidentialityRequirement": "NOT_DEFINED",
+            "integrityRequirement": "NOT_DEFINED",
+            "availabilityRequirement": "NOT_DEFINED",
+            "modifiedAttackVector": "NOT_DEFINED",
+            "modifiedAttackComplexity": "NOT_DEFINED",
+            "modifiedAttackRequirements": "NOT_DEFINED",
+            "modifiedPrivilegesRequired": "NOT_DEFINED",
+            "modifiedUserInteraction": "NOT_DEFINED",
+            "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+            "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+            "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+            "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+            "modifiedSubIntegrityImpact": "NOT_DEFINED",
+            "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+            "Safety": "NOT_DEFINED",
+            "Automatable": "NOT_DEFINED",
+            "Recovery": "NOT_DEFINED",
+            "valueDensity": "NOT_DEFINED",
+            "vulnerabilityResponseEffort": "NOT_DEFINED",
+            "providerUrgency": "NOT_DEFINED"
+          }
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-02-10T13:23:52.502194Z",
+            "id": "CVE-2025-1099",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "vdisclose@cert-in.org.in",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-321"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2025-0017",
+        "source": "vdisclose@cert-in.org.in"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2025-55192",
+    "sourceIdentifier": "security-advisories@github.com",
+    "published": "2025-08-14T17:15:41.173",
+    "lastModified": "2026-06-17T09:41:25.837",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "HomeAssistant-Tapo-Control offers Control for Tapo cameras as a Home Assistant component. Prior to commit 2a3b80f, there is a code injection vulnerability in the GitHub Actions workflow .github/workflows/issues.yml. It does not affect users of the Home Assistant integration itself \u2014 it only impacts the GitHub Actions environment for this repository. The vulnerable workflow directly inserted user-controlled content from the issue body (github.event.issue.body) into a Bash conditional without proper sanitization. A malicious GitHub user could craft an issue body that executes arbitrary commands on the GitHub Actions runner in a privileged context whenever an issue is opened. The potential impact is limited to the repository\u2019s CI/CD environment, which could allow access to repository contents or GitHub Actions secrets. This issue has been patched via commit 2a3b80f. Workarounds involve disabling the affected workflow (issues.yml), replacing the unsafe Bash comparison with a safe quoted grep (or a pure GitHub Actions expression check), or ensuring minimal permissions in workflows (permissions: block) to reduce possible impact."
+      },
+      {
+        "lang": "es",
+        "value": "HomeAssistant-Tapo-Control ofrece control para c\u00e1maras Tapo como componente de Home Assistant. Antes de el commit 2a3b80f, exist\u00eda una vulnerabilidad de inyecci\u00f3n de c\u00f3digo en el flujo de trabajo de GitHub Actions .github/workflows/issues.yml. Esta vulnerabilidad no afecta a los usuarios de la integraci\u00f3n de Home Assistant, sino solo al entorno de GitHub Actions de este repositorio. El flujo de trabajo vulnerable insertaba directamente contenido controlado por el usuario del cuerpo de la incidencia (github.event.issue.body) en una condici\u00f3n de Bash sin la debida depuraci\u00f3n. Un usuario malintencionado de GitHub podr\u00eda manipular un cuerpo de incidencia que ejecute comandos arbitrarios en el ejecutor de GitHub Actions en un contexto privilegiado al abrir una incidencia. El impacto potencial se limita al entorno de CI/CD del repositorio, lo que podr\u00eda permitir el acceso al contenido del repositorio o a los secretos de GitHub Actions. Este problema se ha corregido mediante el commit 2a3b80f. Las soluciones alternativas implican deshabilitar el flujo de trabajo afectado (issues.yml), reemplazar la comparaci\u00f3n insegura de Bash con un grep entre comillas seguro (o una verificaci\u00f3n de expresi\u00f3n de GitHub Actions pura) o garantizar permisos m\u00ednimos en los flujos de trabajo (bloque de permisos:) para reducir el posible impacto."
+      }
+    ],
+    "affected": [
+      {
+        "source": "security-advisories@github.com",
+        "affectedData": [
+          {
+            "vendor": "JurajNyiri",
+            "product": "HomeAssistant-Tapo-Control",
+            "versions": [
+              {
+                "version": "< 2a3b80ff128ddf4f410c97dd47a94343792ce43c",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV40": [
+        {
+          "source": "security-advisories@github.com",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "4.0",
+            "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+            "baseScore": 8.6,
+            "baseSeverity": "HIGH",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "attackRequirements": "NONE",
+            "privilegesRequired": "LOW",
+            "userInteraction": "NONE",
+            "vulnConfidentialityImpact": "HIGH",
+            "vulnIntegrityImpact": "HIGH",
+            "vulnAvailabilityImpact": "NONE",
+            "subConfidentialityImpact": "NONE",
+            "subIntegrityImpact": "NONE",
+            "subAvailabilityImpact": "NONE",
+            "exploitMaturity": "NOT_DEFINED",
+            "confidentialityRequirement": "NOT_DEFINED",
+            "integrityRequirement": "NOT_DEFINED",
+            "availabilityRequirement": "NOT_DEFINED",
+            "modifiedAttackVector": "NOT_DEFINED",
+            "modifiedAttackComplexity": "NOT_DEFINED",
+            "modifiedAttackRequirements": "NOT_DEFINED",
+            "modifiedPrivilegesRequired": "NOT_DEFINED",
+            "modifiedUserInteraction": "NOT_DEFINED",
+            "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+            "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+            "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+            "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+            "modifiedSubIntegrityImpact": "NOT_DEFINED",
+            "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+            "Safety": "NOT_DEFINED",
+            "Automatable": "NOT_DEFINED",
+            "Recovery": "NOT_DEFINED",
+            "valueDensity": "NOT_DEFINED",
+            "vulnerabilityResponseEffort": "NOT_DEFINED",
+            "providerUrgency": "NOT_DEFINED"
+          }
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2025-08-14T18:35:55.592975Z",
+            "id": "CVE-2025-55192",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "security-advisories@github.com",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-94"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://github.com/JurajNyiri/HomeAssistant-Tapo-Control/commit/2a3b80ff128ddf4f410c97dd47a94343792ce43c",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://github.com/JurajNyiri/HomeAssistant-Tapo-Control/security/advisories/GHSA-xccg-43hx-c846",
+        "source": "security-advisories@github.com"
+      },
+      {
+        "url": "https://securitylab.github.com/advisories/GHSL-2025-101_homeassistant-tapo-control",
+        "source": "security-advisories@github.com"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-0918",
+    "sourceIdentifier": "f23511db-6c3e-4e32-a477-6aa17d310630",
+    "published": "2026-01-27T18:15:54.973",
+    "lastModified": "2026-06-17T10:11:37.770",
+    "vulnStatus": "Modified",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "The Tapo C100 v5, C220 v1 and C520WS v2 cameras\u2019 HTTP service does not safely handle POST requests containing an excessively large Content-Length header. The resulting failed memory allocation triggers a NULL pointer dereference, causing the main service process to crash.\u00a0An unauthenticated attacker can repeatedly crash the service, causing temporary denial of service. The device restarts automatically, and repeated requests can keep it unavailable."
+      },
+      {
+        "lang": "es",
+        "value": "El servicio HTTP de las c\u00e1maras Tapo C220 v1 y C520WS v2 no maneja de forma segura las solicitudes POST que contienen una cabecera Content-Length excesivamente grande. La asignaci\u00f3n de memoria fallida resultante desencadena una desreferenciaci\u00f3n de puntero NULL, provocando la ca\u00edda del proceso del servicio principal. Un atacante no autenticado puede provocar la ca\u00edda repetida del servicio, causando una denegaci\u00f3n de servicio temporal. El dispositivo se reinicia autom\u00e1ticamente, y las solicitudes repetidas pueden mantenerlo no disponible."
+      }
+    ],
+    "affected": [
+      {
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "affectedData": [
+          {
+            "vendor": "TP-Link Systems Inc.",
+            "product": "Tapo C220 v1",
+            "defaultStatus": "unaffected",
+            "modules": [
+              "http service"
+            ],
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "1.4.2 Build 251112",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          },
+          {
+            "vendor": "TP-Link Systems Inc.",
+            "product": "Tapo C520WS v2",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "1.2.3 Build 251114",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          },
+          {
+            "vendor": "TP-Link Systems Inc.",
+            "product": "Tapo C100 v5",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "1.4.3 Build 251128",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV40": [
+        {
+          "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "4.0",
+            "vectorString": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+            "baseScore": 7.1,
+            "baseSeverity": "HIGH",
+            "attackVector": "ADJACENT",
+            "attackComplexity": "LOW",
+            "attackRequirements": "NONE",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "vulnConfidentialityImpact": "NONE",
+            "vulnIntegrityImpact": "NONE",
+            "vulnAvailabilityImpact": "HIGH",
+            "subConfidentialityImpact": "NONE",
+            "subIntegrityImpact": "NONE",
+            "subAvailabilityImpact": "NONE",
+            "exploitMaturity": "NOT_DEFINED",
+            "confidentialityRequirement": "NOT_DEFINED",
+            "integrityRequirement": "NOT_DEFINED",
+            "availabilityRequirement": "NOT_DEFINED",
+            "modifiedAttackVector": "NOT_DEFINED",
+            "modifiedAttackComplexity": "NOT_DEFINED",
+            "modifiedAttackRequirements": "NOT_DEFINED",
+            "modifiedPrivilegesRequired": "NOT_DEFINED",
+            "modifiedUserInteraction": "NOT_DEFINED",
+            "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+            "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+            "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+            "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+            "modifiedSubIntegrityImpact": "NOT_DEFINED",
+            "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+            "Safety": "NOT_DEFINED",
+            "Automatable": "NOT_DEFINED",
+            "Recovery": "NOT_DEFINED",
+            "valueDensity": "NOT_DEFINED",
+            "vulnerabilityResponseEffort": "NOT_DEFINED",
+            "providerUrgency": "NOT_DEFINED"
+          }
+        }
+      ],
+      "cvssMetricV31": [
+        {
+          "source": "nvd@nist.gov",
+          "type": "Primary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+            "baseScore": 7.5,
+            "baseSeverity": "HIGH",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "NONE",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 3.6
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-01-27T18:07:03.278112Z",
+            "id": "CVE-2026-0918",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-476"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "operator": "AND",
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:tp-link:tapo_c220_firmware:*:*:*:*:*:*:*:*",
+                "versionEndExcluding": "1.4.2",
+                "matchCriteriaId": "F337B275-4344-4B21-9C3F-5E01F56C8015"
+              }
+            ]
+          },
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": false,
+                "criteria": "cpe:2.3:h:tp-link:tapo_c220:1:*:*:*:*:*:*:*",
+                "matchCriteriaId": "671BCAEE-4AA0-4924-88E2-3B3C9087D171"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "operator": "AND",
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:tp-link:tapo_c520ws_firmware:*:*:*:*:*:*:*:*",
+                "versionEndExcluding": "1.2.3",
+                "matchCriteriaId": "65DE4797-2C90-4C4A-BCA1-41F514F8153D"
+              }
+            ]
+          },
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": false,
+                "criteria": "cpe:2.3:h:tp-link:tapo_c520ws:2:*:*:*:*:*:*:*",
+                "matchCriteriaId": "D8E6B561-8739-4823-9226-82FE5084EE01"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://www.crac-learning.com/post/smart-home-security-research-cve-2026-0918-assigned",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      },
+      {
+        "url": "https://www.tp-link.com/en/support/download/tapo-c220/v1/",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "tags": [
+          "Product"
+        ]
+      },
+      {
+        "url": "https://www.tp-link.com/en/support/download/tapo-c520ws/v2/",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "tags": [
+          "Product"
+        ]
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/download/tapo-c100/v5/",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "tags": [
+          "Product"
+        ]
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/download/tapo-c220/v1.60/",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "tags": [
+          "Product"
+        ]
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/download/tapo-c520ws/v2/",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "tags": [
+          "Product"
+        ]
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/faq/4923/",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "tags": [
+          "Vendor Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-0919",
+    "sourceIdentifier": "f23511db-6c3e-4e32-a477-6aa17d310630",
+    "published": "2026-01-27T18:15:55.120",
+    "lastModified": "2026-06-17T10:11:37.903",
+    "vulnStatus": "Modified",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "The HTTP parser of Tapo C210 v3, C220 v1 and C520WS v2 cameras improperly handles requests containing an excessively long URL path. An invalid\u2011URL error path continues into cleanup code that assumes allocated buffers exist, leading to a crash and service restart.\u00a0An unauthenticated attacker can force repeated service crashes or device reboots, causing denial of service."
+      },
+      {
+        "lang": "es",
+        "value": "El analizador HTTP de las c\u00e1maras Tapo C220 v1 y C520WS v2 maneja incorrectamente las solicitudes que contienen una ruta URL excesivamente larga. Una ruta de error de URL no v\u00e1lida contin\u00faa hacia el c\u00f3digo de limpieza que asume la existencia de b\u00faferes asignados, lo que provoca un fallo y un reinicio del servicio. Un atacante no autenticado puede forzar repetidos fallos del servicio o reinicios del dispositivo, causando denegaci\u00f3n de servicio."
+      }
+    ],
+    "affected": [
+      {
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "affectedData": [
+          {
+            "vendor": "TP-Link Systems Inc.",
+            "product": "Tapo C220 v1",
+            "defaultStatus": "unaffected",
+            "modules": [
+              "http service"
+            ],
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "1.4.2 Build 251112",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          },
+          {
+            "vendor": "TP-Link Systems Inc.",
+            "product": "Tapo C520WS v2",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "1.2.3 Build 251114",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          },
+          {
+            "vendor": "TP Link Systems Inc.",
+            "product": "Tapo C210 v3",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "1.2.6 Build 260328",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV40": [
+        {
+          "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "4.0",
+            "vectorString": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+            "baseScore": 7.1,
+            "baseSeverity": "HIGH",
+            "attackVector": "ADJACENT",
+            "attackComplexity": "LOW",
+            "attackRequirements": "NONE",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "vulnConfidentialityImpact": "NONE",
+            "vulnIntegrityImpact": "NONE",
+            "vulnAvailabilityImpact": "HIGH",
+            "subConfidentialityImpact": "NONE",
+            "subIntegrityImpact": "NONE",
+            "subAvailabilityImpact": "NONE",
+            "exploitMaturity": "NOT_DEFINED",
+            "confidentialityRequirement": "NOT_DEFINED",
+            "integrityRequirement": "NOT_DEFINED",
+            "availabilityRequirement": "NOT_DEFINED",
+            "modifiedAttackVector": "NOT_DEFINED",
+            "modifiedAttackComplexity": "NOT_DEFINED",
+            "modifiedAttackRequirements": "NOT_DEFINED",
+            "modifiedPrivilegesRequired": "NOT_DEFINED",
+            "modifiedUserInteraction": "NOT_DEFINED",
+            "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+            "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+            "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+            "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+            "modifiedSubIntegrityImpact": "NOT_DEFINED",
+            "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+            "Safety": "NOT_DEFINED",
+            "Automatable": "NOT_DEFINED",
+            "Recovery": "NOT_DEFINED",
+            "valueDensity": "NOT_DEFINED",
+            "vulnerabilityResponseEffort": "NOT_DEFINED",
+            "providerUrgency": "NOT_DEFINED"
+          }
+        }
+      ],
+      "cvssMetricV31": [
+        {
+          "source": "nvd@nist.gov",
+          "type": "Primary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+            "baseScore": 7.5,
+            "baseSeverity": "HIGH",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "NONE",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 3.9,
+          "impactScore": 3.6
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-01-27T18:08:59.269424Z",
+            "id": "CVE-2026-0919",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-20"
+          }
+        ]
+      },
+      {
+        "source": "nvd@nist.gov",
+        "type": "Primary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "NVD-CWE-noinfo"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "operator": "AND",
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:tp-link:tapo_c220_firmware:*:*:*:*:*:*:*:*",
+                "versionEndExcluding": "1.4.2",
+                "matchCriteriaId": "F337B275-4344-4B21-9C3F-5E01F56C8015"
+              }
+            ]
+          },
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": false,
+                "criteria": "cpe:2.3:h:tp-link:tapo_c220:1:*:*:*:*:*:*:*",
+                "matchCriteriaId": "671BCAEE-4AA0-4924-88E2-3B3C9087D171"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "operator": "AND",
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:tp-link:tapo_c520ws_firmware:*:*:*:*:*:*:*:*",
+                "versionEndExcluding": "1.2.3",
+                "matchCriteriaId": "65DE4797-2C90-4C4A-BCA1-41F514F8153D"
+              }
+            ]
+          },
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": false,
+                "criteria": "cpe:2.3:h:tp-link:tapo_c520ws:2:*:*:*:*:*:*:*",
+                "matchCriteriaId": "D8E6B561-8739-4823-9226-82FE5084EE01"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://www.tp-link.com/en/support/download/tapo-c210/v3/",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      },
+      {
+        "url": "https://www.tp-link.com/en/support/download/tapo-c220/v1/",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "tags": [
+          "Product"
+        ]
+      },
+      {
+        "url": "https://www.tp-link.com/en/support/download/tapo-c520ws/v2/",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "tags": [
+          "Product"
+        ]
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/download/tapo-c210/v3/",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/download/tapo-c220/v1.60/",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "tags": [
+          "Product"
+        ]
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/download/tapo-c520ws/v2/",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "tags": [
+          "Product"
+        ]
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/faq/4923/",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "tags": [
+          "Vendor Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-12760",
+    "sourceIdentifier": "f23511db-6c3e-4e32-a477-6aa17d310630",
+    "published": "2026-06-24T19:17:08.237",
+    "lastModified": "2026-10-25T22:10:00.150",
+    "vulnStatus": "Analyzed",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "A denial-of-service (DoS) vulnerability has been identified in Tapo C200 v3 in the network packet handling logic due to improper handling of IPv4 fragmented packets.\u00a0 An unauthenticated adjacent attacker can send crafted packets to cause excessive resource consumption, leading to instability of the device.Successful exploitation can remotely trigger a temporary denial-of-service condition,\u00a0causing the camera to become unresponsive and resulting in intermittent loss of video monitoring and recording."
+      },
+      {
+        "lang": "es",
+        "value": "Una vulnerabilidad de denegaci\u00f3n de servicio (DoS) ha sido identificada en Tapo C200 v3 en la l\u00f3gica de manejo de paquetes de red debido a un manejo inadecuado de paquetes IPv4 fragmentados. Un atacante adyacente no autenticado puede enviar paquetes manipulados para causar un consumo excesivo de recursos, lo que lleva a la inestabilidad del dispositivo. La explotaci\u00f3n exitosa puede desencadenar remotamente una condici\u00f3n temporal de denegaci\u00f3n de servicio, haciendo que la c\u00e1mara deje de responder y resultando en una p\u00e9rdida intermitente de monitoreo y grabaci\u00f3n de video."
+      }
+    ],
+    "affected": [
+      {
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "affectedData": [
+          {
+            "vendor": "TP-Link Systems Inc.",
+            "product": "Tapo C200 v3",
+            "defaultStatus": "unaffected",
+            "platforms": [
+              "NVMP"
+            ],
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "1.4.4 Build 250922",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV40": [
+        {
+          "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "4.0",
+            "vectorString": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+            "baseScore": 7.1,
+            "baseSeverity": "HIGH",
+            "attackVector": "ADJACENT",
+            "attackComplexity": "LOW",
+            "attackRequirements": "NONE",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "vulnConfidentialityImpact": "NONE",
+            "vulnIntegrityImpact": "NONE",
+            "vulnAvailabilityImpact": "HIGH",
+            "subConfidentialityImpact": "NONE",
+            "subIntegrityImpact": "NONE",
+            "subAvailabilityImpact": "NONE",
+            "exploitMaturity": "NOT_DEFINED",
+            "confidentialityRequirement": "NOT_DEFINED",
+            "integrityRequirement": "NOT_DEFINED",
+            "availabilityRequirement": "NOT_DEFINED",
+            "modifiedAttackVector": "NOT_DEFINED",
+            "modifiedAttackComplexity": "NOT_DEFINED",
+            "modifiedAttackRequirements": "NOT_DEFINED",
+            "modifiedPrivilegesRequired": "NOT_DEFINED",
+            "modifiedUserInteraction": "NOT_DEFINED",
+            "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+            "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+            "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+            "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+            "modifiedSubIntegrityImpact": "NOT_DEFINED",
+            "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+            "Safety": "NOT_DEFINED",
+            "Automatable": "NOT_DEFINED",
+            "Recovery": "NOT_DEFINED",
+            "valueDensity": "NOT_DEFINED",
+            "vulnerabilityResponseEffort": "NOT_DEFINED",
+            "providerUrgency": "NOT_DEFINED"
+          }
+        }
+      ],
+      "cvssMetricV31": [
+        {
+          "source": "nvd@nist.gov",
+          "type": "Primary",
+          "cvssData": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+            "baseScore": 6.5,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "ADJACENT_NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "NONE",
+            "availabilityImpact": "HIGH"
+          },
+          "exploitabilityScore": 2.8,
+          "impactScore": 3.6
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-06-24T18:53:30.462879Z",
+            "id": "CVE-2026-12760",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-770"
+          }
+        ]
+      }
+    ],
+    "configurations": [
+      {
+        "operator": "AND",
+        "nodes": [
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:tp-link:tapo_c200_firmware:1.3.3:build_230228:*:*:*:*:*:*",
+                "matchCriteriaId": "CABD8DE6-9904-499D-919F-9DBD42BE6762"
+              },
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:tp-link:tapo_c200_firmware:1.3.4:build_230424:*:*:*:*:*:*",
+                "matchCriteriaId": "254031B5-7CC7-4B9D-970B-FAA6EBC3EAFD"
+              },
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:tp-link:tapo_c200_firmware:1.3.5:build_230717:*:*:*:*:*:*",
+                "matchCriteriaId": "9D61B481-8262-44D4-9A1D-9967AB1805DC"
+              },
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:tp-link:tapo_c200_firmware:1.3.7:build_230920:*:*:*:*:*:*",
+                "matchCriteriaId": "50D2F368-F8C8-41E1-9360-8CDF9F89E566"
+              },
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:tp-link:tapo_c200_firmware:1.3.9:build_231019:*:*:*:*:*:*",
+                "matchCriteriaId": "EF80958C-4274-4DEA-9730-176E3E6F21F2"
+              },
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:tp-link:tapo_c200_firmware:1.3.11:build_231115:*:*:*:*:*:*",
+                "matchCriteriaId": "7AA1B7FA-D418-46B2-A530-BF67E550E38F"
+              },
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:tp-link:tapo_c200_firmware:1.3.13:build_240327:*:*:*:*:*:*",
+                "matchCriteriaId": "DC4382B5-C7EC-4B98-AF28-8D08D0771133"
+              },
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:tp-link:tapo_c200_firmware:1.3.14:build_240513:*:*:*:*:*:*",
+                "matchCriteriaId": "1FCE1F5E-E84B-4CF4-B8A4-7A3448A0D127"
+              },
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:tp-link:tapo_c200_firmware:1.3.15:build_240715:*:*:*:*:*:*",
+                "matchCriteriaId": "C05AC5C2-5BB7-499A-AE2B-414103317D47"
+              },
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:tp-link:tapo_c200_firmware:1.4.1:build_241212:*:*:*:*:*:*",
+                "matchCriteriaId": "C1ED28D6-9441-440A-81D8-EB539D50BB56"
+              },
+              {
+                "vulnerable": true,
+                "criteria": "cpe:2.3:o:tp-link:tapo_c200_firmware:1.4.2:build_250313:*:*:*:*:*:*",
+                "matchCriteriaId": "51E28752-8B46-48CD-86B5-437449AED7C0"
+              }
+            ]
+          },
+          {
+            "operator": "OR",
+            "negate": false,
+            "cpeMatch": [
+              {
+                "vulnerable": false,
+                "criteria": "cpe:2.3:h:tp-link:tapo_c200:3:*:*:*:*:*:*:*",
+                "matchCriteriaId": "101FA54E-1A3D-4A38-BBD0-8DAFAC414EA3"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://www.tp-link.com/en/support/download/tapo-c200/v3/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "tags": [
+          "Release Notes"
+        ]
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/download/tapo-c200/v3/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "tags": [
+          "Release Notes"
+        ]
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/faq/5143/",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "tags": [
+          "Vendor Advisory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-102369",
+    "sourceIdentifier": "f23511db-6c3e-4e32-a477-6aa17d310630",
+    "published": "2026-10-01T18:17:12.400",
+    "lastModified": "2026-10-01T20:36:38.330",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Tapo C120 v1 and C200 V5\ndo not adequately protect login challenge data or sanitize\nattacker-controlled input processed by the MacTool handler. An unauthenticated\nattacker on the same local network can replay login challenge data to obtain an\nadministrative session, enable a privileged service that becomes accessible\nafter a reboot, and submit crafted input to execute arbitrary commands within\nthe device management process.\n\n\n\n\n\n\n\n\n\nSuccessful\nexploitation may allow arbitrary command execution on the camera and compromise\nthe confidentiality, integrity, and availability of the affected device.\nExploitation requires access from the same local network, replay of the login\nchallenge data, activation of the privileged service, and a device reboot."
+      }
+    ],
+    "affected": [
+      {
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "affectedData": [
+          {
+            "vendor": "TP-Link Systems Inc.",
+            "product": "Tapo C200 v5",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "V5_1.4.6 Build 260709 Rel.27675n",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          },
+          {
+            "vendor": "TP-Link Systems Inc.",
+            "product": "Tapo C120 v1",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "V1_1.9.4 Build 260813 Rel.79754n",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV40": [
+        {
+          "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "4.0",
+            "vectorString": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+            "baseScore": 8.7,
+            "baseSeverity": "HIGH",
+            "attackVector": "ADJACENT",
+            "attackComplexity": "LOW",
+            "attackRequirements": "NONE",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "vulnConfidentialityImpact": "HIGH",
+            "vulnIntegrityImpact": "HIGH",
+            "vulnAvailabilityImpact": "HIGH",
+            "subConfidentialityImpact": "NONE",
+            "subIntegrityImpact": "NONE",
+            "subAvailabilityImpact": "NONE",
+            "exploitMaturity": "NOT_DEFINED",
+            "confidentialityRequirement": "NOT_DEFINED",
+            "integrityRequirement": "NOT_DEFINED",
+            "availabilityRequirement": "NOT_DEFINED",
+            "modifiedAttackVector": "NOT_DEFINED",
+            "modifiedAttackComplexity": "NOT_DEFINED",
+            "modifiedAttackRequirements": "NOT_DEFINED",
+            "modifiedPrivilegesRequired": "NOT_DEFINED",
+            "modifiedUserInteraction": "NOT_DEFINED",
+            "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+            "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+            "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+            "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+            "modifiedSubIntegrityImpact": "NOT_DEFINED",
+            "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+            "Safety": "NOT_DEFINED",
+            "Automatable": "NOT_DEFINED",
+            "Recovery": "NOT_DEFINED",
+            "valueDensity": "NOT_DEFINED",
+            "vulnerabilityResponseEffort": "NOT_DEFINED",
+            "providerUrgency": "NOT_DEFINED"
+          }
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-10-01T18:07:54.890490Z",
+            "id": "CVE-2026-102369",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-287"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://www.tp-link.com/en/support/download/tapo-c120/v1.26/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      },
+      {
+        "url": "https://www.tp-link.com/en/support/download/tapo-c200/v5/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/download/tapo-c120/v1.26/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/download/tapo-c200/v5/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/faq/5321/",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-78577",
+    "sourceIdentifier": "f23511db-6c3e-4e32-a477-6aa17d310630",
+    "published": "2026-10-01T18:17:27.850",
+    "lastModified": "2026-10-01T20:36:38.330",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Tapo C120 v1 and C200 V5\ncontain a vulnerability in the HTTPS onboarding scan function due to missing authentication.\nAfter initial setup, an unauthenticated attacker on the same local network can\ninvoke the scan action and retrieve nearby wireless access-point metadata,\nincluding SSIDs, BSSIDs, authentication and encryption modes, and\nsignal-strength information.\n\n\n\n\n\n\n\n\n\nSuccessful\nexploitation may disclose information about the wireless environment\nsurrounding the camera, allowing an attacker to learn elements of the local\nwireless topology."
+      }
+    ],
+    "affected": [
+      {
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "affectedData": [
+          {
+            "vendor": "TP-Link Systems Inc.",
+            "product": "Tapo C200 v5",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "V5_1.4.6 Build 260709 Rel.27675n",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          },
+          {
+            "vendor": "TP-Link Systems Inc.",
+            "product": "Tapo C120 v1",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "V1_1.9.4 Build 260813 Rel.79754n",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV40": [
+        {
+          "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "4.0",
+            "vectorString": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+            "baseScore": 5.3,
+            "baseSeverity": "MEDIUM",
+            "attackVector": "ADJACENT",
+            "attackComplexity": "LOW",
+            "attackRequirements": "NONE",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "vulnConfidentialityImpact": "LOW",
+            "vulnIntegrityImpact": "NONE",
+            "vulnAvailabilityImpact": "NONE",
+            "subConfidentialityImpact": "NONE",
+            "subIntegrityImpact": "NONE",
+            "subAvailabilityImpact": "NONE",
+            "exploitMaturity": "NOT_DEFINED",
+            "confidentialityRequirement": "NOT_DEFINED",
+            "integrityRequirement": "NOT_DEFINED",
+            "availabilityRequirement": "NOT_DEFINED",
+            "modifiedAttackVector": "NOT_DEFINED",
+            "modifiedAttackComplexity": "NOT_DEFINED",
+            "modifiedAttackRequirements": "NOT_DEFINED",
+            "modifiedPrivilegesRequired": "NOT_DEFINED",
+            "modifiedUserInteraction": "NOT_DEFINED",
+            "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+            "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+            "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+            "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+            "modifiedSubIntegrityImpact": "NOT_DEFINED",
+            "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+            "Safety": "NOT_DEFINED",
+            "Automatable": "NOT_DEFINED",
+            "Recovery": "NOT_DEFINED",
+            "valueDensity": "NOT_DEFINED",
+            "vulnerabilityResponseEffort": "NOT_DEFINED",
+            "providerUrgency": "NOT_DEFINED"
+          }
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-10-01T18:08:50.711151Z",
+            "id": "CVE-2026-78577",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-306"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://www.tp-link.com/en/support/download/tapo-c120/v1.26/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      },
+      {
+        "url": "https://www.tp-link.com/en/support/download/tapo-c200/v5/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/download/tapo-c120/v1.26/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/download/tapo-c200/v5/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/faq/5321/",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-78578",
+    "sourceIdentifier": "f23511db-6c3e-4e32-a477-6aa17d310630",
+    "published": "2026-10-01T18:17:27.997",
+    "lastModified": "2026-10-01T20:36:38.330",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Tapo C120 v1 and C200 v5\ndo not enforce authentication for do method HTTPS onboarding connect actions\nafter initial setup.\u00a0 An unauthenticated adjacent\nattacker can submit unauthorized wireless configuration parameters, causing the\ncamera to attempt connection to a different network.\n\n\n\n\n\nSuccessful\nexploitation disconnects the camera from its intended wireless network, making\nit unreachable on its management address, resulting in a denial-of-service\ncondition."
+      }
+    ],
+    "affected": [
+      {
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "affectedData": [
+          {
+            "vendor": "TP-Link Systems Inc.",
+            "product": "Tapo C200 v5",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "V5_1.4.6 Build 260709 Rel.27675n",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          },
+          {
+            "vendor": "TP-Link Systems Inc.",
+            "product": "Tapo C120 v1",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "V1_1.9.4 Build 260813 Rel.79754n",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV40": [
+        {
+          "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "4.0",
+            "vectorString": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+            "baseScore": 7.1,
+            "baseSeverity": "HIGH",
+            "attackVector": "ADJACENT",
+            "attackComplexity": "LOW",
+            "attackRequirements": "NONE",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "vulnConfidentialityImpact": "NONE",
+            "vulnIntegrityImpact": "NONE",
+            "vulnAvailabilityImpact": "HIGH",
+            "subConfidentialityImpact": "NONE",
+            "subIntegrityImpact": "NONE",
+            "subAvailabilityImpact": "NONE",
+            "exploitMaturity": "NOT_DEFINED",
+            "confidentialityRequirement": "NOT_DEFINED",
+            "integrityRequirement": "NOT_DEFINED",
+            "availabilityRequirement": "NOT_DEFINED",
+            "modifiedAttackVector": "NOT_DEFINED",
+            "modifiedAttackComplexity": "NOT_DEFINED",
+            "modifiedAttackRequirements": "NOT_DEFINED",
+            "modifiedPrivilegesRequired": "NOT_DEFINED",
+            "modifiedUserInteraction": "NOT_DEFINED",
+            "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+            "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+            "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+            "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+            "modifiedSubIntegrityImpact": "NOT_DEFINED",
+            "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+            "Safety": "NOT_DEFINED",
+            "Automatable": "NOT_DEFINED",
+            "Recovery": "NOT_DEFINED",
+            "valueDensity": "NOT_DEFINED",
+            "vulnerabilityResponseEffort": "NOT_DEFINED",
+            "providerUrgency": "NOT_DEFINED"
+          }
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-10-01T18:08:21.543786Z",
+            "id": "CVE-2026-78578",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-306"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://www.tp-link.com/en/support/download/tapo-c120/v1.26/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      },
+      {
+        "url": "https://www.tp-link.com/en/support/download/tapo-c200/v5/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/download/tapo-c120/v1.26/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/download/tapo-c200/v5/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/faq/5321/",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-105673",
+    "sourceIdentifier": "f23511db-6c3e-4e32-a477-6aa17d310630",
+    "published": "2026-10-08T23:16:57.520",
+    "lastModified": "2026-10-09T17:07:31.693",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "An\nunauthenticated denial-of-service vulnerability exists in Tapo C325WB v2 in the\nRTSP streaming service on TCP port 554 when the Camera Account feature is\nenabled. A crafted pair of RTSP-over-HTTP tunneling requests can cause memory\ncorruption and crash the streaming daemon.\u00a0\n\n\n\n\n\n\n\n\n\nSuccessful\nexploitation may allow an unauthenticated adjacent-network attacker to disrupt\nlive video and related streaming functions until the affected service recovers\nor restarts."
+      }
+    ],
+    "affected": [
+      {
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "affectedData": [
+          {
+            "vendor": "TP-Link Systems Inc.",
+            "product": "Tapo C325WB v2",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "V2_1.3.3 Build 260914",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV40": [
+        {
+          "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "4.0",
+            "vectorString": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+            "baseScore": 7.1,
+            "baseSeverity": "HIGH",
+            "attackVector": "ADJACENT",
+            "attackComplexity": "LOW",
+            "attackRequirements": "NONE",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "vulnConfidentialityImpact": "NONE",
+            "vulnIntegrityImpact": "NONE",
+            "vulnAvailabilityImpact": "HIGH",
+            "subConfidentialityImpact": "NONE",
+            "subIntegrityImpact": "NONE",
+            "subAvailabilityImpact": "NONE",
+            "exploitMaturity": "NOT_DEFINED",
+            "confidentialityRequirement": "NOT_DEFINED",
+            "integrityRequirement": "NOT_DEFINED",
+            "availabilityRequirement": "NOT_DEFINED",
+            "modifiedAttackVector": "NOT_DEFINED",
+            "modifiedAttackComplexity": "NOT_DEFINED",
+            "modifiedAttackRequirements": "NOT_DEFINED",
+            "modifiedPrivilegesRequired": "NOT_DEFINED",
+            "modifiedUserInteraction": "NOT_DEFINED",
+            "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+            "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+            "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+            "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+            "modifiedSubIntegrityImpact": "NOT_DEFINED",
+            "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+            "Safety": "NOT_DEFINED",
+            "Automatable": "NOT_DEFINED",
+            "Recovery": "NOT_DEFINED",
+            "valueDensity": "NOT_DEFINED",
+            "vulnerabilityResponseEffort": "NOT_DEFINED",
+            "providerUrgency": "NOT_DEFINED"
+          }
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-10-09T15:18:13.955823Z",
+            "id": "CVE-2026-105673",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "partial"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-121"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://www.tp-link.com/en/support/download/tapo-c325wb/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/download/tapo-c325wb/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/faq/5333/",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-105810",
+    "sourceIdentifier": "f23511db-6c3e-4e32-a477-6aa17d310630",
+    "published": "2026-10-19T18:16:58.903",
+    "lastModified": "2026-10-20T20:17:12.577",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+      {
+        "lang": "en",
+        "value": "Tapo C320WS\nV2.0 contains an authenticated stack-based buffer overflow in the local\nonboarding Wi-Fi configuration path. An authenticated attacker on the\nadjacent network can submit a crafted request containing an oversized encrypted\npassword field, overwrite stack state, and execute commands with root\nprivileges.\n\n\n\n\n\nSuccessful\nexploitation may allow an authenticated adjacent-network attacker to take\ncontrol of the affected camera, modify camera behavior, access sensitive local\nconfiguration, and disrupt device availability."
+      }
+    ],
+    "affected": [
+      {
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "affectedData": [
+          {
+            "vendor": "TP-Link Systems Inc.",
+            "product": "Tapo C320WS v2",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "1.6.6 Build 260917 Rel.81089n",
+                "versionType": "custom",
+                "status": "affected"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "cvssMetricV40": [
+        {
+          "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+          "type": "Secondary",
+          "cvssData": {
+            "version": "4.0",
+            "vectorString": "CVSS:4.0/AV:A/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+            "baseScore": 8.5,
+            "baseSeverity": "HIGH",
+            "attackVector": "ADJACENT",
+            "attackComplexity": "LOW",
+            "attackRequirements": "NONE",
+            "privilegesRequired": "HIGH",
+            "userInteraction": "NONE",
+            "vulnConfidentialityImpact": "HIGH",
+            "vulnIntegrityImpact": "HIGH",
+            "vulnAvailabilityImpact": "HIGH",
+            "subConfidentialityImpact": "NONE",
+            "subIntegrityImpact": "NONE",
+            "subAvailabilityImpact": "NONE",
+            "exploitMaturity": "NOT_DEFINED",
+            "confidentialityRequirement": "NOT_DEFINED",
+            "integrityRequirement": "NOT_DEFINED",
+            "availabilityRequirement": "NOT_DEFINED",
+            "modifiedAttackVector": "NOT_DEFINED",
+            "modifiedAttackComplexity": "NOT_DEFINED",
+            "modifiedAttackRequirements": "NOT_DEFINED",
+            "modifiedPrivilegesRequired": "NOT_DEFINED",
+            "modifiedUserInteraction": "NOT_DEFINED",
+            "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+            "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+            "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+            "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+            "modifiedSubIntegrityImpact": "NOT_DEFINED",
+            "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+            "Safety": "NOT_DEFINED",
+            "Automatable": "NOT_DEFINED",
+            "Recovery": "NOT_DEFINED",
+            "valueDensity": "NOT_DEFINED",
+            "vulnerabilityResponseEffort": "NOT_DEFINED",
+            "providerUrgency": "NOT_DEFINED"
+          }
+        }
+      ],
+      "ssvcV203": [
+        {
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "ssvcData": {
+            "timestamp": "2026-10-20T19:23:25.959359Z",
+            "id": "CVE-2026-105810",
+            "options": [
+              {
+                "exploitation": "none"
+              },
+              {
+                "automatable": "no"
+              },
+              {
+                "technicalImpact": "total"
+              }
+            ],
+            "role": "CISA Coordinator",
+            "version": "2.0.3"
+          }
+        }
+      ]
+    },
+    "weaknesses": [
+      {
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630",
+        "type": "Secondary",
+        "description": [
+          {
+            "lang": "en",
+            "value": "CWE-121"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "url": "https://www.tp-link.com/en/support/download/tapo-c320ws/v2/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/download/tapo-c320ws/#Firmware-Release-Notes",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      },
+      {
+        "url": "https://www.tp-link.com/us/support/faq/5351/",
+        "source": "f23511db-6c3e-4e32-a477-6aa17d310630"
+      }
+    ]
+  }
+]
