@@ -1,4 +1,4 @@
-# retroXgod — CCTV / VMS Security Toolkit
+# CVS — CCTV / VMS Security Toolkit
 
 [![Tests](https://github.com/retroXgod/retroXgod/actions/workflows/tests.yml/badge.svg)](https://github.com/retroXgod/retroXgod/actions/workflows/tests.yml)
 [![Update CVEs](https://github.com/retroXgod/retroXgod/actions/workflows/update-cves.yml/badge.svg)](https://github.com/retroXgod/retroXgod/actions/workflows/update-cves.yml)
