@@ -1,0 +1,8 @@
+# retroXgod — Python dependencies
+# All tools use only the Python 3 standard library.
+# This file is provided for explicit documentation and for CI/lint environments.
+
+# No external runtime dependencies required.
+# Optional dev/test dependencies:
+# pytest>=7.0
+# pytest-cov>=4.0
